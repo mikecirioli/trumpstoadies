@@ -3367,5 +3367,247 @@
       "District Judge"
     ],
     "enriched": "2026-11-13T13:53:52.333Z"
+  },
+  "2026-11-10-h-res-1655-impeaching-peter-brian-hegseth": {
+    "summary": "This legislation is a proposed impeachment of Peter Brian Hegseth, the Secretary of Defense, for alleged high crimes and misdemeanors.",
+    "why_yes": "Supporters argue that there is evidence of misconduct or wrongdoing by Hegseth that warrants his removal from office.",
+    "why_no": "Opponents argue that the impeachment process should be reserved for serious offenses and that this action may be politically motivated.",
+    "trump_signal": "Voting Yea aligns with Trump's stance on accountability and potential misconduct within his administration.",
+    "tags": [
+      "impeachment",
+      "Secretary of Defense",
+      "Peter Brian Hegseth",
+      "high crimes and misdemeanors",
+      "Trump administration"
+    ],
+    "enriched": "2026-12-05T13:41:21.016Z"
+  },
+  "2026-11-11-h-r-1013-retirement-fairness-for-charit": {
+    "summary": "This legislation aims to provide fair retirement benefits to charities and educational institutions by allowing them to participate in multiple employer retirement plans.",
+    "why_yes": "Voting Yea supports the expansion of retirement benefits for charities and educational institutions, aligning with the goal of financial support for non-profit organizations.",
+    "why_no": "Voting Nay could be seen as opposing the expansion of retirement benefits for charities and educational institutions, potentially impacting their long-term financial stability.",
+    "trump_signal": "Voting Yea may align with Trump's agenda of supporting charities and educational institutions, as it helps to ensure their financial sustainability.",
+    "tags": [
+      "Retirement Benefits",
+      "Charities",
+      "Educational Institutions",
+      "Financial Support"
+    ],
+    "enriched": "2026-12-05T13:41:28.658Z"
+  },
+  "2026-11-12-h-r-2102-major-richard-star-act": {
+    "summary": "This legislation, H.R.2102, also known as the Major Richard Star Act, aims to provide benefits and support to the families of service members who die in the line of duty.",
+    "why_yes": "Voting Yea supports the families of fallen heroes, aligning with the sentiment of honoring and supporting military families.",
+    "why_no": "Voting Nay could be perceived as disregard for the families of fallen service members and their need for support.",
+    "trump_signal": "The bill aligns with President Trump's focus on military and veterans' issues, as it provides support to the families of those who have made the ultimate sacrifice.",
+    "tags": [
+      "military",
+      "veterans",
+      "support",
+      "benefits",
+      "line-of-duty"
+    ],
+    "enriched": "2026-12-05T13:41:36.798Z"
+  },
+  "2026-12-01-h-r-2347-survivor-justice-tax-preventio": {
+    "summary": "This legislation aims to prevent survivors of sexual abuse from being taxed on their settlements or judgments related to sexual abuse or harassment.",
+    "why_yes": "Voting Yea supports survivors of sexual abuse by ensuring they receive their full compensation without being penalized by the government.",
+    "why_no": "Voting Nay could be seen as opposing the protection of survivors of sexual abuse from unfair taxation.",
+    "trump_signal": "Voting Yea aligns with Trump's stance on supporting victims of sexual assault, as he has previously expressed concern about the treatment of such victims.",
+    "tags": [
+      "Sexual Assault",
+      "Taxation",
+      "Victims' Rights",
+      "Legislation"
+    ],
+    "enriched": "2026-12-05T13:41:44.177Z"
+  },
+  "2026-12-02-h-r-5267-american-franchise-act": {
+    "summary": "The American Franchise Act aims to expand voting rights and access to the polls, particularly for formerly incarcerated individuals.",
+    "why_yes": "Voting Yea supports efforts to increase democratic participation and reduce barriers to voting.",
+    "why_no": "Voting Nay may be seen as opposing efforts to expand voting rights and access to the polls.",
+    "trump_signal": "Given President Trump's focus on law and order, voting Yea could be interpreted as supporting efforts to help formerly incarcerated individuals re-enter society.",
+    "tags": [
+      "voting rights",
+      "criminal justice reform",
+      "democracy"
+    ],
+    "enriched": "2026-12-05T13:41:51.112Z"
+  },
+  "2026-12-03-h-r-3495-direct-seller-and-real-estate-": {
+    "summary": "This legislation aims to harmonize regulations for direct sellers and real estate agents, potentially making it easier for both industries to operate across state lines.",
+    "why_yes": "Voting Yea supports streamlining regulations and promoting business growth for direct sellers and real estate agents.",
+    "why_no": "Voting Nay may be seen as a stance against reducing regulatory barriers for businesses, potentially leading to increased competition or potential risks.",
+    "trump_signal": "The bill aligns with Trump's pro-business agenda, aiming to reduce regulatory burdens and promote economic growth.",
+    "tags": [
+      "Regulation",
+      "Business",
+      "Economy",
+      "Real Estate",
+      "Direct Selling"
+    ],
+    "enriched": "2026-12-05T13:41:58.592Z"
+  },
+  "2026-11-16-pn-999-2-confirmation-daniel-desmond-d": {
+    "summary": "This legislation is a confirmation vote for Daniel Desmond Domenico to become a United States Circuit Judge for the Tenth Circuit.",
+    "why_yes": "Voting Yea supports the appointment of a new judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of a specific nominee for a federal judgeship.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial_nominations",
+      "court_appointments",
+      "Trump_agenda"
+    ],
+    "enriched": "2026-12-05T13:42:05.485Z"
+  },
+  "2026-11-17-pn-1181-7-confirmation-anna-st-john-o": {
+    "summary": "This legislation is a confirmation vote for Anna St. John to become a United States Circuit Judge for the Fifth Circuit.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, potentially aligning with the administration's efforts to shape the federal judiciary.",
+    "why_no": "Voting Nay may be a statement against the nominee's qualifications or philosophy, or a stance against the current administration's judicial appointments.",
+    "trump_signal": "Voting Yea aligns with President Trump's agenda of appointing conservative judges to federal courts.",
+    "tags": [
+      "judicial nomination",
+      "fifth circuit",
+      "trump agenda"
+    ],
+    "enriched": "2026-12-05T13:42:13.397Z"
+  },
+  "2026-11-19-hconres-93-hconres-93": {
+    "summary": "Directs the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran. A Nay vote rejects the mandated withdrawal and preserves presidential authority over military operations.",
+    "why_yes": "Voting Nay preserves executive authority as Commander-in-Chief to conduct foreign policy and military deterrence against Iran without congressional restrictions.",
+    "why_no": "Voting Yea reasserts Congress's constitutional war powers to limit unauthorized military hostilities and mandate the withdrawal of U.S. armed forces.",
+    "trump_signal": "Voting Nay aligns with President Trump's defense of expansive presidential authority over military operations and opposition to legislative constraints on executive war powers.",
+    "tags": [
+      "War Powers Resolution",
+      "Iran",
+      "Foreign Policy",
+      "Military Engagement",
+      "Executive Power"
+    ],
+    "enriched": "2026-12-05T13:43:53.711Z"
+  },
+  "2026-11-19-hr-2347-hr-2347-as-amended": {
+    "summary": "This legislation aims to exclude from taxable income any damages received for sexual assault or harassment, excluding punitive damages.",
+    "why_yes": "Voting Yea supports victims of sexual assault or harassment by providing them with potential tax relief for damages received.",
+    "why_no": "Voting Nay argues that this bill may discourage victims from coming forward due to potential financial incentives for doing so.",
+    "trump_signal": "Voting Yea aligns with Trump's stance on supporting victims of sexual assault and harassment.",
+    "tags": [
+      "Social Issues",
+      "Tax Law",
+      "Sexual Assault",
+      "Harassment"
+    ],
+    "enriched": "2026-12-05T13:42:29.682Z"
+  },
+  "2026-11-20-pn-1272-4-confirmation-richard-wesley-b": {
+    "summary": "This legislation is a confirmation vote for Richard Wesley Bennett to become a United States District Judge for the Southern District of Texas.",
+    "why_yes": "Voting Yea supports the nomination and appointment of a judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Richard Wesley Bennett as a judge, potentially due to concerns about his qualifications or judicial philosophy.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial appointments",
+      "confirmation vote",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-05T13:42:36.937Z"
+  },
+  "2026-11-20-pn-1272-5-confirmation-courtney-leigh-c": {
+    "summary": "This legislation is a confirmation vote for Courtney Leigh Coker to serve as a United States District Judge for the Northern District of Texas.",
+    "why_yes": "Voting Yea supports the confirmation of a new judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Courtney Leigh Coker as a judge in the Northern District of Texas.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial appointments",
+      "courts",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-05T13:42:44.029Z"
+  },
+  "2026-11-30-pn-1272-13-confirmation-kyle-frederick-r": {
+    "summary": "This legislation is a confirmation vote for Kyle Frederick Reardon to serve as a United States District Judge for the District of Alaska.",
+    "why_yes": "Voting Yea supports the confirmation of a new judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Kyle Frederick Reardon as a judge, potentially due to concerns about qualifications or judicial philosophy.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial appointments",
+      "courts",
+      "Alaska",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-05T13:42:51.227Z"
+  },
+  "2026-12-01-pn-1272-3-confirmation-daniel-lewis-bal": {
+    "summary": "This legislation is a confirmation vote for Daniel Lewis Ballou to become a United States District Judge for the Eastern District of Kentucky.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, which aligns with the President's power to appoint federal judges.",
+    "why_no": "Voting Nay opposes the confirmation of a specific nominee, potentially due to concerns about their qualifications or judicial philosophy.",
+    "trump_signal": "Voting Yea aligns with President Trump's agenda of appointing conservative judges to federal courts.",
+    "tags": [
+      "judicial nomination",
+      "eastern district of kentucky",
+      "trump agenda"
+    ],
+    "enriched": "2026-12-05T13:42:58.902Z"
+  },
+  "2026-12-01-pn-1272-7-confirmation-robert-e-long-": {
+    "summary": "This legislation is a confirmation vote for Robert E. Long, Jr. to become a United States District Judge for the Middle District of Florida.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, which is a standard process in the Senate.",
+    "why_no": "Voting Nay may be a statement of opposition to the nominee, Robert E. Long, Jr., for various reasons such as qualifications, political alignment, or other concerns.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda as the nominee, Robert E. Long, Jr., was nominated by President Trump.",
+    "tags": [
+      "judicial_nomination",
+      "Trump_agenda",
+      "Congress",
+      "Senate"
+    ],
+    "enriched": "2026-12-05T13:43:07.719Z"
+  },
+  "2026-12-02-pn-1272-8-confirmation-peter-m-mansfie": {
+    "summary": "This legislation is a confirmation vote for Peter M. Mansfield to become a United States District Judge for the Eastern District of Louisiana.",
+    "why_yes": "Voting Yea supports the appointment of a judge to fill a vacancy in the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of a specific individual as a judge, potentially due to concerns about their qualifications or judicial philosophy.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to federal courts.",
+    "tags": [
+      "judicial appointments",
+      "courts",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-05T13:43:14.950Z"
+  },
+  "2026-12-02-pn-1272-10-confirmation-jesus-a-osete-": {
+    "summary": "This legislation is a confirmation vote for Jesus A. Osete to become a United States District Judge for the Western District of Missouri.",
+    "why_yes": "Voting Yea supports the confirmation of a new judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of a new judge, potentially due to concerns about qualifications or political alignment.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial nominations",
+      "courts",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-05T13:43:21.903Z"
+  },
+  "2026-12-03-hjres-210-hj-res-210": {
+    "summary": "This legislation is a vote to disapprove a rule by the Environmental Protection Agency (EPA) that sets pollution control standards for ocean-going vessels at berth in California.",
+    "why_yes": "Voting Yea supports stricter regulations on pollution from ocean-going vessels.",
+    "why_no": "Voting Nay allows the EPA rule to stand, potentially allowing for less stringent pollution control standards for ocean-going vessels in California.",
+    "trump_signal": "Voting Yea aligns with President Trump's agenda of promoting environmental protection and reducing regulations.",
+    "tags": [
+      "Environmental Protection",
+      "Regulation",
+      "California",
+      "Ocean-Going Vessels"
+    ],
+    "enriched": "2026-12-05T13:43:29.910Z"
+  },
+  "2026-12-03-hjres-213-hj-res-213": {
+    "summary": "This legislation is a joint resolution to disapprove of a rule issued by the Environmental Protection Agency (EPA) regarding pollution control standards for nonroad engines in California.",
+    "why_yes": "Voting Yea supports states' rights to set their own pollution control standards, potentially overriding California's stricter standards.",
+    "why_no": "Voting Nay supports maintaining California's stricter pollution control standards for nonroad engines, which could lead to cleaner air in California and other states.",
+    "trump_signal": "Voting Yea aligns with President Trump's stance on reducing regulations and supporting states' rights.",
+    "tags": [
+      "Environmental Regulations",
+      "States' Rights",
+      "Air Pollution"
+    ],
+    "enriched": "2026-12-05T13:43:38.104Z"
   }
 }

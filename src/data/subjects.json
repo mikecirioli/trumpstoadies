@@ -6643,5 +6643,21 @@
     "type": "Admin Official",
     "party": "Republican",
     "description": "UN Ambassador"
+  },
+  {
+    "id": "A000440",
+    "name": "Alan Armstrong",
+    "type": "Senator",
+    "state": "OK",
+    "party": "Republican",
+    "description": "Senator for OK."
+  },
+  {
+    "id": "G000441",
+    "name": "Darline Graham",
+    "type": "Senator",
+    "state": "SC",
+    "party": "Republican",
+    "description": "Senator for SC."
   }
 ]

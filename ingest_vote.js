@@ -123,7 +123,8 @@ function classifyAlignment(partyVotes, proVote) {
 
 async function ingestHouse(yearRoll, topic, forceOppose, prefix) {
     const [year, roll] = yearRoll.split('/');
-    const url = `https://clerk.house.gov/cgi-bin/vote.asp?year=${year}&rollnumber=${roll}`;
+    const rollPadded = roll.padStart(3, '0');
+    const url = `https://clerk.house.gov/evs/${year}/roll${rollPadded}.xml`;
     console.log(`Fetching House vote: ${url}`);
 
     const xml = await fetchUrl(url);

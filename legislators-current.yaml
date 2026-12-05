@@ -28873,6 +28873,7 @@
     phone: 202-225-5355
 - id:
     bioguide: H001082
+    lis: S442
     fec:
     - H8OK01157
     govtrack: 412748
@@ -41360,3 +41361,32 @@
     address: 1318 Longworth House Office Building Washington DC 20515-4318
     office: 1318 Longworth House Office Building
     phone: 202-225-3816
+
+- id:
+    bioguide: A000440
+    lis: S440
+  name:
+    first: Alan
+    last: Armstrong
+    official_full: Alan Armstrong
+  terms:
+  - type: sen
+    start: '2026-10-01'
+    end: '2027-01-03'
+    state: OK
+    class: 2
+    party: Republican
+- id:
+    bioguide: G000441
+    lis: S441
+  name:
+    first: Darline
+    last: Graham
+    official_full: Darline Graham
+  terms:
+  - type: sen
+    start: '2026-10-01'
+    end: '2027-01-03'
+    state: SC
+    class: 2
+    party: Republican

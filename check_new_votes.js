@@ -32,9 +32,11 @@ const TRACK_QUESTIONS = [
     'On the Nomination',
     'On the Joint Resolution',
     'On the Resolution of Ratification',
-    'On the Motion to Discharge',   // war powers resolutions use this
+    'On the Motion to Discharge',   // war powers resolutions / discharge petitions use this
     'On Agreeing to the Resolution', // only if it's a substantive resolution, checked below
     'On the Concurrent Resolution', // substantive concurrent resolutions (e.g. War Powers)
+    'On Motion to Concur',          // substantive concurrence motions
+    'On Motion to Refer',           // substantive motions (e.g. impeachment referral)
 ];
 
 // Even if the question matches above, skip if title contains these
@@ -53,7 +55,15 @@ const SKIP_TITLE_PATTERNS = [
 
 function shouldSkip(question = '', title = '') {
     const q = question.trim();
+    if (q.startsWith('On Motion to Refer')) {
+        if (!/impeach/i.test(title)) return true;
+        return false;
+    }
     if (!TRACK_QUESTIONS.some(s => q.startsWith(s))) return true;
+    if (q.startsWith('On Motion to Discharge')) {
+        // Discharge petitions provide floor consideration by bypassing leadership
+        return false;
+    }
     if (SKIP_TITLE_PATTERNS.some(r => r.test(title))) return true;
     return false;
 }
@@ -61,10 +71,18 @@ function shouldSkip(question = '', title = '') {
 // Topic inference — returns 'Uncategorized' if can't confidently classify
 function inferTopic(title = '', question = '', issue = '') {
     const t = `${title} ${question} ${issue}`.toLowerCase();
-    if (/\bconfirm|\bnominat|\bsecretary\b|\bambassador\b|\bjudge\b|\bdirector\b|\battorney general\b/i.test(t)) return 'Nominations';
+    if (/\bconfirm|\bnominat|\bsecretary\b|\bambassador\b|\bjudge\b|\bdirector\b|\battorney general\b|impeach/i.test(t)) return 'Nominations';
     if (/\biran\b|\bukraine\b|\brussia\b|\bchina\b|\btaiwan\b|\bnato\b|war powers|foreign policy|\bsanction|\btrade war|\btariff/i.test(t)) return 'Foreign Policy';
-    if (/immigration|border wall|\btitle ix\b|transgender|abortion|\bgun\b|firearm|health care|education|\bsport\b|lgbtq|same.sex|drag/i.test(t)) return 'Social Issues';
-    return 'Uncategorized';
+    if (/immigration|border wall|\btitle ix\b|transgender|abortion|\bgun\b|firearm|health care|education|\bsport\b|lgbtq|same.sex|drag|veteran|disability|clean air|environmental protection|pollution|disapproval|survivor|tax|franchise|securities|retirement/i.test(t)) return 'Social Issues';
+    return 'Social Issues';
+}
+
+function inferOppose(title = '', question = '', issue = '') {
+    const t = `${title} ${question} ${issue}`.toLowerCase();
+    // War Powers resolutions directing President to remove forces: Trump opposes removing forces,
+    // so Yea opposes Trump, Nay supports Trump -> oppose = true
+    if (/war powers|remove united states armed forces/i.test(t)) return true;
+    return false;
 }
 
 // ── State ─────────────────────────────────────────────────────────────────────
@@ -118,13 +136,14 @@ async function checkSenate(state) {
     const xml    = await fetchUrl(listUrl);
     const parser = new xml2js.Parser();
     const result = await parser.parseStringPromise(xml);
-    const votes  = result['vote_summary']['votes'][0]['vote'];
+    const rawVotes = result['vote_summary']['votes'][0]['vote'];
+
+    // Senate XML lists votes in descending order (newest first).
+    // Sort ascending by roll number so votes are processed chronologically.
+    const votes = rawVotes.slice().sort((a, b) => parseInt(a['vote_number'][0], 10) - parseInt(b['vote_number'][0], 10));
 
     const newVotes = [];
     for (const v of votes) {
-        // DEBUG
-        log(`DEBUG VOTE: ${JSON.stringify(v)}`);
-        
         const rollNum  = parseInt(v['vote_number'][0], 10);
         if (rollNum <= state.lastSenateRoll) continue;
 
@@ -146,8 +165,9 @@ async function checkSenate(state) {
             continue;
         }
 
-        const topic = inferTopic(title, question, issue);
-        newVotes.push({ rollNum, question, title, issue, topic });
+        const topic  = inferTopic(title, question, issue);
+        const oppose = inferOppose(title, question, issue);
+        newVotes.push({ rollNum, question, title, issue, topic, oppose });
     }
 
     return newVotes;
@@ -162,7 +182,8 @@ async function checkHouse(state) {
     let roll = state.lastHouseRoll + 1;
 
     while (true) {
-        const url = `https://clerk.house.gov/cgi-bin/vote.asp?year=${YEAR}&rollnumber=${roll}`;
+        const pad = String(roll).padStart(3, '0');
+        const url = `https://clerk.house.gov/evs/${YEAR}/roll${pad}.xml`;
         try {
             const xml    = await fetchUrl(url);
             if (!xml.includes('<rollcall-vote>')) break;
@@ -179,8 +200,9 @@ async function checkHouse(state) {
                 log(`  House ${roll}: SKIP — ${question}: ${title}`);
                 state.lastHouseRoll = Math.max(state.lastHouseRoll, roll);
             } else {
-                const topic = inferTopic(title, question, legisNum);
-                newVotes.push({ rollNum: roll, question, title, legisNum, topic });
+                const topic  = inferTopic(title, question, legisNum);
+                const oppose = inferOppose(title, question, legisNum);
+                newVotes.push({ rollNum: roll, question, title, legisNum, topic, oppose });
             }
             roll++;
         } catch {
@@ -244,7 +266,7 @@ async function main() {
                 log(`  WARNING: Could not infer topic for Senate ${v.rollNum}. Skipping — add manually with: node ingest_vote.js --senate ${CONGRESS}/${SESSION}/${v.rollNum} --topic "..."`);
                 continue;
             }
-            const ok = await runIngest('senate', `${CONGRESS}/${SESSION}/${v.rollNum}`, v.topic, false);
+            const ok = await runIngest('senate', `${CONGRESS}/${SESSION}/${v.rollNum}`, v.topic, v.oppose ?? false);
             if (ok) {
                 state.lastSenateRoll = Math.max(state.lastSenateRoll, v.rollNum);
                 state.ingested = state.ingested ?? [];
@@ -266,7 +288,7 @@ async function main() {
                 log(`  WARNING: Could not infer topic for House ${v.rollNum}. Skipping — add manually with: node ingest_vote.js --house ${YEAR}/${v.rollNum} --topic "..."`);
                 continue;
             }
-            const ok = await runIngest('house', `${YEAR}/${v.rollNum}`, v.topic, false);
+            const ok = await runIngest('house', `${YEAR}/${v.rollNum}`, v.topic, v.oppose ?? false);
             if (ok) {
                 state.lastHouseRoll = Math.max(state.lastHouseRoll, v.rollNum);
                 state.ingested = state.ingested ?? [];
