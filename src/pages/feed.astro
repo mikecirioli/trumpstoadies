@@ -110,14 +110,14 @@ const topics = [...new Set(events.map((e: any) => e.topic))];
 				)}
 
                 <div class="vote-breakdown">
-                    <div class="vote-bubble yea">
+                    <div class={`vote-bubble ${event.yeaR > event.yeaD ? 'party-republican' : event.yeaD > event.yeaR ? 'party-democrat' : 'party-neutral'}`}>
                         <div class="bubble-total">{event.yeaTotal} Yea</div>
                         <div class="bubble-parties">
                             <span class="party-r">R: {event.yeaR}</span>
                             <span class="party-d">D: {event.yeaD}</span>
                         </div>
                     </div>
-                    <div class="vote-bubble nay">
+                    <div class={`vote-bubble ${event.nayR > event.nayD ? 'party-republican' : event.nayD > event.nayR ? 'party-democrat' : 'party-neutral'}`}>
                         <div class="bubble-total">{event.nayTotal} Nay</div>
                         <div class="bubble-parties">
                             <span class="party-r">R: {event.nayR}</span>
@@ -320,22 +320,27 @@ const topics = [...new Set(events.map((e: any) => e.topic))];
         text-align: center;
         border: 1px solid transparent;
     }
-    .vote-bubble.yea {
+    .vote-bubble.party-republican {
         background: #fdf2f2;
         border-color: #f5b7b1;
     }
-    .vote-bubble.nay {
+    .vote-bubble.party-republican .bubble-total {
+        color: #c0392b;
+    }
+    .vote-bubble.party-democrat {
         background: #ebf5fb;
         border-color: #a9cce3;
     }
-    .bubble-total {
-        font-size: 1.4rem;
-        font-weight: 900;
-        line-height: 1.1;
-        margin-bottom: 0.4rem;
+    .vote-bubble.party-democrat .bubble-total {
+        color: #2980b9;
     }
-    .vote-bubble.yea .bubble-total { color: #c0392b; }
-    .vote-bubble.nay .bubble-total { color: #2980b9; }
+    .vote-bubble.party-neutral {
+        background: #f8f9fa;
+        border-color: #e2e8f0;
+    }
+    .vote-bubble.party-neutral .bubble-total {
+        color: #4a5568;
+    }
     .bubble-parties {
         display: flex;
         justify-content: center;
