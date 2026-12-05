@@ -11,7 +11,7 @@
  * can be reviewed later. Re-running clears the flag and retries them.
  */
 
-import { readFileSync, writeFileSync, existsSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'fs';
 import { execSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
@@ -35,7 +35,7 @@ const MAX_RETRIES = 3;  // max attempts per event before flagging as failed
 function log(msg) {
     const line = `[${new Date().toISOString()}] [enrich] ${msg}`;
     console.log(line);
-    try { require('fs').appendFileSync(LOG_FILE, line + '\n'); } catch {}
+    try { appendFileSync(LOG_FILE, line + '\n'); } catch {}
 }
 
 // ── Find working Ollama host ──────────────────────────────────────────────────
