@@ -1,5 +1,41 @@
 # CONTINUE.md - Trump's Toadies Project
 
+## December 18, 2026 Ingestion & Lame-Duck Vote Refresh
+
+### 1. Ingestion of Floor Votes (Dec 8 – Dec 18, 2026)
+* **House of Representatives (3 substantive votes ingested, Rolls 354–364)**:
+  * Roll 354 (2026-12-10): H.Con.Res. 126 (Directing the President pursuant to War Powers Resolution to remove US Armed Forces from hostilities with Iran; oppose=true, pro-Trump: Nay; R: 207-4, D: 0-209).
+  * Roll 355 (2026-12-11): H.R. 11270 (Farm, Food, and National Security Act / Farm Bill passage; bipartisan neutral; R: 168-43, D: 207-0).
+  * Roll 364 (2026-12-15): S. 4668 (Protect College Sports Act passage; pro-Trump: Yea; R: 191-21, D: 26-184).
+* **Senate (8 substantive votes ingested, Rolls 296–317)**:
+  * Judicial Nominations:
+    * Roll 296 (2026-12-08): PN 1272-11 (Confirmation: Trevor Scott Pemberton to be U.S. District Judge for the Northern District of Oklahoma; R: 53-0, D: 0-41).
+    * Roll 301 (2026-12-10): PN 1272-16 (Confirmation: Zachary Paul West to be U.S. District Judge for the Eastern District of Oklahoma; R: 51-0, D: 0-44).
+    * Roll 308 (2026-12-15): PN 1478 (Confirmation: James Cody Hiland to be U.S. Circuit Judge for the Eighth Circuit; R: 51-0, D: 0-45).
+    * Roll 310 (2026-12-16): PN 1272-2 (Confirmation: Philip Axt to be U.S. District Judge for the District of North Dakota; R: 51-0, D: 0-45).
+    * Roll 312 (2026-12-16): PN 1272-1 (Confirmation: Samuel D. Adkisson to be U.S. District Judge for the Eastern District of Tennessee; R: 50-0, D: 0-44).
+    * Roll 314 (2026-12-16): PN 1505-2 (Confirmation: William Grayson Lambert to be U.S. District Judge for the District of South Carolina; R: 49-0, D: 0-40).
+  * Substantive Floor Resolutions & Bills:
+    * Roll 302 (2026-12-10): S.Res. 932 (Motion to Discharge from Foreign Relations Committee a resolution requesting information on Venezuela's human rights practices; opposition held; D: 43-1, R: 1-49).
+    * Roll 317 (2026-12-18): H.R. 11270 (Farm, Food, and National Security Act / Farm Bill passage; bipartisan neutral; R: 42-9, D: 44-0).
+
+### 2. Lawmaker Mappings for Newly Seated Members
+* Identified and mapped 7 newly seated members across Senate and House:
+  * **Senate**: Sherrod Brown (D-OH, bioguide `B000944`, LIS `S307`).
+  * **House**: Everton Blair Jr. (D-GA-13, `B001328`), Clay Fuller (R-GA-14, `F000485`), James Gallagher (R-CA-1, `G000607`), Analilia Mejia (D-NJ-11, `M001246`), Mark Tedford (R-OK-1, `T000493`), Aisha Wahab (D-CA-14, `W000832`).
+* Added roster records to `legislators-current.yaml` and `src/data/subjects.json`.
+* Re-ingested all affected roll calls with 100% match rate (0 unmatched).
+
+### 3. Data & Deployments
+* **Enrichment**: Enriched all 11 newly ingested events via Ollama (`mistral:7b-instruct`) with summaries, Trump alignment signals, and balanced arguments. Total events in `events_meta.json`: 296.
+* **Rankings Recomputed**: 89,092 total actions across 288 substantive tracked votes (96 Senate, 192 House) spanning 541 lawmakers (103 senators, 438 representatives).
+* **Production Status**:
+  * Built cleanly (`npm run build` - 870 pages).
+  * Synced to Optiplex mirror (`/export/homeassistant/trumpstoadies/dist/`).
+  * Pushed to `origin/main` for automated deployment to GitHub Pages (`trumpstoadies.com`).
+
+---
+
 ## December 5, 2026 Ingestion & Post-Election Floor Vote Refresh
 
 ### 1. Ingestion of Post-Election Lame-Duck Votes (Nov 16 – Dec 3, 2026)

@@ -3609,5 +3609,146 @@
       "Air Pollution"
     ],
     "enriched": "2026-12-05T13:43:38.104Z"
+  },
+  "2026-12-08-pn-1272-11-confirmation-trevor-scott-pem": {
+    "summary": "This legislation is a confirmation vote for Trevor Scott Pemberton to be a United States District Judge for the Northern District of Oklahoma.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, which is a key part of the President's agenda.",
+    "why_no": "Voting Nay may be a way to express opposition to the nominee or the judicial philosophy they represent.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda as he has the power to nominate federal judges, and this vote is a part of that process.",
+    "tags": [
+      "judicial nomination",
+      "Trump agenda",
+      "Congress vote"
+    ],
+    "enriched": "2026-12-18T17:57:33.235Z"
+  },
+  "2026-12-10-pn-1272-16-confirmation-zachary-paul-wes": {
+    "summary": "This legislation is a confirmation vote for Zachary Paul West to become a United States District Judge for the Eastern District of Oklahoma.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, which aligns with the President's power to appoint federal judges.",
+    "why_no": "Voting Nay opposes the confirmation of a specific nominee, in this case, Zachary Paul West, for a federal judicial position.",
+    "trump_signal": "Voting Yea aligns with President Trump's power to appoint federal judges, as part of his executive authority.",
+    "tags": [
+      "judicial nomination",
+      "eastern district of oklahoma",
+      "trump agenda"
+    ],
+    "enriched": "2026-12-18T17:57:40.584Z"
+  },
+  "2026-12-10-sres-932-motion-to-discharge-sres-932": {
+    "summary": "This legislation requests the U.S. government to provide a report on Venezuela's human rights practices, as per section 502B(c) of the Foreign Assistance Act of 1961.",
+    "why_yes": "Voting Yea supports the call for accountability and improvement of human rights in Venezuela.",
+    "why_no": "Voting Nay might be seen as a lack of concern for human rights issues in Venezuela.",
+    "trump_signal": "Trump has been critical of the Venezuelan government and has supported efforts to address human rights abuses in the country.",
+    "tags": [
+      "human rights",
+      "Venezuela",
+      "Foreign Policy",
+      "Trump"
+    ],
+    "enriched": "2026-12-18T17:57:47.921Z"
+  },
+  "2026-12-15-pn-1478-confirmation-james-cody-hilan": {
+    "summary": "This legislation is a confirmation vote for James Cody Hiland to become a United States Circuit Judge for the Eighth Circuit.",
+    "why_yes": "Voting Yea supports the nomination of a judge who, if confirmed, will serve on the federal court.",
+    "why_no": "Voting Nay opposes the confirmation of a judge who may not align with the Senator's judicial philosophy or political views.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda as the President has the power to nominate federal judges.",
+    "tags": [
+      "judicial nomination",
+      "Eighth Circuit",
+      "federal court"
+    ],
+    "enriched": "2026-12-18T17:57:55.022Z"
+  },
+  "2026-12-16-pn-1272-2-confirmation-philip-axt-of-n": {
+    "summary": "This legislation is a confirmation vote for Philip Axt to become a United States District Judge for the District of North Dakota.",
+    "why_yes": "Voting Yea supports the nomination and appointment of a judge to serve in the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Philip Axt as a judge, potentially due to concerns about his qualifications or judicial philosophy.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial nomination",
+      "court appointment",
+      "North Dakota",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-18T17:58:02.182Z"
+  },
+  "2026-12-16-pn-1272-1-confirmation-samuel-d-adkiss": {
+    "summary": "This legislation is a confirmation vote for Samuel D. Adkisson to serve as a United States District Judge for the Eastern District of Tennessee.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, which is a key part of the President's agenda.",
+    "why_no": "Voting Nay may be a statement of opposition to the nominee or a stance against the current administration's judicial appointments.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing judges who may share his conservative judicial philosophy.",
+    "tags": [
+      "judicial nomination",
+      "eastern district of tennessee",
+      "trump agenda"
+    ],
+    "enriched": "2026-12-18T17:58:09.937Z"
+  },
+  "2026-12-16-pn-1505-2-confirmation-william-grayson-": {
+    "summary": "This legislation is a confirmation vote for William Grayson Lambert to become a United States District Judge for the District of South Carolina.",
+    "why_yes": "Voting Yea supports the nomination and appointment of a judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of William Grayson Lambert as a judge, potentially due to concerns about qualifications, ideology, or other factors.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial nominations",
+      "South Carolina",
+      "federal courts",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-18T17:58:17.548Z"
+  },
+  "2026-12-18-hr-11270-hr-11270": {
+    "summary": "This legislation aims to reform and continue agricultural and related programs of the Department of Agriculture through fiscal year 2031.",
+    "why_yes": "Voting Yea supports agricultural reform and continuation of programs that could potentially benefit farmers and rural communities.",
+    "why_no": "Voting Nay could be seen as opposing agricultural reform and the continuation of programs that some may argue are necessary for the agricultural sector and rural communities.",
+    "trump_signal": "Trump has expressed support for agricultural programs and initiatives, making a Yea vote align with his stated positions.",
+    "tags": [
+      "Agriculture",
+      "Reform",
+      "Department of Agriculture",
+      "Fiscal Year 2031"
+    ],
+    "enriched": "2026-12-18T17:58:25.535Z"
+  },
+  "2026-12-10-h-con-res-126-directing-the-president-pursu": {
+    "summary": "This legislation directs the President to remove U.S. Armed Forces from hostilities with Iran, as per section 5(c) of the War Powers Resolution.",
+    "why_yes": "Voting Yea supports limiting the use of military force without explicit congressional authorization, aligning with calls for checks and balances on executive power.",
+    "why_no": "Voting Nay could be seen as supporting continued military engagement in Iran without explicit congressional approval, potentially raising concerns about constitutional oversight.",
+    "trump_signal": "Voting Yea aligns with Trump's stance on asserting executive power, but in this case, it also aligns with his expressed desire to de-escalate tensions with Iran.",
+    "tags": [
+      "War Powers Resolution",
+      "Iran",
+      "Military Action",
+      "Congressional Authorization",
+      "Executive Power"
+    ],
+    "enriched": "2026-12-18T17:58:35.346Z"
+  },
+  "2026-12-11-h-r-11270-farm-food-and-national-secur": {
+    "summary": "This legislation aims to strengthen the U.S. food system, farm economy, and national security by providing funding for various agricultural programs, improving food safety, and enhancing rural infrastructure.",
+    "why_yes": "Voting Yea supports Trump's agenda of promoting American agriculture and ensuring food security.",
+    "why_no": "Voting Nay could be seen as opposing efforts to strengthen the U.S. food system and rural infrastructure.",
+    "trump_signal": "The bill aligns with Trump's focus on American agriculture and economic growth.",
+    "tags": [
+      "Agriculture",
+      "Food Security",
+      "National Security",
+      "Economic Growth",
+      "Trump Agenda"
+    ],
+    "enriched": "2026-12-18T17:58:43.084Z"
+  },
+  "2026-12-15-s-4668-protect-college-sports-act": {
+    "summary": "This legislation, S.4668: Protect College Sports Act, aims to protect student-athletes' rights by ensuring they receive fair compensation and education-related benefits.",
+    "why_yes": "Voting Yea supports student-athletes' rights and fairness in college sports.",
+    "why_no": "Voting Nay may be perceived as against student-athletes' rights and fairness in college sports.",
+    "trump_signal": "Aligns with Trump's stance on supporting American athletes and promoting fairness.",
+    "tags": [
+      "College Sports",
+      "Student-Athletes",
+      "Fair Compensation",
+      "Education Benefits"
+    ],
+    "enriched": "2026-12-18T17:58:50.838Z"
   }
 }

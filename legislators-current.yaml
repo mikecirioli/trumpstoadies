@@ -41390,3 +41390,96 @@
     state: SC
     class: 2
     party: Republican
+- id:
+    bioguide: B000944
+    lis: S307
+  name:
+    first: Sherrod
+    last: Brown
+    official_full: Sherrod Brown
+  terms:
+  - type: sen
+    start: '2026-11-15'
+    end: '2029-01-03'
+    state: OH
+    class: 3
+    party: Democrat
+- id:
+    bioguide: B001328
+  name:
+    first: Everton
+    last: Blair
+    official_full: Everton L. Blair Jr.
+  terms:
+  - type: rep
+    start: '2026-09-01'
+    end: '2027-01-03'
+    state: GA
+    district: 13
+    party: Democrat
+- id:
+    bioguide: F000485
+  name:
+    first: Clay
+    last: Fuller
+    official_full: Clay Fuller
+  terms:
+  - type: rep
+    start: '2026-09-01'
+    end: '2027-01-03'
+    state: GA
+    district: 14
+    party: Republican
+- id:
+    bioguide: G000607
+  name:
+    first: James
+    last: Gallagher
+    official_full: James Gallagher
+  terms:
+  - type: rep
+    start: '2026-09-01'
+    end: '2027-01-03'
+    state: CA
+    district: 1
+    party: Republican
+- id:
+    bioguide: M001246
+  name:
+    first: Analilia
+    last: Mejia
+    official_full: Analilia Mejia
+  terms:
+  - type: rep
+    start: '2026-04-01'
+    end: '2027-01-03'
+    state: NJ
+    district: 11
+    party: Democrat
+- id:
+    bioguide: T000493
+  name:
+    first: Mark
+    last: Tedford
+    official_full: Mark Tedford
+  terms:
+  - type: rep
+    start: '2026-11-01'
+    end: '2027-01-03'
+    state: OK
+    district: 1
+    party: Republican
+- id:
+    bioguide: W000832
+  name:
+    first: Aisha
+    last: Wahab
+    official_full: Aisha Wahab
+  terms:
+  - type: rep
+    start: '2026-09-01'
+    end: '2027-01-03'
+    state: CA
+    district: 14
+    party: Democrat
+

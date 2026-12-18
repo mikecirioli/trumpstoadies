@@ -6659,5 +6659,68 @@
     "state": "SC",
     "party": "Republican",
     "description": "Senator for SC."
+  },
+  {
+    "id": "B000944",
+    "name": "Sherrod Brown",
+    "type": "Senator",
+    "state": "OH",
+    "party": "Democrat",
+    "description": "Senator for OH.",
+    "url": "https://www.brown.senate.gov"
+  },
+  {
+    "id": "B001328",
+    "name": "Everton Blair Jr.",
+    "type": "Representative",
+    "state": "GA",
+    "party": "Democrat",
+    "description": "Representative for GA.",
+    "url": "https://blair.house.gov"
+  },
+  {
+    "id": "F000485",
+    "name": "Clay Fuller",
+    "type": "Representative",
+    "state": "GA",
+    "party": "Republican",
+    "description": "Representative for GA.",
+    "url": "https://fuller.house.gov"
+  },
+  {
+    "id": "G000607",
+    "name": "James Gallagher",
+    "type": "Representative",
+    "state": "CA",
+    "party": "Republican",
+    "description": "Representative for CA.",
+    "url": "https://gallagher.house.gov"
+  },
+  {
+    "id": "M001246",
+    "name": "Analilia Mejia",
+    "type": "Representative",
+    "state": "NJ",
+    "party": "Democrat",
+    "description": "Representative for NJ.",
+    "url": "https://mejia.house.gov"
+  },
+  {
+    "id": "T000493",
+    "name": "Mark Tedford",
+    "type": "Representative",
+    "state": "OK",
+    "party": "Republican",
+    "description": "Representative for OK.",
+    "url": "https://tedford.house.gov"
+  },
+  {
+    "id": "W000832",
+    "name": "Aisha Wahab",
+    "type": "Representative",
+    "state": "CA",
+    "party": "Democrat",
+    "description": "Representative for CA.",
+    "url": "https://wahab.house.gov"
   }
 ]
