@@ -50,6 +50,8 @@ const getMajorityParty = (actions) => {
 
 const proMajorityParty = getMajorityParty(proActions);
 const antiMajorityParty = getMajorityParty(antiActions);
+const proVoteText = proActions[0]?.title.split(' on ')[0].replace(/^Voted\s+/, '') || 'Yea';
+const antiVoteText = antiActions[0]?.title.split(' on ')[0].replace(/^Voted\s+/, '') || 'Nay';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pageDescription = meta?.summary || event.description || `Roll-call vote results and Trump loyalty breakdown for ${event.title} in the 119th Congress.`;
 ---
@@ -114,10 +116,10 @@ const pageDescription = meta?.summary || event.description || `Roll-call vote re
         {proActions.length > 0 && (
             <div class="action-column pro-column">
                 <div class={`column-header party-${proMajorityParty.toLowerCase()}`}>
-                    <h3>Yay</h3>
+                    <h3>{proVoteText}</h3>
                     <span class="count">{proActions.length}</span>
                 </div>
-                <p class="column-desc">Voted Yea on this measure.</p>
+                <p class="column-desc">Voted {proVoteText} on this measure.</p>
                 <div class="subject-list">
                     {proActions.map(action => (
                         <a href={`${base}/subjects/${action.subject?.id}/`} class="subject-row">
@@ -136,10 +138,10 @@ const pageDescription = meta?.summary || event.description || `Roll-call vote re
         {antiActions.length > 0 && (
             <div class="action-column anti-column">
                 <div class={`column-header party-${antiMajorityParty.toLowerCase()}`}>
-                    <h3>Nay</h3>
+                    <h3>{antiVoteText}</h3>
                     <span class="count">{antiActions.length}</span>
                 </div>
-                <p class="column-desc">Voted Nay on this measure.</p>
+                <p class="column-desc">Voted {antiVoteText} on this measure.</p>
                 <div class="subject-list">
                     {antiActions.map(action => (
                         <a href={`${base}/subjects/${action.subject?.id}/`} class="subject-row">

@@ -3750,5 +3750,123 @@
       "Education Benefits"
     ],
     "enriched": "2026-12-18T17:58:50.838Z"
+  },
+  "2026-12-18-pn-1429-5-confirmation-joseph-patrick-f": {
+    "summary": "This legislation is a confirmation vote for Joseph Patrick Falvey to become a United States District Judge for the Northern District of Indiana.",
+    "why_yes": "Voting Yea supports the nomination and appointment of a judge to serve in the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Joseph Patrick Falvey as a judge in the Northern District of Indiana.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial nominations",
+      "federal courts",
+      "Indiana",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-18T22:35:52.142Z"
+  },
+  "2026-12-17-hr-185-shall-the-bill-hr-185-pass-": {
+    "summary": "This legislation amends the Epstein Files Transparency Act to strengthen the enforcement of the act by state attorneys general, and for other purposes.",
+    "why_yes": "Voting Yea supports increased transparency and accountability in investigations related to high-profile cases.",
+    "why_no": "Voting Nay may be seen as opposing transparency and accountability in investigations related to high-profile cases.",
+    "trump_signal": "Voting Nay could be perceived as aligning with Trump's stance on supporting accountability and transparency, given his interest in the Epstein case.",
+    "tags": [
+      "Epstein",
+      "Transparency",
+      "Accountability",
+      "Investigations",
+      "Legislation"
+    ],
+    "enriched": "2026-12-18T22:35:59.660Z"
+  },
+  "2026-12-16-h-r-11244-michael-d-rogers-national-def": {
+    "summary": "This legislation, H.R.11244, is the Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027. It outlines the budget and expenditures for the U.S. Department of Defense for the upcoming fiscal year.",
+    "why_yes": "Voting Yea supports the military and national defense, ensuring adequate funding for U.S. armed forces and their operations.",
+    "why_no": "Voting Nay could be seen as a stance against increased military spending or a desire for a different approach to national defense.",
+    "trump_signal": "Voting Yea aligns with Trump's focus on military strength and border security, as the bill includes provisions related to both.",
+    "tags": [
+      "National Defense",
+      "Military Spending",
+      "Border Security"
+    ],
+    "enriched": "2026-12-18T22:34:08.865Z"
+  },
+  "2026-12-16-h-r-11158-unaccompanied-children-protect": {
+    "summary": "This legislation aims to enhance protections and accountability for unaccompanied children in the immigration process.",
+    "why_yes": "Voting Yea supports stricter oversight and protection of unaccompanied children, aligning with concerns about border security and child welfare.",
+    "why_no": "Voting Nay allows for the current system to remain in place, potentially raising concerns about the treatment and protection of unaccompanied children.",
+    "trump_signal": "Voting Yea aligns with President Trump's focus on border security and immigration policy.",
+    "tags": [
+      "immigration",
+      "border security",
+      "child protection",
+      "legislation"
+    ],
+    "enriched": "2026-12-18T22:34:16.016Z"
+  },
+  "2026-12-16-h-r-11115-fuel-freedom-act": {
+    "summary": "The Fuel Freedom Act aims to allow the sale and use of alternative fuels, such as natural gas and propane, in vehicles and appliances currently designed to run on gasoline or diesel.",
+    "why_yes": "Supporters argue that this bill could increase energy independence and reduce greenhouse gas emissions by promoting the use of cleaner-burning fuels.",
+    "why_no": "Opponents may argue that the bill could potentially weaken regulations and safety standards for vehicles and appliances, leading to potential risks and inefficiencies.",
+    "trump_signal": "The bill aligns with Trump's agenda of promoting energy independence and reducing regulations.",
+    "tags": [
+      "energy policy",
+      "environment",
+      "regulation"
+    ],
+    "enriched": "2026-12-18T22:34:23.820Z"
+  },
+  "2026-12-16-h-j-res-152-proposing-an-amendment-to-the-": {
+    "summary": "This legislation proposes a constitutional amendment to ensure only U.S. citizens can vote in federal elections.",
+    "why_yes": "Supporters argue that this amendment is necessary to protect the integrity and fairness of federal elections.",
+    "why_no": "Opponents may argue that this amendment could disenfranchise eligible voters, such as legal permanent residents.",
+    "trump_signal": "President Trump has expressed support for voter ID laws and measures to prevent voter fraud, which this amendment aligns with.",
+    "tags": [
+      "voting rights",
+      "constitutional amendment",
+      "elections",
+      "citizenship",
+      "voter ID"
+    ],
+    "enriched": "2026-12-18T22:34:31.230Z"
+  },
+  "2026-12-16-h-r-4931-to-authorize-the-secretary-of-": {
+    "summary": "This legislation allows the Secretary of the Interior to extend existing leases within National Parks without reopening them to bidding.",
+    "why_yes": "Supporters argue that this bill simplifies the process of extending leases, reducing bureaucratic red tape and potentially encouraging economic development within National Parks.",
+    "why_no": "Opponents contend that bypassing the bidding process could lead to less transparent and potentially less beneficial deals for the National Park System.",
+    "trump_signal": "The bill aligns with Trump's agenda of promoting economic development and reducing regulatory burdens.",
+    "tags": [
+      "National Parks",
+      "Leases",
+      "Economic Development",
+      "Regulatory Reform"
+    ],
+    "enriched": "2026-12-18T22:34:39.102Z"
+  },
+  "2026-12-16-h-r-11346-dc-violent-crime-accountabil": {
+    "summary": "This legislation aims to expand the federal government's ability to prosecute violent crimes in the District of Columbia, bypassing local jurisdiction in certain cases.",
+    "why_yes": "Supporters argue that this bill will help combat violent crime in the District of Columbia by ensuring that federal resources can be used to prosecute serious offenses.",
+    "why_no": "Opponents contend that the bill infringes on local control and undermines the District's ability to manage its own criminal justice system.",
+    "trump_signal": "President Trump has expressed support for measures that increase law enforcement powers and address crime in urban areas.",
+    "tags": [
+      "crime",
+      "District of Columbia",
+      "law enforcement",
+      "local control"
+    ],
+    "enriched": "2026-12-18T22:34:47.319Z"
+  },
+  "2026-12-17-h-r-185-epstein-files-transparency-act": {
+    "summary": "This legislation aims to ensure the release of documents related to the Jeffrey Epstein case, promoting transparency and accountability.",
+    "why_yes": "Voting Yea supports the public's right to know about the Epstein case and its related investigations.",
+    "why_no": "Voting Nay could be interpreted as an attempt to obstruct transparency and accountability in the Epstein case.",
+    "trump_signal": "Given Trump's interest in the Epstein case and his stance on transparency, a Nay vote might align with his positions.",
+    "tags": [
+      "Epstein",
+      "Transparency",
+      "Accountability",
+      "Justice",
+      "Congressional Vote"
+    ],
+    "enriched": "2026-12-18T22:36:07.053Z"
   }
 }

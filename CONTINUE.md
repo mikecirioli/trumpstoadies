@@ -1,5 +1,56 @@
 # CONTINUE.md - Trump's Toadies Project
 
+## December 18, 2026 Late-December Vote Ingestion, SEO & Sitemaps
+
+### 1. SEO & Search Engine Submission
+* **Astro Sitemap Integration**:
+  * Installed `@astrojs/sitemap` (`^3.7.8`) and registered in `astro.config.mjs` with canonical site `https://trumpstoadies.com`.
+  * Generates `dist/sitemap-index.xml` and `dist/sitemap-0.xml` covering all 879 static pages (events, member scorecards, state delegations, rankings, issues, and feed).
+  * Added `public/robots.txt` referencing `https://trumpstoadies.com/sitemap-index.xml`.
+  * Added JSON-LD Schema.org `WebSite` metadata, canonical URLs, and Google/Bing verification meta tags to `Layout.astro`.
+* **IndexNow Protocol**:
+  * Generated IndexNow API key file `public/e805af2ec3dcaf420ad20659cce66847.txt`.
+  * Created `submit_indexnow.js` script (`npm run submit:indexnow`) targeting both `api.indexnow.org` and `bing.com/indexnow`.
+  * Successfully submitted 870+ URLs to IndexNow (HTTP 200 OK).
+* **Domain Clarification**: Canonical sitemaps and indexing are directed to `https://trumpstoadies.com`; alias domain `trumpsbootlickers.com` forwards via 301.
+
+### 2. Ingestion of Missing Floor Votes (Dec 16 – Dec 18, 2026)
+* **House of Representatives (7 substantive votes ingested, Rolls 366–379)**:
+  * Roll 366 (2026-12-16): H.R. 11244 NDAA FY2027 passage under suspension (Foreign Policy, R: 200-15, D: 4-201).
+  * Roll 370 (2026-12-16): H.R. 11158 Unaccompanied Children Protection and Accountability Act passage under suspension (Social Issues, R: 203-8, D: 0-205).
+  * Roll 371 (2026-12-16): H.R. 11115 Fuel Freedom Act passage under suspension (Social Issues, R: 114-97, D: 3-203).
+  * Roll 372 (2026-12-16): H.J.Res. 152 Proposing an amendment to the Constitution of the United States to ensure only citizens are eligible to vote in Federal elections (Social Issues, R: 215-0, D: 34-173).
+  * Roll 373 (2026-12-16): H.R. 4931 Authorize the Secretary of the Interior to extend certain leases within National Park System without bidding (Social Issues, R: 211-4, D: 5-203).
+  * Roll 374 (2026-12-16): H.R. 11346 D.C. Violent Crime Accountability Act (Social Issues, R: 210-4, D: 6-202).
+  * Roll 379 (2026-12-17): H.R. 185 Epstein Files Transparency Act II Presidential Veto Override (`oppose = true`, pro-Trump: Nay to sustain veto; R: 5-204, D: 0-210).
+* **Senate (2 substantive votes ingested, Rolls 316–319)**:
+  * Roll 316 (2026-12-17): H.R. 185 Epstein Files Transparency Act II Presidential Veto Override (`oppose = true`, pro-Trump: Nay to sustain veto; R: 1-51, D: 0-45).
+  * Roll 319 (2026-12-18): PN 1429-5 Confirmation of Joseph Patrick Falvey to be U.S. District Judge for the Northern District of Indiana (R: 49-0, D: 0-39).
+  * Note on Roll 321: Eric James Hamilton nomination vote concluded on Dec 18, but Senate clerk XML remained unavailable (301 redirect to placeholder).
+
+### 3. Pipeline & Ingestion Enhancements
+* **Expanded Vote Tracking Patterns** in `check_new_votes.js`:
+  * Added `"On Motion to Suspend the Rules and Pass"`.
+  * Added veto override question formats: `"Passage, Objections of the President"` and `"On Overriding the Veto"`.
+  * Added `inferOppose()` detection for presidential veto overrides so Nay is properly scored as pro-administration.
+* **Safety Guards**: Added check for non-XML HTML redirect responses from Senate clerk and House XML in `ingest_vote.js`.
+* **Dynamic Event Column Headers** in `src/pages/events/[id].astro`:
+  * Replaced hardcoded "Yay" / "Nay" headers with dynamic `{proVoteText}` and `{antiVoteText}`, ensuring reverse/oppose bills (such as veto overrides where Nay = Pro) display correctly.
+* **Enrichment Robustness** in `enrich_pending.js`:
+  * Ground truth `isOpposeEvent` checks action alignments directly from `actions.json`.
+  * Increased Ollama timeout to 120s to allow cold model load into VRAM without aborting.
+
+### 4. Data Totals & Deployments
+* **Enrichment**: All 9 new events enriched via Ollama (`mistral:7b-instruct`). Total events in `events_meta.json`: 297.
+* **Actions & Rankings**: 92,227 total actions across 297 substantive tracked votes (98 Senate, 199 House) spanning 541 lawmakers.
+* **Production Status**:
+  * Built cleanly (`npm run build` - 879 pages).
+  * Synced to Optiplex mirror (`/export/homeassistant/trumpstoadies/dist/`).
+  * Deployed to GitHub Pages (`trumpstoadies.com`).
+  * Submitted 879 URLs via IndexNow.
+
+---
+
 ## December 18, 2026 Ingestion & Lame-Duck Vote Refresh
 
 ### 1. Ingestion of Floor Votes (Dec 8 – Dec 18, 2026)

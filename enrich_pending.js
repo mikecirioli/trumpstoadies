@@ -60,6 +60,12 @@ function isOpposeBill(desc) {
     return /direct the removal|terminat.*national emergency|terminate the national emergency/i.test(desc);
 }
 
+function isOpposeEvent(ev, actions) {
+    const sample = actions.find(a => a.eventId === ev.eventId && /yea|aye/i.test(a.title));
+    if (sample && sample.alignment === 'anti') return true;
+    return isOpposeBill(ev.rawDescription);
+}
+
 function buildPrompt(event, proVoteWord) {
     const antiVoteWord = proVoteWord === 'Yea' ? 'Nay' : 'Yea';
     return `You are a nonpartisan political analyst. Given this congressional vote:
@@ -68,13 +74,13 @@ Title: ${event.eventTitle}
 Full description: ${event.rawDescription}
 Topic: ${event.topic}
 Chamber: ${event.chamber}
-A "${proVoteWord}" vote is considered alignment with Trump's position.
+Note: A "${proVoteWord}" vote is considered alignment with Trump's position (voting "${antiVoteWord}" opposes Trump).
 
 Respond ONLY with valid JSON and no other text:
 {
   "summary": "2 sentences: what this legislation actually does in plain English",
-  "why_yes": "1 sentence: the strongest argument FOR voting ${proVoteWord} on this bill",
-  "why_no": "1 sentence: the strongest argument AGAINST voting ${proVoteWord} on this bill (i.e. for voting ${antiVoteWord})",
+  "why_yes": "1 sentence: the strongest argument FOR voting Yea on this bill",
+  "why_no": "1 sentence: the strongest argument FOR voting Nay on this bill",
   "trump_signal": "1 sentence: why voting ${proVoteWord} aligns with Trump's stated positions or agenda",
   "tags": ["tag1", "tag2", "tag3"]
 }`;
@@ -85,7 +91,7 @@ async function callOllama(ollamaHost, prompt) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ model: MODEL, prompt, stream: false, options: { temperature: 0.1 } }),
-        signal: AbortSignal.timeout(60000),
+        signal: AbortSignal.timeout(120000),
     });
     if (!res.ok) throw new Error(`Ollama HTTP ${res.status}`);
     return (await res.json()).response;
@@ -148,7 +154,7 @@ async function main() {
 
     for (let i = 0; i < pending.length; i++) {
         const ev = pending[i];
-        const isOppose   = isOpposeBill(ev.rawDescription);
+        const isOppose   = isOpposeEvent(ev, actions);
         const proVoteWord = isOppose ? 'Nay' : 'Yea';
         const attempts   = (meta[ev.eventId]?.attempts ?? 0) + 1;
 

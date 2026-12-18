@@ -37,6 +37,9 @@ const TRACK_QUESTIONS = [
     'On the Concurrent Resolution', // substantive concurrent resolutions (e.g. War Powers)
     'On Motion to Concur',          // substantive concurrence motions
     'On Motion to Refer',           // substantive motions (e.g. impeachment referral)
+    'On Motion to Suspend the Rules and Pass', // substantive bills passing under suspension
+    'Passage, Objections of the President',    // Presidential veto override in House
+    'On Overriding the Veto',                  // Presidential veto override in Senate
 ];
 
 // Even if the question matches above, skip if title contains these
@@ -82,6 +85,9 @@ function inferOppose(title = '', question = '', issue = '') {
     // War Powers resolutions directing President to remove forces: Trump opposes removing forces,
     // so Yea opposes Trump, Nay supports Trump -> oppose = true
     if (/war powers|remove united states armed forces/i.test(t)) return true;
+    // Presidential veto overrides: President vetoed the bill, so Yea overrides veto (opposes Trump),
+    // Nay sustains veto (supports Trump) -> oppose = true
+    if (/overrid.*veto|objections of the president/i.test(t)) return true;
     return false;
 }
 

@@ -128,6 +128,9 @@ async function ingestHouse(yearRoll, topic, forceOppose, prefix) {
     console.log(`Fetching House vote: ${url}`);
 
     const xml = await fetchUrl(url);
+    if (!xml || !xml.includes('<rollcall-vote')) {
+        throw new Error(`House vote XML not yet available from clerk.house.gov for roll ${roll}`);
+    }
     const parser = new xml2js.Parser();
     const result = await parser.parseStringPromise(xml);
 
@@ -210,6 +213,9 @@ async function ingestSenate(congressSessionRoll, topic, forceOppose, prefix) {
     console.log(`Fetching Senate vote: ${url}`);
 
     const xml = await fetchUrl(url);
+    if (!xml || !xml.includes('<roll_call_vote')) {
+        throw new Error(`Senate vote XML not yet available from senate.gov for roll ${roll}`);
+    }
     const parser = new xml2js.Parser();
     const result = await parser.parseStringPromise(xml);
 
