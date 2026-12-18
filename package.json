@@ -13,9 +13,11 @@
     "update:enrich": "node enrich_events.js",
     "update:rankings": "node generate_rankings.js",
     "update:deploy": "npm run build && rsync -av --delete dist/ root@optiplex:/export/homeassistant/trumpstoadies/dist/",
-    "update": "npm run enrich && npm run rankings && npm run update:deploy"
+    "update": "npm run enrich && npm run rankings && npm run update:deploy",
+    "submit:indexnow": "node submit_indexnow.js"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
     "astro": "^5.17.1",
     "js-yaml": "^4.1.1",
     "xml2js": "^0.6.2"

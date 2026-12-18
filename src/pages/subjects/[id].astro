@@ -51,9 +51,13 @@ function scoreColor(score: number): string {
 function scoreTextColor(score: number): string {
     return (score > 30 && score < 70) ? '#111' : '#fff';
 }
+
+const pageDescription = memberRanking
+    ? `${subject.name} (${subject.party ? subject.party + '-' : ''}${subject.state || subject.type}) Trump Loyalty Score: ${memberRanking.score.toFixed(1)}%. Voting record and alignment breakdown on Donald Trump's legislative agenda.`
+    : (subject.description || `Voting record and Trump alignment profile for ${subject.name}.`);
 ---
 
-<Layout title={`${subject.name} - Trump's Toadies`}>
+<Layout title={`${subject.name} - Trump's Toadies`} description={pageDescription}>
     <div class="profile-header" style={`border-top: 4px solid ${partyColor}`}>
         <a href={`${base}/`}>&larr; Back to Feed</a>
         <div class="title-row">

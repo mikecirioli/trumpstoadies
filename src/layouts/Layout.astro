@@ -16,6 +16,9 @@ const lastUpdatedDate = rankingsData.generated
     ? new Date(rankingsData.generated).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
     : 'Nov 13, 2026';
 const totalVotesCount = rankingsData.meta?.totalEvents || 258;
+
+const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || process.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+const bingSiteVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION || process.env.PUBLIC_BING_SITE_VERIFICATION;
 ---
 
 <!doctype html>
@@ -24,10 +27,14 @@ const totalVotesCount = rankingsData.meta?.totalEvents || 258;
 		<meta charset="UTF-8" />
 		<meta name="description" content={description} />
 		<meta name="viewport" content="width=device-width" />
+		<meta name="robots" content="index, follow" />
 		<link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 		<link rel="canonical" href={canonicalUrl} />
+
+		{googleSiteVerification && <meta name="google-site-verification" content={googleSiteVerification} />}
+		{bingSiteVerification && <meta name="msvalidate.01" content={bingSiteVerification} />}
 
 		<!-- OpenGraph / Social Meta Tags -->
 		<meta property="og:type" content="website" />
@@ -40,6 +47,15 @@ const totalVotesCount = rankingsData.meta?.totalEvents || 258;
 		<meta name="twitter:card" content="summary" />
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
+
+		<!-- Structured Data (Schema.org) -->
+		<script type="application/ld+json" set:html={JSON.stringify({
+			"@context": "https://schema.org",
+			"@type": "WebSite",
+			"name": "Trump's Toadies",
+			"url": siteUrl,
+			"description": "Tracking congressional voting records and loyalty to Donald Trump's legislative agenda."
+		})} />
 
 		<!-- Privacy-friendly Web Analytics (GoatCounter) -->
 		<script data-goatcounter="https://trumpstoadies.goatcounter.com/count"
