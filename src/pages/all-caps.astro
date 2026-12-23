@@ -115,6 +115,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
                     <label class="ac-check"><input type="checkbox" id="toggleOriginals" /> Originals only</label>
                     <label class="ac-check"><input type="checkbox" id="toggleBursts" /> Bursts only</label>
                     <label class="ac-check"><input type="checkbox" id="toggleRoasted" /> Roasted only</label>
+                    <label class="ac-check"><input type="checkbox" id="toggleMediaOnly" /> Show media-only</label>
                 </div>
             </div>
 
@@ -497,12 +498,21 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         }
     }
 
+    function getMediaOnlyKind(p: Post): 'video' | 'image' | null {
+        const t = (p.text || '').trim();
+        if (!t && p.media > 0) return 'image';
+        if (/^(?:\[(?:quicktime\s+)?video\]\s*)+$/i.test(t)) return 'video';
+        if (/^(?:\[(?:image|photo|gif)\]\s*)+$/i.test(t)) return 'image';
+        return null;
+    }
+
     // ── Filtering & Rendering ────────────────────────────────────────────────
     function applyFilters() {
         const q = ((document.getElementById('searchInput') as HTMLInputElement)?.value || '').trim().toLowerCase();
         const origOnly = Boolean((document.getElementById('toggleOriginals') as HTMLInputElement)?.checked);
         const burstOnly = Boolean((document.getElementById('toggleBursts') as HTMLInputElement)?.checked);
         const roastedOnly = Boolean((document.getElementById('toggleRoasted') as HTMLInputElement)?.checked);
+        const showMediaOnly = Boolean((document.getElementById('toggleMediaOnly') as HTMLInputElement)?.checked);
 
         const nowTs = manifest?.newestDate
             ? Math.floor(new Date(manifest.newestDate).getTime() / 1000)
@@ -520,6 +530,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
             if (activeBurstId && p.burstId !== activeBurstId) return false;
             if (activeMonth && !p.date.startsWith(activeMonth)) return false;
             if (!activeBurstId && !activeMonth && minTs && p.ts < minTs) return false;
+            if (!showMediaOnly && !activeBurstId && getMediaOnlyKind(p) !== null) return false;
             if (origOnly && p.repost) return false;
             if (burstOnly && !p.burstId) return false;
             const r = roasts[p.id];
@@ -554,6 +565,16 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
               ? '<em>[Media-only post — video or image]</em>'
               : '<em>[No text captured]</em>';
 
+        const mediaKind = getMediaOnlyKind(p);
+        const placeholderMsg =
+            mediaKind === 'video'
+                ? 'Not yet supported for roasting video.'
+                : mediaKind === 'image'
+                  ? 'Not yet supported for roasting image.'
+                  : p.repost
+                    ? 'Repost / amplification — skipped for roast.'
+                    : 'No roast generated for this post yet.';
+
         const rightCol = r
             ? `
             <div class="ac-roast-col has-roast">
@@ -570,9 +591,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
             </div>`
             : `
             <div class="ac-roast-col pending-roast">
-                <div class="ac-roast-placeholder">
-                    ${p.repost ? 'Repost / amplification — skipped for roast.' : 'No roast generated for this post yet.'}
-                </div>
+                <div class="ac-roast-placeholder">${placeholderMsg}</div>
             </div>`;
 
         return `
@@ -731,6 +750,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     document.getElementById('toggleOriginals')?.addEventListener('change', applyFilters);
     document.getElementById('toggleBursts')?.addEventListener('change', applyFilters);
     document.getElementById('toggleRoasted')?.addEventListener('change', applyFilters);
+    document.getElementById('toggleMediaOnly')?.addEventListener('change', applyFilters);
     document.getElementById('loadMoreBtn')?.addEventListener('click', handleLoadMore);
     document.getElementById('clearBurstBtn')?.addEventListener('click', () => {
         activeBurstId = '';
