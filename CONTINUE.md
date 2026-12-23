@@ -20,11 +20,21 @@
   * Roll 381 (2026-12-21): S. 2440 — Directing the Secretary of Agriculture to convey certain National Forest System land in Franklin County, MS (R: 159-9, D: 0-164).
   * Roll 382 (2026-12-21): S. 6088 — Export Controls Modernization Act (bipartisan neutral; R: 166-0, D: 165-0).
 
-### 2. Data Totals & Deployments
-* **Match Rate**: 0 unmatched members across all 12 newly ingested votes.
-* **Enrichment**: All 12 new events enriched via Ollama (`mistral:7b-instruct`, 12 succeeded, 0 failed). Total entries in `events_meta.json`: 317.
-* **Actions & Rankings**: 93,850 total voting actions across 309 substantive tracked events (108 Senate, 201 House) spanning 541 lawmakers (103 Senate, 438 House).
-* **Build & Deploy**: 891 static pages built cleanly, mirrored to Optiplex (`/export/homeassistant/trumpstoadies/dist/`), pushed to `origin/main` for GitHub Pages deployment.
+### 2. Follow-Up Ingestion of Concurrence & En Bloc Votes (Dec 20–21, 2026)
+* Expanded `check_new_votes.js` to capture votes previously skipped due to generic/missing question text:
+  * Added `"On Motion to Suspend the Rules and Concur"` to `TRACK_QUESTIONS`.
+  * Updated `shouldSkip()` to include Senate `"On the Motion"` concurrence motions and `"Confirmation: En Bloc Nominations"` (even when `<question>` is omitted in `vote_menu` XML, while still skipping cloture).
+* Ingested 4 additional recorded votes (0 unmatched members):
+  * **Senate Roll 331 (2026-12-20):** PN 937-3 — En Bloc Confirmations under S. Res. 979 (R: 50-0, D: 0-45).
+  * **Senate Roll 333 (2026-12-20):** S. 4668 — Motion to Concur in House Amendments to Protect College Sports Act (ingested with `--prefix sen-s-4668-119-2-r333` so it does not overwrite Senate Roll 250 from Sep 28; R: 46-5, D: 24-21).
+  * **Senate Roll 339 (2026-12-20):** S. 1353 — Motion to Concur in House Amendment to Second Division Memorial authority extension (R: 45-6, D: 27-18).
+  * **House Roll 383 (2026-12-21):** H.R. 6504 — Haiti Economic Lift Program Extension Act concurrence (R: 167-0, D: 15-150, failed 2/3).
+
+### 3. Data Totals & Deployments
+* **Match Rate**: 0 unmatched members across all 16 newly ingested votes.
+* **Enrichment**: All 16 new events enriched via Ollama (`mistral:7b-instruct`, 0 failed). Total entries in `events_meta.json`: 321.
+* **Actions & Rankings**: 94,475 total voting actions across 313 substantive tracked events (111 Senate, 202 House) spanning 541 lawmakers (103 Senate, 438 House).
+* **Build & Deploy**: 895 static pages built cleanly, mirrored to Optiplex (`/export/homeassistant/trumpstoadies/dist/`), pushed to `origin/main` for GitHub Pages deployment.
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:09:34.216Z",
+  "generated": "2026-12-23T13:14:14.735Z",
   "senate": [
     {
       "subjectId": "A000440",
@@ -28,9 +28,9 @@
       "name": "Darline Graham",
       "party": "Republican",
       "state": "SC",
-      "score": 93.9,
-      "pro": 31,
-      "total": 33,
+      "score": 94.4,
+      "pro": 34,
+      "total": 36,
       "rank": 3,
       "partyRank": 3
     },
@@ -39,9 +39,9 @@
       "name": "Bill Cassidy",
       "party": "Republican",
       "state": "LA",
-      "score": 88.5,
-      "pro": 92,
-      "total": 104,
+      "score": 88.8,
+      "pro": 95,
+      "total": 107,
       "rank": 4,
       "partyRank": 4
     },
@@ -50,9 +50,9 @@
       "name": "Marsha Blackburn",
       "party": "Republican",
       "state": "TN",
-      "score": 88,
-      "pro": 88,
-      "total": 100,
+      "score": 88.3,
+      "pro": 91,
+      "total": 103,
       "rank": 5,
       "partyRank": 5
     },
@@ -61,9 +61,9 @@
       "name": "Bill Hagerty",
       "party": "Republican",
       "state": "TN",
-      "score": 87.7,
-      "pro": 93,
-      "total": 106,
+      "score": 88.1,
+      "pro": 96,
+      "total": 109,
       "rank": 6,
       "partyRank": 6
     },
@@ -72,297 +72,341 @@
       "name": "David McCormick",
       "party": "Republican",
       "state": "PA",
-      "score": 87.5,
-      "pro": 91,
-      "total": 104,
+      "score": 87.9,
+      "pro": 94,
+      "total": 107,
       "rank": 7,
       "partyRank": 7
-    },
-    {
-      "subjectId": "L000571",
-      "name": "Cynthia M. Lummis",
-      "party": "Republican",
-      "state": "WY",
-      "score": 87.4,
-      "pro": 90,
-      "total": 103,
-      "rank": 8,
-      "partyRank": 8
     },
     {
       "subjectId": "B001319",
       "name": "Katie Boyd Britt",
       "party": "Republican",
       "state": "AL",
-      "score": 87.4,
-      "pro": 90,
-      "total": 103,
+      "score": 87.7,
+      "pro": 93,
+      "total": 106,
       "rank": 8,
-      "partyRank": 9
+      "partyRank": 8
     },
     {
       "subjectId": "C001098",
       "name": "Ted Cruz",
       "party": "Republican",
       "state": "TX",
-      "score": 87.4,
-      "pro": 90,
-      "total": 103,
+      "score": 87.7,
+      "pro": 93,
+      "total": 106,
       "rank": 8,
-      "partyRank": 10
+      "partyRank": 9
     },
     {
       "subjectId": "C001056",
       "name": "John Cornyn",
       "party": "Republican",
       "state": "TX",
-      "score": 87.3,
-      "pro": 89,
-      "total": 102,
-      "rank": 11,
-      "partyRank": 11
+      "score": 87.6,
+      "pro": 92,
+      "total": 105,
+      "rank": 10,
+      "partyRank": 10
     },
     {
       "subjectId": "G000386",
       "name": "Chuck Grassley",
       "party": "Republican",
       "state": "IA",
-      "score": 87,
-      "pro": 94,
-      "total": 108,
-      "rank": 12,
-      "partyRank": 12
+      "score": 87.4,
+      "pro": 97,
+      "total": 111,
+      "rank": 11,
+      "partyRank": 11
     },
     {
       "subjectId": "B001299",
       "name": "Jim Banks",
       "party": "Republican",
       "state": "IN",
-      "score": 87,
-      "pro": 94,
-      "total": 108,
-      "rank": 12,
-      "partyRank": 13
+      "score": 87.4,
+      "pro": 97,
+      "total": 111,
+      "rank": 11,
+      "partyRank": 12
     },
     {
       "subjectId": "M001242",
       "name": "Bernie Moreno",
       "party": "Republican",
       "state": "OH",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 14
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 13
     },
     {
       "subjectId": "L000575",
       "name": "James Lankford",
       "party": "Republican",
       "state": "OK",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 15
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 14
     },
     {
       "subjectId": "B001236",
       "name": "John Boozman",
       "party": "Republican",
       "state": "AR",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 16
-    },
-    {
-      "subjectId": "H001061",
-      "name": "John Hoeven",
-      "party": "Republican",
-      "state": "ND",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 17
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 15
     },
     {
       "subjectId": "C000880",
       "name": "Mike Crapo",
       "party": "Republican",
       "state": "ID",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 18
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 16
     },
     {
       "subjectId": "R000618",
       "name": "Pete Ricketts",
       "party": "Republican",
       "state": "NE",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 19
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 17
     },
     {
       "subjectId": "B001305",
       "name": "Ted Budd",
       "party": "Republican",
       "state": "NC",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 20
-    },
-    {
-      "subjectId": "S001232",
-      "name": "Tim Sheehy",
-      "party": "Republican",
-      "state": "MT",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 21
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 18
     },
     {
       "subjectId": "Y000064",
       "name": "Todd Young",
       "party": "Republican",
       "state": "IN",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 22
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 19
     },
     {
       "subjectId": "C001095",
       "name": "Tom Cotton",
       "party": "Republican",
       "state": "AR",
-      "score": 86.9,
-      "pro": 93,
-      "total": 107,
-      "rank": 14,
-      "partyRank": 23
+      "score": 87.3,
+      "pro": 96,
+      "total": 110,
+      "rank": 13,
+      "partyRank": 20
     },
     {
       "subjectId": "H001079",
       "name": "Cindy Hyde-Smith",
       "party": "Republican",
       "state": "MS",
-      "score": 86.8,
-      "pro": 92,
-      "total": 106,
-      "rank": 24,
-      "partyRank": 24
+      "score": 87.2,
+      "pro": 95,
+      "total": 109,
+      "rank": 21,
+      "partyRank": 21
     },
     {
       "subjectId": "F000463",
       "name": "Deb Fischer",
       "party": "Republican",
       "state": "NE",
-      "score": 86.8,
-      "pro": 92,
-      "total": 106,
-      "rank": 24,
-      "partyRank": 25
+      "score": 87.2,
+      "pro": 95,
+      "total": 109,
+      "rank": 21,
+      "partyRank": 22
     },
     {
       "subjectId": "W000437",
       "name": "Roger F. Wicker",
       "party": "Republican",
       "state": "MS",
-      "score": 86.8,
-      "pro": 92,
-      "total": 106,
-      "rank": 24,
-      "partyRank": 26
+      "score": 87.2,
+      "pro": 95,
+      "total": 109,
+      "rank": 21,
+      "partyRank": 23
     },
     {
       "subjectId": "M001198",
       "name": "Roger Marshall",
       "party": "Republican",
       "state": "KS",
-      "score": 86.8,
-      "pro": 92,
-      "total": 106,
-      "rank": 24,
-      "partyRank": 27
+      "score": 87.2,
+      "pro": 95,
+      "total": 109,
+      "rank": 21,
+      "partyRank": 24
     },
     {
       "subjectId": "D000618",
       "name": "Steve Daines",
       "party": "Republican",
       "state": "MT",
-      "score": 86.8,
-      "pro": 92,
-      "total": 106,
-      "rank": 24,
-      "partyRank": 28
-    },
-    {
-      "subjectId": "S001198",
-      "name": "Dan Sullivan",
-      "party": "Republican",
-      "state": "AK",
-      "score": 86.7,
-      "pro": 91,
-      "total": 105,
-      "rank": 29,
-      "partyRank": 29
+      "score": 87.2,
+      "pro": 95,
+      "total": 109,
+      "rank": 21,
+      "partyRank": 25
     },
     {
       "subjectId": "T000278",
       "name": "Tommy Tuberville",
       "party": "Republican",
       "state": "AL",
-      "score": 86.7,
-      "pro": 85,
-      "total": 98,
-      "rank": 29,
-      "partyRank": 30
+      "score": 87.1,
+      "pro": 88,
+      "total": 101,
+      "rank": 26,
+      "partyRank": 26
+    },
+    {
+      "subjectId": "S001198",
+      "name": "Dan Sullivan",
+      "party": "Republican",
+      "state": "AK",
+      "score": 87,
+      "pro": 94,
+      "total": 108,
+      "rank": 27,
+      "partyRank": 27
     },
     {
       "subjectId": "S001184",
       "name": "Tim Scott",
       "party": "Republican",
       "state": "SC",
-      "score": 86.5,
-      "pro": 90,
-      "total": 104,
-      "rank": 31,
-      "partyRank": 31
+      "score": 86.9,
+      "pro": 93,
+      "total": 107,
+      "rank": 28,
+      "partyRank": 28
+    },
+    {
+      "subjectId": "L000571",
+      "name": "Cynthia M. Lummis",
+      "party": "Republican",
+      "state": "WY",
+      "score": 86.8,
+      "pro": 92,
+      "total": 106,
+      "rank": 29,
+      "partyRank": 29
     },
     {
       "subjectId": "C001096",
       "name": "Kevin Cramer",
       "party": "Republican",
       "state": "ND",
-      "score": 86.4,
-      "pro": 89,
-      "total": 103,
-      "rank": 32,
-      "partyRank": 32
+      "score": 86.8,
+      "pro": 92,
+      "total": 106,
+      "rank": 29,
+      "partyRank": 30
     },
     {
       "subjectId": "J000312",
       "name": "James C. Justice",
       "party": "Republican",
       "state": "WV",
-      "score": 86.3,
-      "pro": 88,
-      "total": 102,
-      "rank": 33,
+      "score": 86.7,
+      "pro": 91,
+      "total": 105,
+      "rank": 31,
+      "partyRank": 31
+    },
+    {
+      "subjectId": "R000584",
+      "name": "James E. Risch",
+      "party": "Republican",
+      "state": "ID",
+      "score": 86.5,
+      "pro": 90,
+      "total": 104,
+      "rank": 32,
+      "partyRank": 32
+    },
+    {
+      "subjectId": "B001261",
+      "name": "John Barrasso",
+      "party": "Republican",
+      "state": "WY",
+      "score": 86.5,
+      "pro": 96,
+      "total": 111,
+      "rank": 32,
       "partyRank": 33
+    },
+    {
+      "subjectId": "T000250",
+      "name": "John Thune",
+      "party": "Republican",
+      "state": "SD",
+      "score": 86.5,
+      "pro": 96,
+      "total": 111,
+      "rank": 32,
+      "partyRank": 34
+    },
+    {
+      "subjectId": "H001061",
+      "name": "John Hoeven",
+      "party": "Republican",
+      "state": "ND",
+      "score": 86.4,
+      "pro": 95,
+      "total": 110,
+      "rank": 35,
+      "partyRank": 35
+    },
+    {
+      "subjectId": "S001232",
+      "name": "Tim Sheehy",
+      "party": "Republican",
+      "state": "MT",
+      "score": 86.4,
+      "pro": 95,
+      "total": 110,
+      "rank": 35,
+      "partyRank": 36
+    },
+    {
+      "subjectId": "R000605",
+      "name": "Mike Rounds",
+      "party": "Republican",
+      "state": "SD",
+      "score": 86.2,
+      "pro": 94,
+      "total": 109,
+      "rank": 37,
+      "partyRank": 37
     },
     {
       "subjectId": "M000355",
@@ -372,51 +416,7 @@
       "score": 86.2,
       "pro": 50,
       "total": 58,
-      "rank": 34,
-      "partyRank": 34
-    },
-    {
-      "subjectId": "R000584",
-      "name": "James E. Risch",
-      "party": "Republican",
-      "state": "ID",
-      "score": 86.1,
-      "pro": 87,
-      "total": 101,
-      "rank": 35,
-      "partyRank": 35
-    },
-    {
-      "subjectId": "B001261",
-      "name": "John Barrasso",
-      "party": "Republican",
-      "state": "WY",
-      "score": 86.1,
-      "pro": 93,
-      "total": 108,
-      "rank": 35,
-      "partyRank": 36
-    },
-    {
-      "subjectId": "T000250",
-      "name": "John Thune",
-      "party": "Republican",
-      "state": "SD",
-      "score": 86.1,
-      "pro": 93,
-      "total": 108,
-      "rank": 35,
-      "partyRank": 37
-    },
-    {
-      "subjectId": "R000605",
-      "name": "Mike Rounds",
-      "party": "Republican",
-      "state": "SD",
-      "score": 85.8,
-      "pro": 91,
-      "total": 106,
-      "rank": 38,
+      "rank": 37,
       "partyRank": 38
     },
     {
@@ -424,10 +424,10 @@
       "name": "Shelley Moore Capito",
       "party": "Republican",
       "state": "WV",
-      "score": 85.8,
-      "pro": 91,
-      "total": 106,
-      "rank": 38,
+      "score": 86.2,
+      "pro": 94,
+      "total": 109,
+      "rank": 37,
       "partyRank": 39
     },
     {
@@ -435,11 +435,22 @@
       "name": "Ashley Moody",
       "party": "Republican",
       "state": "FL",
+      "score": 86.1,
+      "pro": 93,
+      "total": 108,
+      "rank": 40,
+      "partyRank": 40
+    },
+    {
+      "subjectId": "M000934",
+      "name": "Jerry Moran",
+      "party": "Republican",
+      "state": "KS",
       "score": 85.7,
       "pro": 90,
       "total": 105,
-      "rank": 40,
-      "partyRank": 40
+      "rank": 41,
+      "partyRank": 41
     },
     {
       "subjectId": "H001104",
@@ -449,74 +460,74 @@
       "score": 85.7,
       "pro": 78,
       "total": 91,
-      "rank": 40,
-      "partyRank": 41
-    },
-    {
-      "subjectId": "H001089",
-      "name": "Josh Hawley",
-      "party": "Republican",
-      "state": "MO",
-      "score": 85.4,
-      "pro": 88,
-      "total": 103,
-      "rank": 42,
+      "rank": 41,
       "partyRank": 42
-    },
-    {
-      "subjectId": "M000934",
-      "name": "Jerry Moran",
-      "party": "Republican",
-      "state": "KS",
-      "score": 85.3,
-      "pro": 87,
-      "total": 102,
-      "rank": 43,
-      "partyRank": 43
     },
     {
       "subjectId": "K000393",
       "name": "John Kennedy",
       "party": "Republican",
       "state": "LA",
-      "score": 85,
-      "pro": 91,
-      "total": 107,
-      "rank": 44,
-      "partyRank": 44
-    },
-    {
-      "subjectId": "J000293",
-      "name": "Ron Johnson",
-      "party": "Republican",
-      "state": "WI",
-      "score": 85,
-      "pro": 91,
-      "total": 107,
-      "rank": 44,
-      "partyRank": 45
-    },
-    {
-      "subjectId": "S001227",
-      "name": "Eric Schmitt",
-      "party": "Republican",
-      "state": "MO",
-      "score": 84.9,
-      "pro": 90,
-      "total": 106,
-      "rank": 46,
-      "partyRank": 46
+      "score": 85.5,
+      "pro": 94,
+      "total": 110,
+      "rank": 43,
+      "partyRank": 43
     },
     {
       "subjectId": "E000295",
       "name": "Joni Ernst",
       "party": "Republican",
       "state": "IA",
+      "score": 85.2,
+      "pro": 92,
+      "total": 108,
+      "rank": 44,
+      "partyRank": 44
+    },
+    {
+      "subjectId": "H001089",
+      "name": "Josh Hawley",
+      "party": "Republican",
+      "state": "MO",
       "score": 84.8,
       "pro": 89,
       "total": 105,
+      "rank": 45,
+      "partyRank": 45
+    },
+    {
+      "subjectId": "J000293",
+      "name": "Ron Johnson",
+      "party": "Republican",
+      "state": "WI",
+      "score": 84.5,
+      "pro": 93,
+      "total": 110,
+      "rank": 46,
+      "partyRank": 46
+    },
+    {
+      "subjectId": "S001227",
+      "name": "Eric Schmitt",
+      "party": "Republican",
+      "state": "MO",
+      "score": 84.4,
+      "pro": 92,
+      "total": 109,
       "rank": 47,
       "partyRank": 47
+    },
+    {
+      "subjectId": "C001114",
+      "name": "John R. Curtis",
+      "party": "Republican",
+      "state": "UT",
+      "score": 84.3,
+      "pro": 91,
+      "total": 108,
+      "rank": 48,
+      "partyRank": 48
     },
     {
       "subjectId": "G000359",
@@ -526,28 +537,17 @@
       "score": 84.2,
       "pro": 32,
       "total": 38,
-      "rank": 48,
-      "partyRank": 48
+      "rank": 49,
+      "partyRank": 49
     },
     {
       "subjectId": "L000577",
       "name": "Mike Lee",
       "party": "Republican",
       "state": "UT",
-      "score": 84.1,
-      "pro": 90,
-      "total": 107,
-      "rank": 49,
-      "partyRank": 49
-    },
-    {
-      "subjectId": "C001114",
-      "name": "John R. Curtis",
-      "party": "Republican",
-      "state": "UT",
-      "score": 83.8,
-      "pro": 88,
-      "total": 105,
+      "score": 83.6,
+      "pro": 92,
+      "total": 110,
       "rank": 50,
       "partyRank": 50
     },
@@ -556,9 +556,9 @@
       "name": "Rick Scott",
       "party": "Republican",
       "state": "FL",
-      "score": 83.3,
-      "pro": 90,
-      "total": 108,
+      "score": 82,
+      "pro": 91,
+      "total": 111,
       "rank": 51,
       "partyRank": 51
     },
@@ -567,10 +567,10 @@
       "name": "Susan M. Collins",
       "party": "Republican",
       "state": "ME",
-      "score": 81.5,
-      "pro": 88,
-      "total": 108,
-      "rank": 52,
+      "score": 82,
+      "pro": 91,
+      "total": 111,
+      "rank": 51,
       "partyRank": 52
     },
     {
@@ -578,9 +578,9 @@
       "name": "Lisa Murkowski",
       "party": "Republican",
       "state": "AK",
-      "score": 80.4,
-      "pro": 82,
-      "total": 102,
+      "score": 81,
+      "pro": 85,
+      "total": 105,
       "rank": 53,
       "partyRank": 53
     },
@@ -589,9 +589,9 @@
       "name": "Thom Tillis",
       "party": "Republican",
       "state": "NC",
-      "score": 79.6,
-      "pro": 74,
-      "total": 93,
+      "score": 80.2,
+      "pro": 77,
+      "total": 96,
       "rank": 54,
       "partyRank": 54
     },
@@ -600,9 +600,9 @@
       "name": "Rand Paul",
       "party": "Republican",
       "state": "KY",
-      "score": 78.1,
-      "pro": 82,
-      "total": 105,
+      "score": 76.9,
+      "pro": 83,
+      "total": 108,
       "rank": 55,
       "partyRank": 55
     },
@@ -611,9 +611,9 @@
       "name": "Jeanne Shaheen",
       "party": "Democrat",
       "state": "NH",
-      "score": 26,
-      "pro": 27,
-      "total": 104,
+      "score": 27.1,
+      "pro": 29,
+      "total": 107,
       "rank": 56,
       "partyRank": 1
     },
@@ -622,9 +622,9 @@
       "name": "John Fetterman",
       "party": "Democrat",
       "state": "PA",
-      "score": 23.8,
-      "pro": 24,
-      "total": 101,
+      "score": 25,
+      "pro": 26,
+      "total": 104,
       "rank": 57,
       "partyRank": 2
     },
@@ -633,64 +633,64 @@
       "name": "Angus S. King, Jr.",
       "party": "Independent",
       "state": "ME",
-      "score": 21.9,
-      "pro": 23,
-      "total": 105,
+      "score": 23.1,
+      "pro": 25,
+      "total": 108,
       "rank": 58,
       "partyRank": 1
-    },
-    {
-      "subjectId": "D000563",
-      "name": "Richard J. Durbin",
-      "party": "Democrat",
-      "state": "IL",
-      "score": 21.4,
-      "pro": 22,
-      "total": 103,
-      "rank": 59,
-      "partyRank": 3
     },
     {
       "subjectId": "R000608",
       "name": "Jacky Rosen",
       "party": "Democrat",
       "state": "NV",
-      "score": 21,
-      "pro": 22,
-      "total": 105,
-      "rank": 60,
-      "partyRank": 4
+      "score": 22.2,
+      "pro": 24,
+      "total": 108,
+      "rank": 59,
+      "partyRank": 3
     },
     {
       "subjectId": "K000367",
       "name": "Amy Klobuchar",
       "party": "Democrat",
       "state": "MN",
-      "score": 20.8,
-      "pro": 21,
-      "total": 101,
-      "rank": 61,
-      "partyRank": 5
+      "score": 22.1,
+      "pro": 23,
+      "total": 104,
+      "rank": 60,
+      "partyRank": 4
     },
     {
       "subjectId": "C001088",
       "name": "Christopher A. Coons",
       "party": "Democrat",
       "state": "DE",
-      "score": 20.4,
-      "pro": 20,
-      "total": 98,
-      "rank": 62,
-      "partyRank": 6
+      "score": 21.8,
+      "pro": 22,
+      "total": 101,
+      "rank": 61,
+      "partyRank": 5
     },
     {
       "subjectId": "W000805",
       "name": "Mark R. Warner",
       "party": "Democrat",
       "state": "VA",
-      "score": 20.4,
-      "pro": 21,
-      "total": 103,
+      "score": 21.7,
+      "pro": 23,
+      "total": 106,
+      "rank": 62,
+      "partyRank": 6
+    },
+    {
+      "subjectId": "D000563",
+      "name": "Richard J. Durbin",
+      "party": "Democrat",
+      "state": "IL",
+      "score": 21.7,
+      "pro": 23,
+      "total": 106,
       "rank": 62,
       "partyRank": 7
     },
@@ -699,88 +699,143 @@
       "name": "John W. Hickenlooper",
       "party": "Democrat",
       "state": "CO",
-      "score": 19.8,
-      "pro": 21,
-      "total": 106,
+      "score": 21.1,
+      "pro": 23,
+      "total": 109,
       "rank": 64,
       "partyRank": 8
-    },
-    {
-      "subjectId": "K000384",
-      "name": "Tim Kaine",
-      "party": "Democrat",
-      "state": "VA",
-      "score": 19.6,
-      "pro": 21,
-      "total": 107,
-      "rank": 65,
-      "partyRank": 9
-    },
-    {
-      "subjectId": "H001046",
-      "name": "Martin Heinrich",
-      "party": "Democrat",
-      "state": "NM",
-      "score": 19.4,
-      "pro": 21,
-      "total": 108,
-      "rank": 66,
-      "partyRank": 10
     },
     {
       "subjectId": "P000595",
       "name": "Gary C. Peters",
       "party": "Democrat",
       "state": "MI",
-      "score": 19.2,
-      "pro": 20,
-      "total": 104,
-      "rank": 67,
-      "partyRank": 11
+      "score": 20.6,
+      "pro": 22,
+      "total": 107,
+      "rank": 65,
+      "partyRank": 9
     },
     {
       "subjectId": "C001113",
       "name": "Catherine Cortez Masto",
       "party": "Democrat",
       "state": "NV",
-      "score": 19,
-      "pro": 20,
-      "total": 105,
-      "rank": 68,
-      "partyRank": 12
+      "score": 20.4,
+      "pro": 22,
+      "total": 108,
+      "rank": 66,
+      "partyRank": 10
     },
     {
       "subjectId": "G000574",
       "name": "Ruben Gallego",
       "party": "Democrat",
       "state": "AZ",
-      "score": 19,
-      "pro": 19,
-      "total": 100,
-      "rank": 68,
-      "partyRank": 13
+      "score": 20.4,
+      "pro": 21,
+      "total": 103,
+      "rank": 66,
+      "partyRank": 11
     },
     {
-      "subjectId": "H001042",
-      "name": "Mazie K. Hirono",
+      "subjectId": "K000384",
+      "name": "Tim Kaine",
       "party": "Democrat",
-      "state": "HI",
-      "score": 18.7,
-      "pro": 20,
-      "total": 107,
-      "rank": 70,
-      "partyRank": 14
+      "state": "VA",
+      "score": 20,
+      "pro": 22,
+      "total": 110,
+      "rank": 68,
+      "partyRank": 12
+    },
+    {
+      "subjectId": "H001046",
+      "name": "Martin Heinrich",
+      "party": "Democrat",
+      "state": "NM",
+      "score": 19.8,
+      "pro": 22,
+      "total": 111,
+      "rank": 69,
+      "partyRank": 13
     },
     {
       "subjectId": "S001203",
       "name": "Tina Smith",
       "party": "Democrat",
       "state": "MN",
-      "score": 18.2,
-      "pro": 18,
-      "total": 99,
+      "score": 19.6,
+      "pro": 20,
+      "total": 102,
+      "rank": 70,
+      "partyRank": 14
+    },
+    {
+      "subjectId": "H001042",
+      "name": "Mazie K. Hirono",
+      "party": "Democrat",
+      "state": "HI",
+      "score": 19.1,
+      "pro": 21,
+      "total": 110,
       "rank": 71,
       "partyRank": 15
+    },
+    {
+      "subjectId": "S001208",
+      "name": "Elissa Slotkin",
+      "party": "Democrat",
+      "state": "MI",
+      "score": 18.5,
+      "pro": 20,
+      "total": 108,
+      "rank": 72,
+      "partyRank": 16
+    },
+    {
+      "subjectId": "S001194",
+      "name": "Brian Schatz",
+      "party": "Democrat",
+      "state": "HI",
+      "score": 18.2,
+      "pro": 20,
+      "total": 110,
+      "rank": 73,
+      "partyRank": 17
+    },
+    {
+      "subjectId": "W000802",
+      "name": "Sheldon Whitehouse",
+      "party": "Democrat",
+      "state": "RI",
+      "score": 18.1,
+      "pro": 19,
+      "total": 105,
+      "rank": 74,
+      "partyRank": 18
+    },
+    {
+      "subjectId": "S000148",
+      "name": "Charles E. Schumer",
+      "party": "Democrat",
+      "state": "NY",
+      "score": 18,
+      "pro": 20,
+      "total": 111,
+      "rank": 75,
+      "partyRank": 19
+    },
+    {
+      "subjectId": "H001076",
+      "name": "Margaret Wood Hassan",
+      "party": "Democrat",
+      "state": "NH",
+      "score": 18,
+      "pro": 20,
+      "total": 111,
+      "rank": 75,
+      "partyRank": 20
     },
     {
       "subjectId": "M001169",
@@ -790,149 +845,94 @@
       "score": 17.8,
       "pro": 13,
       "total": 73,
-      "rank": 72,
-      "partyRank": 16
-    },
-    {
-      "subjectId": "H001076",
-      "name": "Margaret Wood Hassan",
-      "party": "Democrat",
-      "state": "NH",
-      "score": 17.6,
-      "pro": 19,
-      "total": 108,
-      "rank": 73,
-      "partyRank": 17
-    },
-    {
-      "subjectId": "W000802",
-      "name": "Sheldon Whitehouse",
-      "party": "Democrat",
-      "state": "RI",
-      "score": 17.6,
-      "pro": 18,
-      "total": 102,
-      "rank": 73,
-      "partyRank": 18
-    },
-    {
-      "subjectId": "G000555",
-      "name": "Kirsten E. Gillibrand",
-      "party": "Democrat",
-      "state": "NY",
-      "score": 17.2,
-      "pro": 17,
-      "total": 99,
-      "rank": 75,
-      "partyRank": 19
+      "rank": 77,
+      "partyRank": 21
     },
     {
       "subjectId": "L000570",
       "name": "Ben Ray Luján",
       "party": "Democrat",
       "state": "NM",
-      "score": 17.1,
-      "pro": 18,
-      "total": 105,
-      "rank": 76,
-      "partyRank": 20
+      "score": 17.6,
+      "pro": 19,
+      "total": 108,
+      "rank": 78,
+      "partyRank": 22
     },
     {
-      "subjectId": "S001208",
-      "name": "Elissa Slotkin",
+      "subjectId": "G000555",
+      "name": "Kirsten E. Gillibrand",
       "party": "Democrat",
-      "state": "MI",
-      "score": 17.1,
+      "state": "NY",
+      "score": 17.6,
       "pro": 18,
-      "total": 105,
-      "rank": 76,
-      "partyRank": 21
+      "total": 102,
+      "rank": 78,
+      "partyRank": 23
     },
     {
       "subjectId": "S001150",
       "name": "Adam B. Schiff",
       "party": "Democrat",
       "state": "CA",
-      "score": 16.8,
-      "pro": 18,
-      "total": 107,
-      "rank": 78,
-      "partyRank": 22
+      "score": 17.3,
+      "pro": 19,
+      "total": 110,
+      "rank": 80,
+      "partyRank": 24
     },
     {
-      "subjectId": "S001194",
-      "name": "Brian Schatz",
+      "subjectId": "O000174",
+      "name": "Jon Ossoff",
       "party": "Democrat",
-      "state": "HI",
-      "score": 16.8,
-      "pro": 18,
-      "total": 107,
-      "rank": 78,
-      "partyRank": 23
+      "state": "GA",
+      "score": 17.3,
+      "pro": 19,
+      "total": 110,
+      "rank": 80,
+      "partyRank": 25
     },
     {
       "subjectId": "W000800",
       "name": "Peter Welch",
       "party": "Democrat",
       "state": "VT",
-      "score": 16.8,
-      "pro": 17,
-      "total": 101,
-      "rank": 78,
-      "partyRank": 24
-    },
-    {
-      "subjectId": "S000148",
-      "name": "Charles E. Schumer",
-      "party": "Democrat",
-      "state": "NY",
-      "score": 16.7,
+      "score": 17.3,
       "pro": 18,
-      "total": 108,
-      "rank": 81,
-      "partyRank": 25
+      "total": 104,
+      "rank": 80,
+      "partyRank": 26
     },
     {
       "subjectId": "R000122",
       "name": "Jack Reed",
       "party": "Democrat",
       "state": "RI",
-      "score": 16.7,
-      "pro": 18,
-      "total": 108,
-      "rank": 81,
-      "partyRank": 26
+      "score": 17.1,
+      "pro": 19,
+      "total": 111,
+      "rank": 83,
+      "partyRank": 27
     },
     {
       "subjectId": "C000127",
       "name": "Maria Cantwell",
       "party": "Democrat",
       "state": "WA",
-      "score": 16.7,
-      "pro": 18,
-      "total": 108,
-      "rank": 81,
-      "partyRank": 27
+      "score": 17.1,
+      "pro": 19,
+      "total": 111,
+      "rank": 83,
+      "partyRank": 28
     },
     {
       "subjectId": "W000790",
       "name": "Raphael G. Warnock",
       "party": "Democrat",
       "state": "GA",
-      "score": 16.5,
-      "pro": 17,
-      "total": 103,
-      "rank": 84,
-      "partyRank": 28
-    },
-    {
-      "subjectId": "M001111",
-      "name": "Patty Murray",
-      "party": "Democrat",
-      "state": "WA",
-      "score": 16.3,
-      "pro": 17,
-      "total": 104,
+      "score": 17,
+      "pro": 18,
+      "total": 106,
       "rank": 85,
       "partyRank": 29
     },
@@ -941,141 +941,141 @@
       "name": "Alex Padilla",
       "party": "Democrat",
       "state": "CA",
-      "score": 16.2,
-      "pro": 17,
-      "total": 105,
+      "score": 16.7,
+      "pro": 18,
+      "total": 108,
       "rank": 86,
       "partyRank": 30
-    },
-    {
-      "subjectId": "V000128",
-      "name": "Chris Van Hollen",
-      "party": "Democrat",
-      "state": "MD",
-      "score": 15.9,
-      "pro": 17,
-      "total": 107,
-      "rank": 87,
-      "partyRank": 31
-    },
-    {
-      "subjectId": "O000174",
-      "name": "Jon Ossoff",
-      "party": "Democrat",
-      "state": "GA",
-      "score": 15.9,
-      "pro": 17,
-      "total": 107,
-      "rank": 87,
-      "partyRank": 32
-    },
-    {
-      "subjectId": "W000779",
-      "name": "Ron Wyden",
-      "party": "Democrat",
-      "state": "OR",
-      "score": 15.9,
-      "pro": 17,
-      "total": 107,
-      "rank": 87,
-      "partyRank": 33
     },
     {
       "subjectId": "B001230",
       "name": "Tammy Baldwin",
       "party": "Democrat",
       "state": "WI",
-      "score": 15.7,
-      "pro": 17,
-      "total": 108,
-      "rank": 90,
-      "partyRank": 34
-    },
-    {
-      "subjectId": "D000622",
-      "name": "Tammy Duckworth",
-      "party": "Democrat",
-      "state": "IL",
-      "score": 15.4,
-      "pro": 16,
-      "total": 104,
-      "rank": 91,
-      "partyRank": 35
-    },
-    {
-      "subjectId": "A000382",
-      "name": "Angela D. Alsobrooks",
-      "party": "Democrat",
-      "state": "MD",
-      "score": 15.2,
-      "pro": 16,
-      "total": 105,
-      "rank": 92,
-      "partyRank": 36
-    },
-    {
-      "subjectId": "K000377",
-      "name": "Mark Kelly",
-      "party": "Democrat",
-      "state": "AZ",
-      "score": 15.2,
-      "pro": 15,
-      "total": 99,
-      "rank": 92,
-      "partyRank": 37
-    },
-    {
-      "subjectId": "K000394",
-      "name": "Andy Kim",
-      "party": "Democrat",
-      "state": "NJ",
-      "score": 15.1,
-      "pro": 16,
-      "total": 106,
-      "rank": 94,
-      "partyRank": 38
-    },
-    {
-      "subjectId": "M001176",
-      "name": "Jeff Merkley",
-      "party": "Democrat",
-      "state": "OR",
-      "score": 15,
-      "pro": 16,
-      "total": 107,
-      "rank": 95,
-      "partyRank": 39
-    },
-    {
-      "subjectId": "B001277",
-      "name": "Richard Blumenthal",
-      "party": "Democrat",
-      "state": "CT",
-      "score": 15,
-      "pro": 16,
-      "total": 107,
-      "rank": 95,
-      "partyRank": 40
-    },
-    {
-      "subjectId": "B001303",
-      "name": "Lisa Blunt Rochester",
-      "party": "Democrat",
-      "state": "DE",
-      "score": 14.3,
-      "pro": 15,
-      "total": 105,
-      "rank": 97,
-      "partyRank": 41
+      "score": 16.2,
+      "pro": 18,
+      "total": 111,
+      "rank": 87,
+      "partyRank": 31
     },
     {
       "subjectId": "B001267",
       "name": "Michael F. Bennet",
       "party": "Democrat",
       "state": "CO",
-      "score": 14.3,
-      "pro": 13,
-      "total": 91,
+      "score": 16,
+      "pro": 15,
+      "total": 94,
+      "rank": 88,
+      "partyRank": 32
+    },
+    {
+      "subjectId": "M001111",
+      "name": "Patty Murray",
+      "party": "Democrat",
+      "state": "WA",
+      "score": 15.9,
+      "pro": 17,
+      "total": 107,
+      "rank": 89,
+      "partyRank": 33
+    },
+    {
+      "subjectId": "K000377",
+      "name": "Mark Kelly",
+      "party": "Democrat",
+      "state": "AZ",
+      "score": 15.7,
+      "pro": 16,
+      "total": 102,
+      "rank": 90,
+      "partyRank": 34
+    },
+    {
+      "subjectId": "K000394",
+      "name": "Andy Kim",
+      "party": "Democrat",
+      "state": "NJ",
+      "score": 15.6,
+      "pro": 17,
+      "total": 109,
+      "rank": 91,
+      "partyRank": 35
+    },
+    {
+      "subjectId": "V000128",
+      "name": "Chris Van Hollen",
+      "party": "Democrat",
+      "state": "MD",
+      "score": 15.5,
+      "pro": 17,
+      "total": 110,
+      "rank": 92,
+      "partyRank": 36
+    },
+    {
+      "subjectId": "W000779",
+      "name": "Ron Wyden",
+      "party": "Democrat",
+      "state": "OR",
+      "score": 15.5,
+      "pro": 17,
+      "total": 110,
+      "rank": 92,
+      "partyRank": 37
+    },
+    {
+      "subjectId": "D000622",
+      "name": "Tammy Duckworth",
+      "party": "Democrat",
+      "state": "IL",
+      "score": 15,
+      "pro": 16,
+      "total": 107,
+      "rank": 94,
+      "partyRank": 38
+    },
+    {
+      "subjectId": "A000382",
+      "name": "Angela D. Alsobrooks",
+      "party": "Democrat",
+      "state": "MD",
+      "score": 14.8,
+      "pro": 16,
+      "total": 108,
+      "rank": 95,
+      "partyRank": 39
+    },
+    {
+      "subjectId": "B001303",
+      "name": "Lisa Blunt Rochester",
+      "party": "Democrat",
+      "state": "DE",
+      "score": 14.8,
+      "pro": 16,
+      "total": 108,
+      "rank": 95,
+      "partyRank": 40
+    },
+    {
+      "subjectId": "M001176",
+      "name": "Jeff Merkley",
+      "party": "Democrat",
+      "state": "OR",
+      "score": 14.5,
+      "pro": 16,
+      "total": 110,
+      "rank": 97,
+      "partyRank": 41
+    },
+    {
+      "subjectId": "B001277",
+      "name": "Richard Blumenthal",
+      "party": "Democrat",
+      "state": "CT",
+      "score": 14.5,
+      "pro": 16,
+      "total": 110,
       "rank": 97,
       "partyRank": 42
     },
@@ -1084,9 +1084,9 @@
       "name": "Elizabeth Warren",
       "party": "Democrat",
       "state": "MA",
-      "score": 14.2,
+      "score": 13.8,
       "pro": 15,
-      "total": 106,
+      "total": 109,
       "rank": 99,
       "partyRank": 43
     },
@@ -1095,9 +1095,9 @@
       "name": "Edward J. Markey",
       "party": "Democrat",
       "state": "MA",
-      "score": 14,
+      "score": 13.6,
       "pro": 15,
-      "total": 107,
+      "total": 110,
       "rank": 100,
       "partyRank": 44
     },
@@ -1106,9 +1106,9 @@
       "name": "Bernard Sanders",
       "party": "Independent",
       "state": "VT",
-      "score": 13.3,
+      "score": 12.9,
       "pro": 13,
-      "total": 98,
+      "total": 101,
       "rank": 101,
       "partyRank": 2
     },
@@ -1117,9 +1117,9 @@
       "name": "Cory A. Booker",
       "party": "Democrat",
       "state": "NJ",
-      "score": 13.1,
+      "score": 12.7,
       "pro": 13,
-      "total": 99,
+      "total": 102,
       "rank": 102,
       "partyRank": 45
     },
@@ -1128,9 +1128,9 @@
       "name": "Sherrod Brown",
       "party": "Democrat",
       "state": "OH",
-      "score": 5.9,
-      "pro": 1,
-      "total": 17,
+      "score": 10,
+      "pro": 2,
+      "total": 20,
       "rank": 103,
       "partyRank": 46
     }
@@ -1164,8 +1164,8 @@
       "party": "Republican",
       "state": "NJ",
       "score": 96.1,
-      "pro": 148,
-      "total": 154,
+      "pro": 149,
+      "total": 155,
       "rank": 3,
       "partyRank": 3
     },
@@ -1175,8 +1175,8 @@
       "party": "Republican",
       "state": "OH",
       "score": 95.9,
-      "pro": 188,
-      "total": 196,
+      "pro": 189,
+      "total": 197,
       "rank": 4,
       "partyRank": 4
     },
@@ -1185,9 +1185,9 @@
       "name": "Michael Lawler",
       "party": "Republican",
       "state": "NY",
-      "score": 95.4,
-      "pro": 188,
-      "total": 197,
+      "score": 95.5,
+      "pro": 189,
+      "total": 198,
       "rank": 5,
       "partyRank": 5
     },
@@ -1196,9 +1196,9 @@
       "name": "Derrick Van Orden",
       "party": "Republican",
       "state": "WI",
-      "score": 95.2,
-      "pro": 180,
-      "total": 189,
+      "score": 95.3,
+      "pro": 181,
+      "total": 190,
       "rank": 6,
       "partyRank": 6
     },
@@ -1219,8 +1219,8 @@
       "party": "Republican",
       "state": "OH",
       "score": 95,
-      "pro": 189,
-      "total": 199,
+      "pro": 190,
+      "total": 200,
       "rank": 8,
       "partyRank": 8
     },
@@ -1230,8 +1230,8 @@
       "party": "Republican",
       "state": "SC",
       "score": 94.9,
-      "pro": 185,
-      "total": 195,
+      "pro": 186,
+      "total": 196,
       "rank": 9,
       "partyRank": 9
     },
@@ -1241,8 +1241,8 @@
       "party": "Republican",
       "state": "SD",
       "score": 94.7,
-      "pro": 178,
-      "total": 188,
+      "pro": 179,
+      "total": 189,
       "rank": 10,
       "partyRank": 10
     },
@@ -1251,9 +1251,9 @@
       "name": "Jeff Hurd",
       "party": "Republican",
       "state": "CO",
-      "score": 94.5,
-      "pro": 190,
-      "total": 201,
+      "score": 94.6,
+      "pro": 191,
+      "total": 202,
       "rank": 11,
       "partyRank": 11
     },
@@ -1263,9 +1263,9 @@
       "party": "Republican",
       "state": "VA",
       "score": 94.5,
-      "pro": 188,
-      "total": 199,
-      "rank": 11,
+      "pro": 189,
+      "total": 200,
+      "rank": 12,
       "partyRank": 12
     },
     {
@@ -1274,10 +1274,21 @@
       "party": "Republican",
       "state": "PA",
       "score": 94.5,
-      "pro": 188,
-      "total": 199,
-      "rank": 11,
+      "pro": 189,
+      "total": 200,
+      "rank": 12,
       "partyRank": 13
+    },
+    {
+      "subjectId": "C001103",
+      "name": "Earl L. \"Buddy\" Carter",
+      "party": "Republican",
+      "state": "GA",
+      "score": 94.4,
+      "pro": 184,
+      "total": 195,
+      "rank": 14,
+      "partyRank": 14
     },
     {
       "subjectId": "M001157",
@@ -1285,10 +1296,10 @@
       "party": "Republican",
       "state": "TX",
       "score": 94.4,
-      "pro": 167,
-      "total": 177,
+      "pro": 168,
+      "total": 178,
       "rank": 14,
-      "partyRank": 14
+      "partyRank": 15
     },
     {
       "subjectId": "W000804",
@@ -1299,17 +1310,6 @@
       "pro": 185,
       "total": 196,
       "rank": 14,
-      "partyRank": 15
-    },
-    {
-      "subjectId": "C001103",
-      "name": "Earl L. \"Buddy\" Carter",
-      "party": "Republican",
-      "state": "GA",
-      "score": 94.3,
-      "pro": 183,
-      "total": 194,
-      "rank": 16,
       "partyRank": 16
     },
     {
@@ -1329,10 +1329,32 @@
       "party": "Republican",
       "state": "TX",
       "score": 94.2,
-      "pro": 178,
-      "total": 189,
+      "pro": 179,
+      "total": 190,
       "rank": 17,
       "partyRank": 18
+    },
+    {
+      "subjectId": "B001298",
+      "name": "Don Bacon",
+      "party": "Republican",
+      "state": "NE",
+      "score": 94.1,
+      "pro": 190,
+      "total": 202,
+      "rank": 19,
+      "partyRank": 19
+    },
+    {
+      "subjectId": "E000071",
+      "name": "Jake Ellzey",
+      "party": "Republican",
+      "state": "TX",
+      "score": 94.1,
+      "pro": 190,
+      "total": 202,
+      "rank": 19,
+      "partyRank": 20
     },
     {
       "subjectId": "R000609",
@@ -1340,10 +1362,43 @@
       "party": "Republican",
       "state": "FL",
       "score": 94.1,
-      "pro": 175,
-      "total": 186,
+      "pro": 176,
+      "total": 187,
       "rank": 19,
-      "partyRank": 19
+      "partyRank": 21
+    },
+    {
+      "subjectId": "G000589",
+      "name": "Lance Gooden",
+      "party": "Republican",
+      "state": "TX",
+      "score": 94.1,
+      "pro": 190,
+      "total": 202,
+      "rank": 19,
+      "partyRank": 22
+    },
+    {
+      "subjectId": "F000472",
+      "name": "Scott Franklin",
+      "party": "Republican",
+      "state": "FL",
+      "score": 94.1,
+      "pro": 190,
+      "total": 202,
+      "rank": 19,
+      "partyRank": 23
+    },
+    {
+      "subjectId": "G000597",
+      "name": "Andrew R. Garbarino",
+      "party": "Republican",
+      "state": "NY",
+      "score": 94,
+      "pro": 187,
+      "total": 199,
+      "rank": 24,
+      "partyRank": 24
     },
     {
       "subjectId": "M001199",
@@ -1351,32 +1406,10 @@
       "party": "Republican",
       "state": "FL",
       "score": 94,
-      "pro": 188,
-      "total": 200,
-      "rank": 20,
-      "partyRank": 20
-    },
-    {
-      "subjectId": "B001298",
-      "name": "Don Bacon",
-      "party": "Republican",
-      "state": "NE",
-      "score": 94,
       "pro": 189,
       "total": 201,
-      "rank": 20,
-      "partyRank": 21
-    },
-    {
-      "subjectId": "E000071",
-      "name": "Jake Ellzey",
-      "party": "Republican",
-      "state": "TX",
-      "score": 94,
-      "pro": 189,
-      "total": 201,
-      "rank": 20,
-      "partyRank": 22
+      "rank": 24,
+      "partyRank": 25
     },
     {
       "subjectId": "V000133",
@@ -1384,21 +1417,10 @@
       "party": "Republican",
       "state": "NJ",
       "score": 94,
-      "pro": 187,
-      "total": 199,
-      "rank": 20,
-      "partyRank": 23
-    },
-    {
-      "subjectId": "G000589",
-      "name": "Lance Gooden",
-      "party": "Republican",
-      "state": "TX",
-      "score": 94,
-      "pro": 189,
-      "total": 201,
-      "rank": 20,
-      "partyRank": 24
+      "pro": 188,
+      "total": 200,
+      "rank": 24,
+      "partyRank": 26
     },
     {
       "subjectId": "B001295",
@@ -1406,10 +1428,21 @@
       "party": "Republican",
       "state": "IL",
       "score": 94,
-      "pro": 188,
-      "total": 200,
-      "rank": 20,
-      "partyRank": 25
+      "pro": 189,
+      "total": 201,
+      "rank": 24,
+      "partyRank": 27
+    },
+    {
+      "subjectId": "H001099",
+      "name": "Mike Haridopolos",
+      "party": "Republican",
+      "state": "FL",
+      "score": 94,
+      "pro": 187,
+      "total": 199,
+      "rank": 24,
+      "partyRank": 28
     },
     {
       "subjectId": "D000628",
@@ -1419,8 +1452,8 @@
       "score": 94,
       "pro": 125,
       "total": 133,
-      "rank": 20,
-      "partyRank": 26
+      "rank": 24,
+      "partyRank": 29
     },
     {
       "subjectId": "L000598",
@@ -1428,10 +1461,10 @@
       "party": "Republican",
       "state": "NY",
       "score": 94,
-      "pro": 188,
-      "total": 200,
-      "rank": 20,
-      "partyRank": 27
+      "pro": 189,
+      "total": 201,
+      "rank": 24,
+      "partyRank": 30
     },
     {
       "subjectId": "H001067",
@@ -1439,10 +1472,10 @@
       "party": "Republican",
       "state": "NC",
       "score": 94,
-      "pro": 187,
-      "total": 199,
-      "rank": 20,
-      "partyRank": 28
+      "pro": 188,
+      "total": 200,
+      "rank": 24,
+      "partyRank": 31
     },
     {
       "subjectId": "M001230",
@@ -1450,32 +1483,10 @@
       "party": "Republican",
       "state": "PA",
       "score": 94,
-      "pro": 188,
-      "total": 200,
-      "rank": 20,
-      "partyRank": 29
-    },
-    {
-      "subjectId": "F000472",
-      "name": "Scott Franklin",
-      "party": "Republican",
-      "state": "FL",
-      "score": 94,
       "pro": 189,
       "total": 201,
-      "rank": 20,
-      "partyRank": 30
-    },
-    {
-      "subjectId": "G000597",
-      "name": "Andrew R. Garbarino",
-      "party": "Republican",
-      "state": "NY",
-      "score": 93.9,
-      "pro": 186,
-      "total": 198,
-      "rank": 31,
-      "partyRank": 31
+      "rank": 24,
+      "partyRank": 32
     },
     {
       "subjectId": "P000048",
@@ -1485,8 +1496,19 @@
       "score": 93.9,
       "pro": 186,
       "total": 198,
-      "rank": 31,
-      "partyRank": 32
+      "rank": 33,
+      "partyRank": 33
+    },
+    {
+      "subjectId": "G000593",
+      "name": "Carlos A. Gimenez",
+      "party": "Republican",
+      "state": "FL",
+      "score": 93.9,
+      "pro": 184,
+      "total": 196,
+      "rank": 33,
+      "partyRank": 34
     },
     {
       "subjectId": "C001120",
@@ -1496,8 +1518,8 @@
       "score": 93.9,
       "pro": 169,
       "total": 180,
-      "rank": 31,
-      "partyRank": 33
+      "rank": 33,
+      "partyRank": 35
     },
     {
       "subjectId": "N000189",
@@ -1507,8 +1529,19 @@
       "score": 93.9,
       "pro": 184,
       "total": 196,
-      "rank": 31,
-      "partyRank": 34
+      "rank": 33,
+      "partyRank": 36
+    },
+    {
+      "subjectId": "T000467",
+      "name": "Glenn Thompson",
+      "party": "Republican",
+      "state": "PA",
+      "score": 93.9,
+      "pro": 184,
+      "total": 196,
+      "rank": 33,
+      "partyRank": 37
     },
     {
       "subjectId": "B001257",
@@ -1516,10 +1549,10 @@
       "party": "Republican",
       "state": "FL",
       "score": 93.9,
-      "pro": 185,
-      "total": 197,
-      "rank": 31,
-      "partyRank": 35
+      "pro": 186,
+      "total": 198,
+      "rank": 33,
+      "partyRank": 38
     },
     {
       "subjectId": "R000610",
@@ -1529,8 +1562,8 @@
       "score": 93.9,
       "pro": 186,
       "total": 198,
-      "rank": 31,
-      "partyRank": 36
+      "rank": 33,
+      "partyRank": 39
     },
     {
       "subjectId": "G000591",
@@ -1538,21 +1571,10 @@
       "party": "Republican",
       "state": "MS",
       "score": 93.9,
-      "pro": 185,
-      "total": 197,
-      "rank": 31,
-      "partyRank": 37
-    },
-    {
-      "subjectId": "H001099",
-      "name": "Mike Haridopolos",
-      "party": "Republican",
-      "state": "FL",
-      "score": 93.9,
       "pro": 186,
       "total": 198,
-      "rank": 31,
-      "partyRank": 38
+      "rank": 33,
+      "partyRank": 40
     },
     {
       "subjectId": "L000600",
@@ -1562,8 +1584,19 @@
       "score": 93.9,
       "pro": 184,
       "total": 196,
-      "rank": 31,
-      "partyRank": 39
+      "rank": 33,
+      "partyRank": 41
+    },
+    {
+      "subjectId": "W000816",
+      "name": "Roger Williams",
+      "party": "Republican",
+      "state": "TX",
+      "score": 93.9,
+      "pro": 184,
+      "total": 196,
+      "rank": 33,
+      "partyRank": 42
     },
     {
       "subjectId": "T000480",
@@ -1573,8 +1606,8 @@
       "score": 93.9,
       "pro": 185,
       "total": 197,
-      "rank": 31,
-      "partyRank": 40
+      "rank": 33,
+      "partyRank": 43
     },
     {
       "subjectId": "N000193",
@@ -1582,10 +1615,10 @@
       "party": "Republican",
       "state": "IA",
       "score": 93.9,
-      "pro": 184,
-      "total": 196,
-      "rank": 31,
-      "partyRank": 41
+      "pro": 185,
+      "total": 197,
+      "rank": 33,
+      "partyRank": 44
     },
     {
       "subjectId": "W000812",
@@ -1595,8 +1628,8 @@
       "score": 93.8,
       "pro": 181,
       "total": 193,
-      "rank": 42,
-      "partyRank": 42
+      "rank": 45,
+      "partyRank": 45
     },
     {
       "subjectId": "O000086",
@@ -1604,21 +1637,10 @@
       "party": "Republican",
       "state": "UT",
       "score": 93.8,
-      "pro": 181,
-      "total": 193,
-      "rank": 42,
-      "partyRank": 43
-    },
-    {
-      "subjectId": "G000593",
-      "name": "Carlos A. Gimenez",
-      "party": "Republican",
-      "state": "FL",
-      "score": 93.8,
-      "pro": 183,
-      "total": 195,
-      "rank": 42,
-      "partyRank": 44
+      "pro": 182,
+      "total": 194,
+      "rank": 45,
+      "partyRank": 46
     },
     {
       "subjectId": "M001204",
@@ -1626,21 +1648,10 @@
       "party": "Republican",
       "state": "PA",
       "score": 93.8,
-      "pro": 181,
-      "total": 193,
-      "rank": 42,
-      "partyRank": 45
-    },
-    {
-      "subjectId": "T000467",
-      "name": "Glenn Thompson",
-      "party": "Republican",
-      "state": "PA",
-      "score": 93.8,
-      "pro": 183,
-      "total": 195,
-      "rank": 42,
-      "partyRank": 46
+      "pro": 182,
+      "total": 194,
+      "rank": 45,
+      "partyRank": 47
     },
     {
       "subjectId": "L000595",
@@ -1648,10 +1659,10 @@
       "party": "Republican",
       "state": "LA",
       "score": 93.8,
-      "pro": 180,
-      "total": 192,
-      "rank": 42,
-      "partyRank": 47
+      "pro": 181,
+      "total": 193,
+      "rank": 45,
+      "partyRank": 48
     },
     {
       "subjectId": "L000597",
@@ -1659,20 +1670,9 @@
       "party": "Republican",
       "state": "FL",
       "score": 93.8,
-      "pro": 180,
-      "total": 192,
-      "rank": 42,
-      "partyRank": 48
-    },
-    {
-      "subjectId": "W000816",
-      "name": "Roger Williams",
-      "party": "Republican",
-      "state": "TX",
-      "score": 93.8,
-      "pro": 183,
-      "total": 195,
-      "rank": 42,
+      "pro": 181,
+      "total": 193,
+      "rank": 45,
       "partyRank": 49
     },
     {
@@ -1687,15 +1687,81 @@
       "partyRank": 50
     },
     {
+      "subjectId": "T000478",
+      "name": "Claudia Tenney",
+      "party": "Republican",
+      "state": "NY",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 51
+    },
+    {
+      "subjectId": "B000668",
+      "name": "Cliff Bentz",
+      "party": "Republican",
+      "state": "OR",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 52
+    },
+    {
+      "subjectId": "F000470",
+      "name": "Michelle Fischbach",
+      "party": "Republican",
+      "state": "MN",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 53
+    },
+    {
+      "subjectId": "F000246",
+      "name": "Pat Fallon",
+      "party": "Republican",
+      "state": "TX",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 54
+    },
+    {
+      "subjectId": "F000446",
+      "name": "Randy Feenstra",
+      "party": "Republican",
+      "state": "IA",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 55
+    },
+    {
+      "subjectId": "L000566",
+      "name": "Robert E. Latta",
+      "party": "Republican",
+      "state": "OH",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 56
+    },
+    {
       "subjectId": "G000546",
       "name": "Sam Graves",
       "party": "Republican",
       "state": "MO",
       "score": 93.6,
-      "pro": 175,
-      "total": 187,
+      "pro": 176,
+      "total": 188,
       "rank": 50,
-      "partyRank": 51
+      "partyRank": 57
     },
     {
       "subjectId": "B000740",
@@ -1706,7 +1772,29 @@
       "pro": 175,
       "total": 187,
       "rank": 50,
-      "partyRank": 52
+      "partyRank": 58
+    },
+    {
+      "subjectId": "E000294",
+      "name": "Tom Emmer",
+      "party": "Republican",
+      "state": "MN",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 59
+    },
+    {
+      "subjectId": "K000397",
+      "name": "Young Kim",
+      "party": "Republican",
+      "state": "CA",
+      "score": 93.6,
+      "pro": 189,
+      "total": 202,
+      "rank": 50,
+      "partyRank": 60
     },
     {
       "subjectId": "H001091",
@@ -1714,10 +1802,10 @@
       "party": "Republican",
       "state": "IA",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 53
+      "pro": 188,
+      "total": 201,
+      "rank": 61,
+      "partyRank": 61
     },
     {
       "subjectId": "G000558",
@@ -1725,10 +1813,10 @@
       "party": "Republican",
       "state": "KY",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 54
+      "pro": 188,
+      "total": 201,
+      "rank": 61,
+      "partyRank": 62
     },
     {
       "subjectId": "M001228",
@@ -1736,32 +1824,10 @@
       "party": "Republican",
       "state": "UT",
       "score": 93.5,
-      "pro": 186,
-      "total": 199,
-      "rank": 53,
-      "partyRank": 55
-    },
-    {
-      "subjectId": "T000478",
-      "name": "Claudia Tenney",
-      "party": "Republican",
-      "state": "NY",
-      "score": 93.5,
-      "pro": 188,
-      "total": 201,
-      "rank": 53,
-      "partyRank": 56
-    },
-    {
-      "subjectId": "B000668",
-      "name": "Cliff Bentz",
-      "party": "Republican",
-      "state": "OR",
-      "score": 93.5,
-      "pro": 188,
-      "total": 201,
-      "rank": 53,
-      "partyRank": 57
+      "pro": 187,
+      "total": 200,
+      "rank": 61,
+      "partyRank": 63
     },
     {
       "subjectId": "G000601",
@@ -1771,8 +1837,8 @@
       "score": 93.5,
       "pro": 186,
       "total": 199,
-      "rank": 53,
-      "partyRank": 58
+      "rank": 61,
+      "partyRank": 64
     },
     {
       "subjectId": "L000491",
@@ -1780,10 +1846,21 @@
       "party": "Republican",
       "state": "OK",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 59
+      "pro": 188,
+      "total": 201,
+      "rank": 61,
+      "partyRank": 65
+    },
+    {
+      "subjectId": "C001051",
+      "name": "John R. Carter",
+      "party": "Republican",
+      "state": "TX",
+      "score": 93.5,
+      "pro": 186,
+      "total": 199,
+      "rank": 61,
+      "partyRank": 66
     },
     {
       "subjectId": "C000059",
@@ -1793,8 +1870,8 @@
       "score": 93.5,
       "pro": 186,
       "total": 199,
-      "rank": 53,
-      "partyRank": 60
+      "rank": 61,
+      "partyRank": 67
     },
     {
       "subjectId": "H001082",
@@ -1804,8 +1881,19 @@
       "score": 93.5,
       "pro": 173,
       "total": 185,
-      "rank": 53,
-      "partyRank": 61
+      "rank": 61,
+      "partyRank": 68
+    },
+    {
+      "subjectId": "S001199",
+      "name": "Lloyd Smucker",
+      "party": "Republican",
+      "state": "PA",
+      "score": 93.5,
+      "pro": 186,
+      "total": 199,
+      "rank": 61,
+      "partyRank": 69
     },
     {
       "subjectId": "M001233",
@@ -1813,10 +1901,10 @@
       "party": "Republican",
       "state": "IN",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 62
+      "pro": 188,
+      "total": 201,
+      "rank": 61,
+      "partyRank": 70
     },
     {
       "subjectId": "S001148",
@@ -1824,21 +1912,10 @@
       "party": "Republican",
       "state": "ID",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 63
-    },
-    {
-      "subjectId": "F000470",
-      "name": "Michelle Fischbach",
-      "party": "Republican",
-      "state": "MN",
-      "score": 93.5,
       "pro": 188,
       "total": 201,
-      "rank": 53,
-      "partyRank": 64
+      "rank": 61,
+      "partyRank": 71
     },
     {
       "subjectId": "F000474",
@@ -1848,8 +1925,8 @@
       "score": 93.5,
       "pro": 188,
       "total": 201,
-      "rank": 53,
-      "partyRank": 65
+      "rank": 61,
+      "partyRank": 72
     },
     {
       "subjectId": "K000376",
@@ -1857,21 +1934,21 @@
       "party": "Republican",
       "state": "PA",
       "score": 93.5,
-      "pro": 186,
-      "total": 199,
-      "rank": 53,
-      "partyRank": 66
+      "pro": 187,
+      "total": 200,
+      "rank": 61,
+      "partyRank": 73
     },
     {
-      "subjectId": "F000246",
-      "name": "Pat Fallon",
+      "subjectId": "R000575",
+      "name": "Mike Rogers",
       "party": "Republican",
-      "state": "TX",
+      "state": "AL",
       "score": 93.5,
-      "pro": 188,
-      "total": 201,
-      "rank": 53,
-      "partyRank": 67
+      "pro": 186,
+      "total": 199,
+      "rank": 61,
+      "partyRank": 74
     },
     {
       "subjectId": "S001212",
@@ -1879,32 +1956,32 @@
       "party": "Republican",
       "state": "MN",
       "score": 93.5,
+      "pro": 187,
+      "total": 200,
+      "rank": 61,
+      "partyRank": 75
+    },
+    {
+      "subjectId": "M001235",
+      "name": "Riley M. Moore",
+      "party": "Republican",
+      "state": "WV",
+      "score": 93.5,
       "pro": 186,
       "total": 199,
-      "rank": 53,
-      "partyRank": 68
+      "rank": 61,
+      "partyRank": 76
     },
     {
-      "subjectId": "F000446",
-      "name": "Randy Feenstra",
+      "subjectId": "E000298",
+      "name": "Ron Estes",
       "party": "Republican",
-      "state": "IA",
+      "state": "KS",
       "score": 93.5,
-      "pro": 188,
-      "total": 201,
-      "rank": 53,
-      "partyRank": 69
-    },
-    {
-      "subjectId": "L000566",
-      "name": "Robert E. Latta",
-      "party": "Republican",
-      "state": "OH",
-      "score": 93.5,
-      "pro": 188,
-      "total": 201,
-      "rank": 53,
-      "partyRank": 70
+      "pro": 186,
+      "total": 199,
+      "rank": 61,
+      "partyRank": 77
     },
     {
       "subjectId": "Y000067",
@@ -1912,10 +1989,10 @@
       "party": "Republican",
       "state": "IN",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 71
+      "pro": 188,
+      "total": 201,
+      "rank": 61,
+      "partyRank": 78
     },
     {
       "subjectId": "W000798",
@@ -1923,10 +2000,10 @@
       "party": "Republican",
       "state": "MI",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 72
+      "pro": 188,
+      "total": 201,
+      "rank": 61,
+      "partyRank": 79
     },
     {
       "subjectId": "B001321",
@@ -1934,10 +2011,10 @@
       "party": "Republican",
       "state": "MI",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 73
+      "pro": 188,
+      "total": 201,
+      "rank": 61,
+      "partyRank": 80
     },
     {
       "subjectId": "C001053",
@@ -1945,21 +2022,10 @@
       "party": "Republican",
       "state": "OK",
       "score": 93.5,
-      "pro": 187,
-      "total": 200,
-      "rank": 53,
-      "partyRank": 74
-    },
-    {
-      "subjectId": "E000294",
-      "name": "Tom Emmer",
-      "party": "Republican",
-      "state": "MN",
-      "score": 93.5,
       "pro": 188,
       "total": 201,
-      "rank": 53,
-      "partyRank": 75
+      "rank": 61,
+      "partyRank": 81
     },
     {
       "subjectId": "W000829",
@@ -1969,8 +2035,19 @@
       "score": 93.5,
       "pro": 186,
       "total": 199,
-      "rank": 53,
-      "partyRank": 76
+      "rank": 61,
+      "partyRank": 82
+    },
+    {
+      "subjectId": "K000388",
+      "name": "Trent Kelly",
+      "party": "Republican",
+      "state": "MS",
+      "score": 93.5,
+      "pro": 186,
+      "total": 199,
+      "rank": 61,
+      "partyRank": 83
     },
     {
       "subjectId": "B001306",
@@ -1978,21 +2055,10 @@
       "party": "Republican",
       "state": "OH",
       "score": 93.5,
-      "pro": 186,
-      "total": 199,
-      "rank": 53,
-      "partyRank": 77
-    },
-    {
-      "subjectId": "K000397",
-      "name": "Young Kim",
-      "party": "Republican",
-      "state": "CA",
-      "score": 93.5,
-      "pro": 188,
-      "total": 201,
-      "rank": 53,
-      "partyRank": 78
+      "pro": 187,
+      "total": 200,
+      "rank": 61,
+      "partyRank": 84
     },
     {
       "subjectId": "L000585",
@@ -2000,10 +2066,10 @@
       "party": "Republican",
       "state": "IL",
       "score": 93.4,
-      "pro": 184,
-      "total": 197,
-      "rank": 79,
-      "partyRank": 79
+      "pro": 185,
+      "total": 198,
+      "rank": 85,
+      "partyRank": 85
     },
     {
       "subjectId": "R000603",
@@ -2011,10 +2077,10 @@
       "party": "Republican",
       "state": "NC",
       "score": 93.4,
-      "pro": 183,
-      "total": 196,
-      "rank": 79,
-      "partyRank": 80
+      "pro": 184,
+      "total": 197,
+      "rank": 85,
+      "partyRank": 86
     },
     {
       "subjectId": "R000395",
@@ -2024,8 +2090,8 @@
       "score": 93.4,
       "pro": 184,
       "total": 197,
-      "rank": 79,
-      "partyRank": 81
+      "rank": 85,
+      "partyRank": 87
     },
     {
       "subjectId": "S001195",
@@ -2033,10 +2099,10 @@
       "party": "Republican",
       "state": "MO",
       "score": 93.4,
-      "pro": 184,
-      "total": 197,
-      "rank": 79,
-      "partyRank": 82
+      "pro": 185,
+      "total": 198,
+      "rank": 85,
+      "partyRank": 88
     },
     {
       "subjectId": "S001229",
@@ -2044,32 +2110,10 @@
       "party": "Republican",
       "state": "IN",
       "score": 93.4,
-      "pro": 183,
-      "total": 196,
-      "rank": 79,
-      "partyRank": 83
-    },
-    {
-      "subjectId": "C001051",
-      "name": "John R. Carter",
-      "party": "Republican",
-      "state": "TX",
-      "score": 93.4,
-      "pro": 185,
-      "total": 198,
-      "rank": 79,
-      "partyRank": 84
-    },
-    {
-      "subjectId": "S001199",
-      "name": "Lloyd Smucker",
-      "party": "Republican",
-      "state": "PA",
-      "score": 93.4,
-      "pro": 185,
-      "total": 198,
-      "rank": 79,
-      "partyRank": 85
+      "pro": 184,
+      "total": 197,
+      "rank": 85,
+      "partyRank": 89
     },
     {
       "subjectId": "A000379",
@@ -2079,19 +2123,8 @@
       "score": 93.4,
       "pro": 184,
       "total": 197,
-      "rank": 79,
-      "partyRank": 86
-    },
-    {
-      "subjectId": "R000575",
-      "name": "Mike Rogers",
-      "party": "Republican",
-      "state": "AL",
-      "score": 93.4,
-      "pro": 185,
-      "total": 198,
-      "rank": 79,
-      "partyRank": 87
+      "rank": 85,
+      "partyRank": 90
     },
     {
       "subjectId": "M000194",
@@ -2101,8 +2134,8 @@
       "score": 93.4,
       "pro": 141,
       "total": 151,
-      "rank": 79,
-      "partyRank": 88
+      "rank": 85,
+      "partyRank": 91
     },
     {
       "subjectId": "M001224",
@@ -2110,43 +2143,21 @@
       "party": "Republican",
       "state": "TX",
       "score": 93.4,
-      "pro": 184,
-      "total": 197,
-      "rank": 79,
-      "partyRank": 89
-    },
-    {
-      "subjectId": "M001235",
-      "name": "Riley M. Moore",
-      "party": "Republican",
-      "state": "WV",
-      "score": 93.4,
       "pro": 185,
       "total": 198,
-      "rank": 79,
-      "partyRank": 90
-    },
-    {
-      "subjectId": "E000298",
-      "name": "Ron Estes",
-      "party": "Republican",
-      "state": "KS",
-      "score": 93.4,
-      "pro": 185,
-      "total": 198,
-      "rank": 79,
-      "partyRank": 91
-    },
-    {
-      "subjectId": "K000388",
-      "name": "Trent Kelly",
-      "party": "Republican",
-      "state": "MS",
-      "score": 93.4,
-      "pro": 185,
-      "total": 198,
-      "rank": 79,
+      "rank": 85,
       "partyRank": 92
+    },
+    {
+      "subjectId": "A000372",
+      "name": "Rick W. Allen",
+      "party": "Republican",
+      "state": "GA",
+      "score": 93.4,
+      "pro": 183,
+      "total": 196,
+      "rank": 85,
+      "partyRank": 93
     },
     {
       "subjectId": "F000480",
@@ -2154,10 +2165,10 @@
       "party": "Republican",
       "state": "CA",
       "score": 93.4,
-      "pro": 184,
-      "total": 197,
-      "rank": 79,
-      "partyRank": 93
+      "pro": 185,
+      "total": 198,
+      "rank": 85,
+      "partyRank": 94
     },
     {
       "subjectId": "B001301",
@@ -2167,8 +2178,19 @@
       "score": 93.3,
       "pro": 180,
       "total": 193,
-      "rank": 94,
-      "partyRank": 94
+      "rank": 95,
+      "partyRank": 95
+    },
+    {
+      "subjectId": "B001307",
+      "name": "James R. Baird",
+      "party": "Republican",
+      "state": "IN",
+      "score": 93.3,
+      "pro": 180,
+      "total": 193,
+      "rank": 95,
+      "partyRank": 96
     },
     {
       "subjectId": "C001133",
@@ -2176,10 +2198,10 @@
       "party": "Republican",
       "state": "AZ",
       "score": 93.3,
-      "pro": 180,
-      "total": 193,
-      "rank": 94,
-      "partyRank": 95
+      "pro": 181,
+      "total": 194,
+      "rank": 95,
+      "partyRank": 97
     },
     {
       "subjectId": "M001136",
@@ -2189,8 +2211,19 @@
       "score": 93.3,
       "pro": 181,
       "total": 194,
-      "rank": 94,
-      "partyRank": 96
+      "rank": 95,
+      "partyRank": 98
+    },
+    {
+      "subjectId": "M001215",
+      "name": "Mariannette Miller-Meeks",
+      "party": "Republican",
+      "state": "IA",
+      "score": 93.3,
+      "pro": 180,
+      "total": 193,
+      "rank": 95,
+      "partyRank": 99
     },
     {
       "subjectId": "T000463",
@@ -2198,32 +2231,10 @@
       "party": "Republican",
       "state": "OH",
       "score": 93.3,
-      "pro": 181,
-      "total": 194,
-      "rank": 94,
-      "partyRank": 97
-    },
-    {
-      "subjectId": "A000372",
-      "name": "Rick W. Allen",
-      "party": "Republican",
-      "state": "GA",
-      "score": 93.3,
       "pro": 182,
       "total": 195,
-      "rank": 94,
-      "partyRank": 98
-    },
-    {
-      "subjectId": "B001307",
-      "name": "James R. Baird",
-      "party": "Republican",
-      "state": "IN",
-      "score": 93.2,
-      "pro": 179,
-      "total": 192,
-      "rank": 99,
-      "partyRank": 99
+      "rank": 95,
+      "partyRank": 100
     },
     {
       "subjectId": "S000168",
@@ -2233,18 +2244,7 @@
       "score": 93.2,
       "pro": 165,
       "total": 177,
-      "rank": 99,
-      "partyRank": 100
-    },
-    {
-      "subjectId": "M001215",
-      "name": "Mariannette Miller-Meeks",
-      "party": "Republican",
-      "state": "IA",
-      "score": 93.2,
-      "pro": 179,
-      "total": 192,
-      "rank": 99,
+      "rank": 101,
       "partyRank": 101
     },
     {
@@ -2253,10 +2253,43 @@
       "party": "Republican",
       "state": "TX",
       "score": 93.2,
-      "pro": 178,
-      "total": 191,
-      "rank": 99,
+      "pro": 179,
+      "total": 192,
+      "rank": 101,
       "partyRank": 102
+    },
+    {
+      "subjectId": "H001058",
+      "name": "Bill Huizenga",
+      "party": "Republican",
+      "state": "MI",
+      "score": 93.1,
+      "pro": 188,
+      "total": 202,
+      "rank": 103,
+      "partyRank": 103
+    },
+    {
+      "subjectId": "F000459",
+      "name": "Charles J. \"Chuck\" Fleischmann",
+      "party": "Republican",
+      "state": "TN",
+      "score": 93.1,
+      "pro": 188,
+      "total": 202,
+      "rank": 103,
+      "partyRank": 104
+    },
+    {
+      "subjectId": "E000300",
+      "name": "Gabe Evans",
+      "party": "Republican",
+      "state": "CO",
+      "score": 93.1,
+      "pro": 188,
+      "total": 202,
+      "rank": 103,
+      "partyRank": 105
     },
     {
       "subjectId": "O000019",
@@ -2267,7 +2300,29 @@
       "pro": 175,
       "total": 188,
       "rank": 103,
-      "partyRank": 103
+      "partyRank": 106
+    },
+    {
+      "subjectId": "M001194",
+      "name": "John R. Moolenaar",
+      "party": "Republican",
+      "state": "MI",
+      "score": 93.1,
+      "pro": 188,
+      "total": 202,
+      "rank": 103,
+      "partyRank": 107
+    },
+    {
+      "subjectId": "B001323",
+      "name": "Nicholas J. Begich III",
+      "party": "Republican",
+      "state": "AK",
+      "score": 93.1,
+      "pro": 188,
+      "total": 202,
+      "rank": 103,
+      "partyRank": 108
     },
     {
       "subjectId": "H001095",
@@ -2275,10 +2330,10 @@
       "party": "Republican",
       "state": "TX",
       "score": 93.1,
-      "pro": 161,
-      "total": 173,
+      "pro": 162,
+      "total": 174,
       "rank": 103,
-      "partyRank": 104
+      "partyRank": 109
     },
     {
       "subjectId": "S001172",
@@ -2286,10 +2341,10 @@
       "party": "Republican",
       "state": "NE",
       "score": 93,
-      "pro": 186,
-      "total": 200,
-      "rank": 105,
-      "partyRank": 105
+      "pro": 187,
+      "total": 201,
+      "rank": 110,
+      "partyRank": 110
     },
     {
       "subjectId": "S001189",
@@ -2297,21 +2352,10 @@
       "party": "Republican",
       "state": "GA",
       "score": 93,
-      "pro": 186,
-      "total": 200,
-      "rank": 105,
-      "partyRank": 106
-    },
-    {
-      "subjectId": "H001058",
-      "name": "Bill Huizenga",
-      "party": "Republican",
-      "state": "MI",
-      "score": 93,
       "pro": 187,
       "total": 201,
-      "rank": 105,
-      "partyRank": 107
+      "rank": 110,
+      "partyRank": 111
     },
     {
       "subjectId": "F000475",
@@ -2319,21 +2363,10 @@
       "party": "Republican",
       "state": "MN",
       "score": 93,
-      "pro": 185,
-      "total": 199,
-      "rank": 105,
-      "partyRank": 108
-    },
-    {
-      "subjectId": "F000459",
-      "name": "Charles J. \"Chuck\" Fleischmann",
-      "party": "Republican",
-      "state": "TN",
-      "score": 93,
-      "pro": 187,
-      "total": 201,
-      "rank": 105,
-      "partyRank": 109
+      "pro": 186,
+      "total": 200,
+      "rank": 110,
+      "partyRank": 112
     },
     {
       "subjectId": "V000129",
@@ -2341,10 +2374,10 @@
       "party": "Republican",
       "state": "CA",
       "score": 93,
-      "pro": 185,
-      "total": 199,
-      "rank": 105,
-      "partyRank": 110
+      "pro": 186,
+      "total": 200,
+      "rank": 110,
+      "partyRank": 113
     },
     {
       "subjectId": "K000392",
@@ -2352,10 +2385,10 @@
       "party": "Republican",
       "state": "TN",
       "score": 93,
-      "pro": 185,
-      "total": 199,
-      "rank": 105,
-      "partyRank": 111
+      "pro": 186,
+      "total": 200,
+      "rank": 110,
+      "partyRank": 114
     },
     {
       "subjectId": "H001093",
@@ -2363,21 +2396,10 @@
       "party": "Republican",
       "state": "IN",
       "score": 93,
-      "pro": 186,
-      "total": 200,
-      "rank": 105,
-      "partyRank": 112
-    },
-    {
-      "subjectId": "E000300",
-      "name": "Gabe Evans",
-      "party": "Republican",
-      "state": "CO",
-      "score": 93,
       "pro": 187,
       "total": 201,
-      "rank": 105,
-      "partyRank": 113
+      "rank": 110,
+      "partyRank": 115
     },
     {
       "subjectId": "P000609",
@@ -2385,10 +2407,10 @@
       "party": "Republican",
       "state": "AL",
       "score": 93,
-      "pro": 185,
-      "total": 199,
-      "rank": 105,
-      "partyRank": 114
+      "pro": 186,
+      "total": 200,
+      "rank": 110,
+      "partyRank": 116
     },
     {
       "subjectId": "H001072",
@@ -2396,10 +2418,10 @@
       "party": "Republican",
       "state": "AR",
       "score": 93,
-      "pro": 186,
-      "total": 200,
-      "rank": 105,
-      "partyRank": 115
+      "pro": 187,
+      "total": 201,
+      "rank": 110,
+      "partyRank": 117
     },
     {
       "subjectId": "J000289",
@@ -2407,32 +2429,32 @@
       "party": "Republican",
       "state": "OH",
       "score": 93,
+      "pro": 186,
+      "total": 200,
+      "rank": 110,
+      "partyRank": 118
+    },
+    {
+      "subjectId": "S001188",
+      "name": "Marlin A. Stutzman",
+      "party": "Republican",
+      "state": "IN",
+      "score": 93,
       "pro": 185,
       "total": 199,
-      "rank": 105,
-      "partyRank": 116
+      "rank": 110,
+      "partyRank": 119
     },
     {
-      "subjectId": "M001194",
-      "name": "John R. Moolenaar",
+      "subjectId": "L000603",
+      "name": "Morgan Luttrell",
       "party": "Republican",
-      "state": "MI",
+      "state": "TX",
       "score": 93,
-      "pro": 187,
-      "total": 201,
-      "rank": 105,
-      "partyRank": 117
-    },
-    {
-      "subjectId": "B001323",
-      "name": "Nicholas J. Begich III",
-      "party": "Republican",
-      "state": "AK",
-      "score": 93,
-      "pro": 187,
-      "total": 201,
-      "rank": 105,
-      "partyRank": 118
+      "pro": 185,
+      "total": 199,
+      "rank": 110,
+      "partyRank": 120
     },
     {
       "subjectId": "S000250",
@@ -2442,8 +2464,8 @@
       "score": 93,
       "pro": 187,
       "total": 201,
-      "rank": 105,
-      "partyRank": 119
+      "rank": 110,
+      "partyRank": 121
     },
     {
       "subjectId": "A000055",
@@ -2451,10 +2473,10 @@
       "party": "Republican",
       "state": "AL",
       "score": 93,
-      "pro": 186,
-      "total": 200,
-      "rank": 105,
-      "partyRank": 120
+      "pro": 187,
+      "total": 201,
+      "rank": 110,
+      "partyRank": 122
     },
     {
       "subjectId": "S001176",
@@ -2462,10 +2484,10 @@
       "party": "Republican",
       "state": "LA",
       "score": 93,
-      "pro": 186,
-      "total": 200,
-      "rank": 105,
-      "partyRank": 121
+      "pro": 187,
+      "total": 201,
+      "rank": 110,
+      "partyRank": 123
     },
     {
       "subjectId": "M001236",
@@ -2473,10 +2495,10 @@
       "party": "Republican",
       "state": "NC",
       "score": 93,
-      "pro": 185,
-      "total": 199,
-      "rank": 105,
-      "partyRank": 122
+      "pro": 186,
+      "total": 200,
+      "rank": 110,
+      "partyRank": 124
     },
     {
       "subjectId": "M000871",
@@ -2484,10 +2506,10 @@
       "party": "Republican",
       "state": "KS",
       "score": 93,
-      "pro": 185,
-      "total": 199,
-      "rank": 105,
-      "partyRank": 123
+      "pro": 186,
+      "total": 200,
+      "rank": 110,
+      "partyRank": 125
     },
     {
       "subjectId": "M001240",
@@ -2497,8 +2519,19 @@
       "score": 92.9,
       "pro": 183,
       "total": 197,
-      "rank": 124,
-      "partyRank": 124
+      "rank": 126,
+      "partyRank": 126
+    },
+    {
+      "subjectId": "L000583",
+      "name": "Barry Loudermilk",
+      "party": "Republican",
+      "state": "GA",
+      "score": 92.9,
+      "pro": 182,
+      "total": 196,
+      "rank": 126,
+      "partyRank": 127
     },
     {
       "subjectId": "E000246",
@@ -2506,21 +2539,10 @@
       "party": "Republican",
       "state": "NC",
       "score": 92.9,
-      "pro": 183,
-      "total": 197,
-      "rank": 124,
-      "partyRank": 125
-    },
-    {
-      "subjectId": "S001188",
-      "name": "Marlin A. Stutzman",
-      "party": "Republican",
-      "state": "IN",
-      "score": 92.9,
       "pro": 184,
       "total": 198,
-      "rank": 124,
-      "partyRank": 126
+      "rank": 126,
+      "partyRank": 128
     },
     {
       "subjectId": "B001322",
@@ -2528,10 +2550,10 @@
       "party": "Republican",
       "state": "WA",
       "score": 92.9,
-      "pro": 182,
-      "total": 196,
-      "rank": 124,
-      "partyRank": 127
+      "pro": 183,
+      "total": 197,
+      "rank": 126,
+      "partyRank": 129
     },
     {
       "subjectId": "C001129",
@@ -2539,21 +2561,21 @@
       "party": "Republican",
       "state": "GA",
       "score": 92.9,
-      "pro": 183,
-      "total": 197,
-      "rank": 124,
-      "partyRank": 128
-    },
-    {
-      "subjectId": "L000603",
-      "name": "Morgan Luttrell",
-      "party": "Republican",
-      "state": "TX",
-      "score": 92.9,
       "pro": 184,
       "total": 198,
-      "rank": 124,
-      "partyRank": 129
+      "rank": 126,
+      "partyRank": 130
+    },
+    {
+      "subjectId": "J000299",
+      "name": "Mike Johnson",
+      "party": "Republican",
+      "state": "LA",
+      "score": 92.9,
+      "pro": 169,
+      "total": 182,
+      "rank": 126,
+      "partyRank": 131
     },
     {
       "subjectId": "W000814",
@@ -2561,21 +2583,10 @@
       "party": "Republican",
       "state": "TX",
       "score": 92.9,
-      "pro": 182,
-      "total": 196,
-      "rank": 124,
-      "partyRank": 130
-    },
-    {
-      "subjectId": "L000583",
-      "name": "Barry Loudermilk",
-      "party": "Republican",
-      "state": "GA",
-      "score": 92.8,
-      "pro": 181,
-      "total": 195,
-      "rank": 131,
-      "partyRank": 131
+      "pro": 183,
+      "total": 197,
+      "rank": 126,
+      "partyRank": 132
     },
     {
       "subjectId": "I000056",
@@ -2585,19 +2596,19 @@
       "score": 92.8,
       "pro": 181,
       "total": 195,
-      "rank": 131,
-      "partyRank": 132
+      "rank": 133,
+      "partyRank": 133
     },
     {
-      "subjectId": "J000299",
-      "name": "Mike Johnson",
+      "subjectId": "W000809",
+      "name": "Steve Womack",
       "party": "Republican",
-      "state": "LA",
+      "state": "AR",
       "score": 92.8,
-      "pro": 168,
-      "total": 181,
-      "rank": 131,
-      "partyRank": 133
+      "pro": 167,
+      "total": 180,
+      "rank": 133,
+      "partyRank": 134
     },
     {
       "subjectId": "J000307",
@@ -2607,8 +2618,8 @@
       "score": 92.7,
       "pro": 166,
       "total": 179,
-      "rank": 134,
-      "partyRank": 134
+      "rank": 135,
+      "partyRank": 135
     },
     {
       "subjectId": "A000369",
@@ -2618,8 +2629,8 @@
       "score": 92.7,
       "pro": 178,
       "total": 192,
-      "rank": 134,
-      "partyRank": 135
+      "rank": 135,
+      "partyRank": 136
     },
     {
       "subjectId": "R000619",
@@ -2627,20 +2638,9 @@
       "party": "Republican",
       "state": "OH",
       "score": 92.7,
-      "pro": 177,
-      "total": 191,
-      "rank": 134,
-      "partyRank": 136
-    },
-    {
-      "subjectId": "W000809",
-      "name": "Steve Womack",
-      "party": "Republican",
-      "state": "AR",
-      "score": 92.7,
-      "pro": 166,
-      "total": 179,
-      "rank": 134,
+      "pro": 178,
+      "total": 192,
+      "rank": 135,
       "partyRank": 137
     },
     {
@@ -2648,9 +2648,9 @@
       "name": "Beth Van Duyne",
       "party": "Republican",
       "state": "TX",
-      "score": 92.5,
-      "pro": 186,
-      "total": 201,
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
       "rank": 138,
       "partyRank": 138
     },
@@ -2659,11 +2659,99 @@
       "name": "Blake D. Moore",
       "party": "Republican",
       "state": "UT",
-      "score": 92.5,
-      "pro": 186,
-      "total": 201,
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
       "rank": 138,
       "partyRank": 139
+    },
+    {
+      "subjectId": "S001213",
+      "name": "Bryan Steil",
+      "party": "Republican",
+      "state": "WI",
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
+      "rank": 138,
+      "partyRank": 140
+    },
+    {
+      "subjectId": "S000522",
+      "name": "Christopher H. Smith",
+      "party": "Republican",
+      "state": "NJ",
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
+      "rank": 138,
+      "partyRank": 141
+    },
+    {
+      "subjectId": "S001220",
+      "name": "Dale W. Strong",
+      "party": "Republican",
+      "state": "AL",
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
+      "rank": 138,
+      "partyRank": 142
+    },
+    {
+      "subjectId": "T000490",
+      "name": "David J. Taylor",
+      "party": "Republican",
+      "state": "OH",
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
+      "rank": 138,
+      "partyRank": 143
+    },
+    {
+      "subjectId": "G000568",
+      "name": "H. Morgan Griffith",
+      "party": "Republican",
+      "state": "VA",
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
+      "rank": 138,
+      "partyRank": 144
+    },
+    {
+      "subjectId": "M001239",
+      "name": "John J. McGuire III",
+      "party": "Republican",
+      "state": "VA",
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
+      "rank": 138,
+      "partyRank": 145
+    },
+    {
+      "subjectId": "J000302",
+      "name": "John Joyce",
+      "party": "Republican",
+      "state": "PA",
+      "score": 92.6,
+      "pro": 187,
+      "total": 202,
+      "rank": 138,
+      "partyRank": 146
+    },
+    {
+      "subjectId": "T000165",
+      "name": "Thomas P. Tiffany",
+      "party": "Republican",
+      "state": "WI",
+      "score": 92.6,
+      "pro": 162,
+      "total": 175,
+      "rank": 138,
+      "partyRank": 147
     },
     {
       "subjectId": "W000821",
@@ -2671,54 +2759,10 @@
       "party": "Republican",
       "state": "AR",
       "score": 92.5,
-      "pro": 185,
-      "total": 200,
-      "rank": 138,
-      "partyRank": 140
-    },
-    {
-      "subjectId": "S001213",
-      "name": "Bryan Steil",
-      "party": "Republican",
-      "state": "WI",
-      "score": 92.5,
       "pro": 186,
       "total": 201,
-      "rank": 138,
-      "partyRank": 141
-    },
-    {
-      "subjectId": "S000522",
-      "name": "Christopher H. Smith",
-      "party": "Republican",
-      "state": "NJ",
-      "score": 92.5,
-      "pro": 186,
-      "total": 201,
-      "rank": 138,
-      "partyRank": 142
-    },
-    {
-      "subjectId": "S001220",
-      "name": "Dale W. Strong",
-      "party": "Republican",
-      "state": "AL",
-      "score": 92.5,
-      "pro": 186,
-      "total": 201,
-      "rank": 138,
-      "partyRank": 143
-    },
-    {
-      "subjectId": "T000490",
-      "name": "David J. Taylor",
-      "party": "Republican",
-      "state": "OH",
-      "score": 92.5,
-      "pro": 186,
-      "total": 201,
-      "rank": 138,
-      "partyRank": 144
+      "rank": 148,
+      "partyRank": 148
     },
     {
       "subjectId": "S001196",
@@ -2728,41 +2772,19 @@
       "score": 92.5,
       "pro": 160,
       "total": 173,
-      "rank": 138,
-      "partyRank": 145
+      "rank": 148,
+      "partyRank": 149
     },
     {
-      "subjectId": "G000568",
-      "name": "H. Morgan Griffith",
+      "subjectId": "M000317",
+      "name": "Nicole Malliotakis",
       "party": "Republican",
-      "state": "VA",
+      "state": "NY",
       "score": 92.5,
-      "pro": 186,
-      "total": 201,
-      "rank": 138,
-      "partyRank": 146
-    },
-    {
-      "subjectId": "M001239",
-      "name": "John J. McGuire III",
-      "party": "Republican",
-      "state": "VA",
-      "score": 92.5,
-      "pro": 186,
-      "total": 201,
-      "rank": 138,
-      "partyRank": 147
-    },
-    {
-      "subjectId": "J000302",
-      "name": "John Joyce",
-      "party": "Republican",
-      "state": "PA",
-      "score": 92.5,
-      "pro": 186,
-      "total": 201,
-      "rank": 138,
-      "partyRank": 148
+      "pro": 184,
+      "total": 199,
+      "rank": 148,
+      "partyRank": 150
     },
     {
       "subjectId": "Z000018",
@@ -2772,8 +2794,8 @@
       "score": 92.5,
       "pro": 184,
       "total": 199,
-      "rank": 138,
-      "partyRank": 149
+      "rank": 148,
+      "partyRank": 151
     },
     {
       "subjectId": "F000471",
@@ -2781,32 +2803,21 @@
       "party": "Republican",
       "state": "WI",
       "score": 92.5,
-      "pro": 184,
-      "total": 199,
-      "rank": 138,
-      "partyRank": 150
-    },
-    {
-      "subjectId": "T000165",
-      "name": "Thomas P. Tiffany",
-      "party": "Republican",
-      "state": "WI",
-      "score": 92.5,
-      "pro": 161,
-      "total": 174,
-      "rank": 138,
-      "partyRank": 151
-    },
-    {
-      "subjectId": "M000317",
-      "name": "Nicole Malliotakis",
-      "party": "Republican",
-      "state": "NY",
-      "score": 92.4,
-      "pro": 183,
-      "total": 198,
-      "rank": 152,
+      "pro": 185,
+      "total": 200,
+      "rank": 148,
       "partyRank": 152
+    },
+    {
+      "subjectId": "F000485",
+      "name": "Clay Fuller",
+      "party": "Republican",
+      "state": "GA",
+      "score": 92.3,
+      "pro": 12,
+      "total": 13,
+      "rank": 153,
+      "partyRank": 153
     },
     {
       "subjectId": "C001108",
@@ -2817,7 +2828,7 @@
       "pro": 179,
       "total": 194,
       "rank": 153,
-      "partyRank": 153
+      "partyRank": 154
     },
     {
       "subjectId": "P000622",
@@ -2825,10 +2836,10 @@
       "party": "Republican",
       "state": "FL",
       "score": 92.3,
-      "pro": 167,
-      "total": 181,
+      "pro": 168,
+      "total": 182,
       "rank": 153,
-      "partyRank": 154
+      "partyRank": 155
     },
     {
       "subjectId": "D000600",
@@ -2836,10 +2847,10 @@
       "party": "Republican",
       "state": "FL",
       "score": 92.3,
-      "pro": 180,
-      "total": 195,
+      "pro": 181,
+      "total": 196,
       "rank": 153,
-      "partyRank": 155
+      "partyRank": 156
     },
     {
       "subjectId": "E000235",
@@ -2850,29 +2861,40 @@
       "pro": 181,
       "total": 196,
       "rank": 153,
-      "partyRank": 156
+      "partyRank": 157
     },
     {
       "subjectId": "C001118",
       "name": "Ben Cline",
       "party": "Republican",
       "state": "VA",
-      "score": 92,
-      "pro": 185,
-      "total": 201,
-      "rank": 157,
-      "partyRank": 157
+      "score": 92.1,
+      "pro": 186,
+      "total": 202,
+      "rank": 158,
+      "partyRank": 158
     },
     {
       "subjectId": "B001291",
       "name": "Brian Babin",
       "party": "Republican",
       "state": "TX",
+      "score": 92.1,
+      "pro": 186,
+      "total": 202,
+      "rank": 158,
+      "partyRank": 159
+    },
+    {
+      "subjectId": "F000482",
+      "name": "Julie Fedorchak",
+      "party": "Republican",
+      "state": "ND",
       "score": 92,
-      "pro": 185,
-      "total": 201,
-      "rank": 157,
-      "partyRank": 158
+      "pro": 183,
+      "total": 199,
+      "rank": 160,
+      "partyRank": 160
     },
     {
       "subjectId": "B001260",
@@ -2882,8 +2904,8 @@
       "score": 92,
       "pro": 162,
       "total": 176,
-      "rank": 157,
-      "partyRank": 159
+      "rank": 160,
+      "partyRank": 161
     },
     {
       "subjectId": "C001087",
@@ -2891,21 +2913,10 @@
       "party": "Republican",
       "state": "AR",
       "score": 91.9,
-      "pro": 181,
-      "total": 197,
-      "rank": 160,
-      "partyRank": 160
-    },
-    {
-      "subjectId": "F000482",
-      "name": "Julie Fedorchak",
-      "party": "Republican",
-      "state": "ND",
-      "score": 91.9,
       "pro": 182,
       "total": 198,
-      "rank": 160,
-      "partyRank": 161
+      "rank": 162,
+      "partyRank": 162
     },
     {
       "subjectId": "K000401",
@@ -2915,8 +2926,8 @@
       "score": 91.9,
       "pro": 182,
       "total": 198,
-      "rank": 160,
-      "partyRank": 162
+      "rank": 162,
+      "partyRank": 163
     },
     {
       "subjectId": "J000304",
@@ -2924,21 +2935,21 @@
       "party": "Republican",
       "state": "TX",
       "score": 91.9,
-      "pro": 181,
-      "total": 197,
-      "rank": 160,
-      "partyRank": 163
+      "pro": 182,
+      "total": 198,
+      "rank": 162,
+      "partyRank": 164
     },
     {
-      "subjectId": "F000485",
-      "name": "Clay Fuller",
+      "subjectId": "J000311",
+      "name": "Brian Jack",
       "party": "Republican",
       "state": "GA",
-      "score": 91.7,
-      "pro": 11,
-      "total": 12,
-      "rank": 164,
-      "partyRank": 164
+      "score": 91.6,
+      "pro": 185,
+      "total": 202,
+      "rank": 165,
+      "partyRank": 165
     },
     {
       "subjectId": "D000616",
@@ -2949,17 +2960,6 @@
       "pro": 174,
       "total": 190,
       "rank": 165,
-      "partyRank": 165
-    },
-    {
-      "subjectId": "J000311",
-      "name": "Brian Jack",
-      "party": "Republican",
-      "state": "GA",
-      "score": 91.5,
-      "pro": 184,
-      "total": 201,
-      "rank": 166,
       "partyRank": 166
     },
     {
@@ -2968,9 +2968,9 @@
       "party": "Republican",
       "state": "KS",
       "score": 91.5,
-      "pro": 183,
-      "total": 200,
-      "rank": 166,
+      "pro": 184,
+      "total": 201,
+      "rank": 167,
       "partyRank": 167
     },
     {
@@ -2979,9 +2979,9 @@
       "party": "Republican",
       "state": "CO",
       "score": 91.5,
-      "pro": 183,
-      "total": 200,
-      "rank": 166,
+      "pro": 184,
+      "total": 201,
+      "rank": 167,
       "partyRank": 168
     },
     {
@@ -2990,9 +2990,9 @@
       "party": "Republican",
       "state": "NC",
       "score": 91.5,
-      "pro": 183,
-      "total": 200,
-      "rank": 166,
+      "pro": 184,
+      "total": 201,
+      "rank": 167,
       "partyRank": 169
     },
     {
@@ -3007,6 +3007,17 @@
       "partyRank": 170
     },
     {
+      "subjectId": "O000175",
+      "name": "Andrew Ogles",
+      "party": "Republican",
+      "state": "TN",
+      "score": 91.3,
+      "pro": 167,
+      "total": 183,
+      "rank": 171,
+      "partyRank": 171
+    },
+    {
       "subjectId": "K000405",
       "name": "Brad Knott",
       "party": "Republican",
@@ -3015,7 +3026,7 @@
       "pro": 179,
       "total": 196,
       "rank": 171,
-      "partyRank": 171
+      "partyRank": 172
     },
     {
       "subjectId": "F000478",
@@ -3026,18 +3037,29 @@
       "pro": 178,
       "total": 195,
       "rank": 171,
-      "partyRank": 172
+      "partyRank": 173
     },
     {
-      "subjectId": "O000175",
-      "name": "Andrew Ogles",
+      "subjectId": "F000469",
+      "name": "Russ Fulcher",
       "party": "Republican",
-      "state": "TN",
-      "score": 91.2,
-      "pro": 166,
-      "total": 182,
-      "rank": 173,
-      "partyRank": 173
+      "state": "ID",
+      "score": 91,
+      "pro": 181,
+      "total": 199,
+      "rank": 174,
+      "partyRank": 174
+    },
+    {
+      "subjectId": "H001098",
+      "name": "Abraham J. Hamadeh",
+      "party": "Republican",
+      "state": "AZ",
+      "score": 90.9,
+      "pro": 179,
+      "total": 197,
+      "rank": 175,
+      "partyRank": 175
     },
     {
       "subjectId": "M001212",
@@ -3045,21 +3067,21 @@
       "party": "Republican",
       "state": "AL",
       "score": 90.9,
-      "pro": 179,
-      "total": 197,
-      "rank": 174,
-      "partyRank": 174
-    },
-    {
-      "subjectId": "F000469",
-      "name": "Russ Fulcher",
-      "party": "Republican",
-      "state": "ID",
-      "score": 90.9,
       "pro": 180,
       "total": 198,
-      "rank": 174,
-      "partyRank": 175
+      "rank": 175,
+      "partyRank": 176
+    },
+    {
+      "subjectId": "A000375",
+      "name": "Jodey C. Arrington",
+      "party": "Republican",
+      "state": "TX",
+      "score": 90.9,
+      "pro": 179,
+      "total": 197,
+      "rank": 175,
+      "partyRank": 177
     },
     {
       "subjectId": "D000634",
@@ -3067,32 +3089,21 @@
       "party": "Republican",
       "state": "MT",
       "score": 90.9,
+      "pro": 180,
+      "total": 198,
+      "rank": 175,
+      "partyRank": 178
+    },
+    {
+      "subjectId": "S000929",
+      "name": "Victoria Spartz",
+      "party": "Republican",
+      "state": "IN",
+      "score": 90.9,
       "pro": 179,
       "total": 197,
-      "rank": 174,
-      "partyRank": 176
-    },
-    {
-      "subjectId": "H001098",
-      "name": "Abraham J. Hamadeh",
-      "party": "Republican",
-      "state": "AZ",
-      "score": 90.8,
-      "pro": 178,
-      "total": 196,
-      "rank": 177,
-      "partyRank": 177
-    },
-    {
-      "subjectId": "A000375",
-      "name": "Jodey C. Arrington",
-      "party": "Republican",
-      "state": "TX",
-      "score": 90.8,
-      "pro": 178,
-      "total": 196,
-      "rank": 177,
-      "partyRank": 178
+      "rank": 175,
+      "partyRank": 179
     },
     {
       "subjectId": "C001039",
@@ -3102,18 +3113,7 @@
       "score": 90.8,
       "pro": 177,
       "total": 195,
-      "rank": 177,
-      "partyRank": 179
-    },
-    {
-      "subjectId": "S000929",
-      "name": "Victoria Spartz",
-      "party": "Republican",
-      "state": "IN",
-      "score": 90.8,
-      "pro": 178,
-      "total": 196,
-      "rank": 177,
+      "rank": 180,
       "partyRank": 180
     },
     {
@@ -3121,17 +3121,17 @@
       "name": "Cory Mills",
       "party": "Republican",
       "state": "FL",
-      "score": 90.6,
-      "pro": 155,
-      "total": 171,
+      "score": 90.7,
+      "pro": 156,
+      "total": 172,
       "rank": 181,
       "partyRank": 181
     },
     {
-      "subjectId": "G000576",
-      "name": "Glenn Grothman",
+      "subjectId": "S001183",
+      "name": "David Schweikert",
       "party": "Republican",
-      "state": "WI",
+      "state": "AZ",
       "score": 90.5,
       "pro": 180,
       "total": 199,
@@ -3139,14 +3139,14 @@
       "partyRank": 182
     },
     {
-      "subjectId": "S001183",
-      "name": "David Schweikert",
+      "subjectId": "G000576",
+      "name": "Glenn Grothman",
       "party": "Republican",
-      "state": "AZ",
-      "score": 90.4,
-      "pro": 179,
-      "total": 198,
-      "rank": 183,
+      "state": "WI",
+      "score": 90.5,
+      "pro": 181,
+      "total": 200,
+      "rank": 182,
       "partyRank": 183
     },
     {
@@ -3154,9 +3154,9 @@
       "name": "Matt Van Epps",
       "party": "Republican",
       "state": "TN",
-      "score": 90.3,
-      "pro": 121,
-      "total": 134,
+      "score": 90.4,
+      "pro": 122,
+      "total": 135,
       "rank": 184,
       "partyRank": 184
     },
@@ -3165,9 +3165,9 @@
       "name": "Harriet M. Hageman",
       "party": "Republican",
       "state": "WY",
-      "score": 90,
-      "pro": 181,
-      "total": 201,
+      "score": 90.1,
+      "pro": 182,
+      "total": 202,
       "rank": 185,
       "partyRank": 185
     },
@@ -3179,7 +3179,7 @@
       "score": 90,
       "pro": 9,
       "total": 10,
-      "rank": 185,
+      "rank": 186,
       "partyRank": 186
     },
     {
@@ -3187,10 +3187,10 @@
       "name": "Richard McCormick",
       "party": "Republican",
       "state": "GA",
-      "score": 89.9,
-      "pro": 179,
-      "total": 199,
-      "rank": 187,
+      "score": 90,
+      "pro": 180,
+      "total": 200,
+      "rank": 186,
       "partyRank": 187
     },
     {
@@ -3198,9 +3198,9 @@
       "name": "John W. Rose",
       "party": "Republican",
       "state": "TN",
-      "score": 89.7,
-      "pro": 166,
-      "total": 185,
+      "score": 89.8,
+      "pro": 167,
+      "total": 186,
       "rank": 188,
       "partyRank": 188
     },
@@ -3210,8 +3210,8 @@
       "party": "Republican",
       "state": "NC",
       "score": 89.6,
-      "pro": 180,
-      "total": 201,
+      "pro": 181,
+      "total": 202,
       "rank": 189,
       "partyRank": 189
     },
@@ -3232,8 +3232,8 @@
       "party": "Republican",
       "state": "FL",
       "score": 89.1,
-      "pro": 179,
-      "total": 201,
+      "pro": 180,
+      "total": 202,
       "rank": 191,
       "partyRank": 191
     },
@@ -3243,8 +3243,8 @@
       "party": "Republican",
       "state": "TX",
       "score": 88.8,
-      "pro": 174,
-      "total": 196,
+      "pro": 175,
+      "total": 197,
       "rank": 192,
       "partyRank": 192
     },
@@ -3265,8 +3265,8 @@
       "party": "Republican",
       "state": "SC",
       "score": 88.6,
-      "pro": 178,
-      "total": 201,
+      "pro": 179,
+      "total": 202,
       "rank": 194,
       "partyRank": 194
     },
@@ -3275,9 +3275,9 @@
       "name": "Diana Harshbarger",
       "party": "Republican",
       "state": "TN",
-      "score": 88.4,
-      "pro": 176,
-      "total": 199,
+      "score": 88.5,
+      "pro": 177,
+      "total": 200,
       "rank": 195,
       "partyRank": 195
     },
@@ -3286,9 +3286,9 @@
       "name": "Mike Kennedy",
       "party": "Republican",
       "state": "UT",
-      "score": 88.4,
-      "pro": 176,
-      "total": 199,
+      "score": 88.5,
+      "pro": 177,
+      "total": 200,
       "rank": 195,
       "partyRank": 196
     },
@@ -3309,8 +3309,8 @@
       "party": "Republican",
       "state": "NC",
       "score": 87.4,
-      "pro": 173,
-      "total": 198,
+      "pro": 174,
+      "total": 199,
       "rank": 198,
       "partyRank": 198
     },
@@ -3319,10 +3319,10 @@
       "name": "Paul A. Gosar",
       "party": "Republican",
       "state": "AZ",
-      "score": 87.3,
-      "pro": 165,
-      "total": 189,
-      "rank": 199,
+      "score": 87.4,
+      "pro": 166,
+      "total": 190,
+      "rank": 198,
       "partyRank": 199
     },
     {
@@ -3330,9 +3330,9 @@
       "name": "Mary E. Miller",
       "party": "Republican",
       "state": "IL",
-      "score": 87.1,
-      "pro": 162,
-      "total": 186,
+      "score": 87.2,
+      "pro": 163,
+      "total": 187,
       "rank": 200,
       "partyRank": 200
     },
@@ -3342,8 +3342,8 @@
       "party": "Republican",
       "state": "CO",
       "score": 87,
-      "pro": 167,
-      "total": 192,
+      "pro": 168,
+      "total": 193,
       "rank": 201,
       "partyRank": 201
     },
@@ -3364,8 +3364,8 @@
       "party": "Republican",
       "state": "TX",
       "score": 85.1,
-      "pro": 171,
-      "total": 201,
+      "pro": 172,
+      "total": 202,
       "rank": 203,
       "partyRank": 203
     },
@@ -3392,15 +3392,26 @@
       "partyRank": 205
     },
     {
+      "subjectId": "T000493",
+      "name": "Mark Tedford",
+      "party": "Republican",
+      "state": "OK",
+      "score": 84.6,
+      "pro": 11,
+      "total": 13,
+      "rank": 205,
+      "partyRank": 206
+    },
+    {
       "subjectId": "C001116",
       "name": "Andrew S. Clyde",
       "party": "Republican",
       "state": "GA",
-      "score": 84,
-      "pro": 163,
-      "total": 194,
-      "rank": 206,
-      "partyRank": 206
+      "score": 84.1,
+      "pro": 164,
+      "total": 195,
+      "rank": 207,
+      "partyRank": 207
     },
     {
       "subjectId": "D000626",
@@ -3408,10 +3419,10 @@
       "party": "Republican",
       "state": "OH",
       "score": 83.8,
-      "pro": 165,
-      "total": 197,
-      "rank": 207,
-      "partyRank": 207
+      "pro": 166,
+      "total": 198,
+      "rank": 208,
+      "partyRank": 208
     },
     {
       "subjectId": "L000596",
@@ -3421,8 +3432,8 @@
       "score": 83.7,
       "pro": 144,
       "total": 172,
-      "rank": 208,
-      "partyRank": 208
+      "rank": 209,
+      "partyRank": 209
     },
     {
       "subjectId": "P000605",
@@ -3432,18 +3443,7 @@
       "score": 83.7,
       "pro": 164,
       "total": 196,
-      "rank": 208,
-      "partyRank": 209
-    },
-    {
-      "subjectId": "T000493",
-      "name": "Mark Tedford",
-      "party": "Republican",
-      "state": "OK",
-      "score": 83.3,
-      "pro": 10,
-      "total": 12,
-      "rank": 210,
+      "rank": 209,
       "partyRank": 210
     },
     {
@@ -3451,9 +3451,9 @@
       "name": "Randy Fine",
       "party": "Republican",
       "state": "FL",
-      "score": 83.2,
-      "pro": 144,
-      "total": 173,
+      "score": 83.3,
+      "pro": 145,
+      "total": 174,
       "rank": 211,
       "partyRank": 211
     },
@@ -3462,9 +3462,9 @@
       "name": "Andy Biggs",
       "party": "Republican",
       "state": "AZ",
-      "score": 82.3,
-      "pro": 149,
-      "total": 181,
+      "score": 82.4,
+      "pro": 150,
+      "total": 182,
       "rank": 212,
       "partyRank": 212
     },
@@ -3473,9 +3473,9 @@
       "name": "Tim Burchett",
       "party": "Republican",
       "state": "TN",
-      "score": 81.8,
-      "pro": 162,
-      "total": 198,
+      "score": 81.9,
+      "pro": 163,
+      "total": 199,
       "rank": 213,
       "partyRank": 213
     },
@@ -3484,9 +3484,9 @@
       "name": "Elijah Crane",
       "party": "Republican",
       "state": "AZ",
-      "score": 81.6,
-      "pro": 160,
-      "total": 196,
+      "score": 81.7,
+      "pro": 161,
+      "total": 197,
       "rank": 214,
       "partyRank": 214
     },
@@ -3495,9 +3495,9 @@
       "name": "Josh Brecheen",
       "party": "Republican",
       "state": "OK",
-      "score": 81.5,
-      "pro": 159,
-      "total": 195,
+      "score": 81.6,
+      "pro": 160,
+      "total": 196,
       "rank": 215,
       "partyRank": 215
     },
@@ -3506,9 +3506,9 @@
       "name": "Eric Burlison",
       "party": "Republican",
       "state": "MO",
-      "score": 79.9,
-      "pro": 159,
-      "total": 199,
+      "score": 80,
+      "pro": 160,
+      "total": 200,
       "rank": 216,
       "partyRank": 216
     },
@@ -3517,9 +3517,9 @@
       "name": "Andy Harris",
       "party": "Republican",
       "state": "MD",
-      "score": 79.6,
-      "pro": 156,
-      "total": 196,
+      "score": 79.7,
+      "pro": 157,
+      "total": 197,
       "rank": 217,
       "partyRank": 217
     },
@@ -3528,9 +3528,9 @@
       "name": "Brian K. Fitzpatrick",
       "party": "Republican",
       "state": "PA",
-      "score": 77.4,
-      "pro": 154,
-      "total": 199,
+      "score": 77.5,
+      "pro": 155,
+      "total": 200,
       "rank": 218,
       "partyRank": 218
     },
@@ -3539,9 +3539,9 @@
       "name": "Henry Cuellar",
       "party": "Democrat",
       "state": "TX",
-      "score": 77.1,
-      "pro": 155,
-      "total": 201,
+      "score": 77.2,
+      "pro": 156,
+      "total": 202,
       "rank": 219,
       "partyRank": 1
     },
@@ -3550,9 +3550,9 @@
       "name": "Keith Self",
       "party": "Republican",
       "state": "TX",
-      "score": 76.8,
-      "pro": 152,
-      "total": 198,
+      "score": 76.9,
+      "pro": 153,
+      "total": 199,
       "rank": 220,
       "partyRank": 219
     },
@@ -3572,9 +3572,9 @@
       "name": "Donald G. Davis",
       "party": "Democrat",
       "state": "NC",
-      "score": 72.8,
-      "pro": 142,
-      "total": 195,
+      "score": 73,
+      "pro": 143,
+      "total": 196,
       "rank": 222,
       "partyRank": 2
     },
@@ -3594,9 +3594,9 @@
       "name": "Marie Gluesenkamp Perez",
       "party": "Democrat",
       "state": "WA",
-      "score": 69.3,
-      "pro": 138,
-      "total": 199,
+      "score": 69.5,
+      "pro": 139,
+      "total": 200,
       "rank": 224,
       "partyRank": 3
     },
@@ -3605,9 +3605,9 @@
       "name": "Jared F. Golden",
       "party": "Democrat",
       "state": "ME",
-      "score": 68.9,
+      "score": 68.5,
       "pro": 135,
-      "total": 196,
+      "total": 197,
       "rank": 225,
       "partyRank": 4
     },
@@ -3616,9 +3616,9 @@
       "name": "Vicente Gonzalez",
       "party": "Democrat",
       "state": "TX",
-      "score": 65.3,
-      "pro": 124,
-      "total": 190,
+      "score": 65.4,
+      "pro": 125,
+      "total": 191,
       "rank": 226,
       "partyRank": 5
     },
@@ -3638,9 +3638,9 @@
       "name": "Laura Gillen",
       "party": "Democrat",
       "state": "NY",
-      "score": 49.7,
+      "score": 49.5,
       "pro": 99,
-      "total": 199,
+      "total": 200,
       "rank": 228,
       "partyRank": 7
     },
@@ -3671,9 +3671,9 @@
       "name": "Susie Lee",
       "party": "Democrat",
       "state": "NV",
-      "score": 45.2,
-      "pro": 90,
-      "total": 199,
+      "score": 45.5,
+      "pro": 91,
+      "total": 200,
       "rank": 231,
       "partyRank": 10
     },
@@ -3682,9 +3682,9 @@
       "name": "Josh Gottheimer",
       "party": "Democrat",
       "state": "NJ",
-      "score": 44.9,
+      "score": 44.7,
       "pro": 80,
-      "total": 178,
+      "total": 179,
       "rank": 232,
       "partyRank": 11
     },
@@ -3693,9 +3693,9 @@
       "name": "Eugene Simon Vindman",
       "party": "Democrat",
       "state": "VA",
-      "score": 43.8,
+      "score": 43.6,
       "pro": 88,
-      "total": 201,
+      "total": 202,
       "rank": 233,
       "partyRank": 12
     },
@@ -3704,9 +3704,9 @@
       "name": "Gabe Vasquez",
       "party": "Democrat",
       "state": "NM",
-      "score": 43.8,
+      "score": 43.6,
       "pro": 88,
-      "total": 201,
+      "total": 202,
       "rank": 233,
       "partyRank": 13
     },
@@ -3715,9 +3715,9 @@
       "name": "Jared Moskowitz",
       "party": "Democrat",
       "state": "FL",
-      "score": 43.3,
+      "score": 43.1,
       "pro": 84,
-      "total": 194,
+      "total": 195,
       "rank": 235,
       "partyRank": 14
     },
@@ -3726,9 +3726,9 @@
       "name": "Marcy Kaptur",
       "party": "Democrat",
       "state": "OH",
-      "score": 43.2,
+      "score": 43,
       "pro": 80,
-      "total": 185,
+      "total": 186,
       "rank": 236,
       "partyRank": 15
     },
@@ -3737,9 +3737,9 @@
       "name": "Kristen McDonald Rivet",
       "party": "Democrat",
       "state": "MI",
-      "score": 41.6,
+      "score": 41.4,
       "pro": 79,
-      "total": 190,
+      "total": 191,
       "rank": 237,
       "partyRank": 16
     },
@@ -3748,9 +3748,9 @@
       "name": "Josh Riley",
       "party": "Democrat",
       "state": "NY",
-      "score": 41.4,
+      "score": 41.2,
       "pro": 82,
-      "total": 198,
+      "total": 199,
       "rank": 238,
       "partyRank": 17
     },
@@ -3770,9 +3770,9 @@
       "name": "Chris Pappas",
       "party": "Democrat",
       "state": "NH",
-      "score": 40.5,
+      "score": 40.3,
       "pro": 81,
-      "total": 200,
+      "total": 201,
       "rank": 240,
       "partyRank": 19
     },
@@ -3781,9 +3781,9 @@
       "name": "Hillary J. Scholten",
       "party": "Democrat",
       "state": "MI",
-      "score": 39.8,
+      "score": 39.6,
       "pro": 80,
-      "total": 201,
+      "total": 202,
       "rank": 241,
       "partyRank": 20
     },
@@ -3792,9 +3792,9 @@
       "name": "Josh Harder",
       "party": "Democrat",
       "state": "CA",
-      "score": 39,
+      "score": 38.8,
       "pro": 78,
-      "total": 200,
+      "total": 201,
       "rank": 242,
       "partyRank": 21
     },
@@ -3803,9 +3803,9 @@
       "name": "Darren Soto",
       "party": "Democrat",
       "state": "FL",
-      "score": 38.8,
+      "score": 38.6,
       "pro": 78,
-      "total": 201,
+      "total": 202,
       "rank": 243,
       "partyRank": 22
     },
@@ -3814,9 +3814,9 @@
       "name": "Jimmy Panetta",
       "party": "Democrat",
       "state": "CA",
-      "score": 38.8,
+      "score": 38.6,
       "pro": 78,
-      "total": 201,
+      "total": 202,
       "rank": 243,
       "partyRank": 23
     },
@@ -3825,9 +3825,9 @@
       "name": "Derek Tran",
       "party": "Democrat",
       "state": "CA",
-      "score": 38.2,
+      "score": 38,
       "pro": 76,
-      "total": 199,
+      "total": 200,
       "rank": 245,
       "partyRank": 24
     },
@@ -3836,9 +3836,9 @@
       "name": "George Whitesides",
       "party": "Democrat",
       "state": "CA",
-      "score": 38.1,
+      "score": 37.9,
       "pro": 75,
-      "total": 197,
+      "total": 198,
       "rank": 246,
       "partyRank": 25
     },
@@ -3847,9 +3847,9 @@
       "name": "Frank J. Mrvan",
       "party": "Democrat",
       "state": "IN",
-      "score": 37.9,
+      "score": 37.8,
       "pro": 74,
-      "total": 195,
+      "total": 196,
       "rank": 247,
       "partyRank": 26
     },
@@ -3869,9 +3869,9 @@
       "name": "Maggie Goodlander",
       "party": "Democrat",
       "state": "NH",
-      "score": 37.4,
+      "score": 37.2,
       "pro": 74,
-      "total": 198,
+      "total": 199,
       "rank": 249,
       "partyRank": 28
     },
@@ -3880,9 +3880,9 @@
       "name": "Eric Sorensen",
       "party": "Democrat",
       "state": "IL",
-      "score": 37.3,
+      "score": 37.1,
       "pro": 75,
-      "total": 201,
+      "total": 202,
       "rank": 250,
       "partyRank": 29
     },
@@ -3891,9 +3891,9 @@
       "name": "John W. Mannion",
       "party": "Democrat",
       "state": "NY",
-      "score": 37.3,
+      "score": 37.1,
       "pro": 75,
-      "total": 201,
+      "total": 202,
       "rank": 250,
       "partyRank": 30
     },
@@ -3902,9 +3902,9 @@
       "name": "Chrissy Houlahan",
       "party": "Democrat",
       "state": "PA",
-      "score": 36.7,
+      "score": 36.5,
       "pro": 72,
-      "total": 196,
+      "total": 197,
       "rank": 252,
       "partyRank": 31
     },
@@ -3913,9 +3913,9 @@
       "name": "Steven Horsford",
       "party": "Democrat",
       "state": "NV",
-      "score": 36.7,
+      "score": 36.5,
       "pro": 72,
-      "total": 196,
+      "total": 197,
       "rank": 252,
       "partyRank": 32
     },
@@ -3931,6 +3931,28 @@
       "partyRank": 33
     },
     {
+      "subjectId": "M001245",
+      "name": "Christian Menefee",
+      "party": "Democrat",
+      "state": "TX",
+      "score": 35.8,
+      "pro": 43,
+      "total": 120,
+      "rank": 255,
+      "partyRank": 34
+    },
+    {
+      "subjectId": "S001211",
+      "name": "Greg Stanton",
+      "party": "Democrat",
+      "state": "AZ",
+      "score": 35.5,
+      "pro": 70,
+      "total": 197,
+      "rank": 256,
+      "partyRank": 35
+    },
+    {
       "subjectId": "V000131",
       "name": "Marc A. Veasey",
       "party": "Democrat",
@@ -3938,50 +3960,28 @@
       "score": 35.5,
       "pro": 70,
       "total": 197,
-      "rank": 255,
-      "partyRank": 34
+      "rank": 256,
+      "partyRank": 36
     },
     {
       "subjectId": "B000490",
       "name": "Sanford D. Bishop, Jr.",
       "party": "Democrat",
       "state": "GA",
-      "score": 35.5,
-      "pro": 71,
-      "total": 200,
-      "rank": 255,
-      "partyRank": 35
-    },
-    {
-      "subjectId": "M001245",
-      "name": "Christian Menefee",
-      "party": "Democrat",
-      "state": "TX",
       "score": 35.3,
-      "pro": 42,
-      "total": 119,
-      "rank": 257,
-      "partyRank": 36
+      "pro": 71,
+      "total": 201,
+      "rank": 258,
+      "partyRank": 37
     },
     {
       "subjectId": "B001315",
       "name": "Nikki Budzinski",
       "party": "Democrat",
       "state": "IL",
-      "score": 35.3,
+      "score": 35.1,
       "pro": 71,
-      "total": 201,
-      "rank": 257,
-      "partyRank": 37
-    },
-    {
-      "subjectId": "S001211",
-      "name": "Greg Stanton",
-      "party": "Democrat",
-      "state": "AZ",
-      "score": 35.2,
-      "pro": 69,
-      "total": 196,
+      "total": 202,
       "rank": 259,
       "partyRank": 38
     },
@@ -3990,9 +3990,9 @@
       "name": "Sharice Davids",
       "party": "Democrat",
       "state": "KS",
-      "score": 35,
+      "score": 34.8,
       "pro": 70,
-      "total": 200,
+      "total": 201,
       "rank": 260,
       "partyRank": 39
     },
@@ -4001,9 +4001,9 @@
       "name": "James R. Walkinshaw",
       "party": "Democrat",
       "state": "VA",
-      "score": 33.3,
+      "score": 33.1,
       "pro": 48,
-      "total": 144,
+      "total": 145,
       "rank": 261,
       "partyRank": 40
     },
@@ -4012,9 +4012,9 @@
       "name": "Janelle S. Bynum",
       "party": "Democrat",
       "state": "OR",
-      "score": 33,
+      "score": 32.8,
       "pro": 66,
-      "total": 200,
+      "total": 201,
       "rank": 262,
       "partyRank": 41
     },
@@ -4023,9 +4023,9 @@
       "name": "Dave Min",
       "party": "Democrat",
       "state": "CA",
-      "score": 32.8,
+      "score": 32.7,
       "pro": 65,
-      "total": 198,
+      "total": 199,
       "rank": 263,
       "partyRank": 42
     },
@@ -4034,22 +4034,11 @@
       "name": "Patrick Ryan",
       "party": "Democrat",
       "state": "NY",
-      "score": 32.7,
+      "score": 32.5,
       "pro": 65,
-      "total": 199,
+      "total": 200,
       "rank": 264,
       "partyRank": 43
-    },
-    {
-      "subjectId": "A000148",
-      "name": "Jake Auchincloss",
-      "party": "Democrat",
-      "state": "MA",
-      "score": 32.5,
-      "pro": 63,
-      "total": 194,
-      "rank": 265,
-      "partyRank": 44
     },
     {
       "subjectId": "C001119",
@@ -4059,6 +4048,17 @@
       "score": 32.4,
       "pro": 60,
       "total": 185,
+      "rank": 265,
+      "partyRank": 44
+    },
+    {
+      "subjectId": "A000148",
+      "name": "Jake Auchincloss",
+      "party": "Democrat",
+      "state": "MA",
+      "score": 32.3,
+      "pro": 63,
+      "total": 195,
       "rank": 266,
       "partyRank": 45
     },
@@ -4067,9 +4067,9 @@
       "name": "James A. Himes",
       "party": "Democrat",
       "state": "CT",
-      "score": 32.1,
+      "score": 32,
       "pro": 63,
-      "total": 196,
+      "total": 197,
       "rank": 267,
       "partyRank": 46
     },
@@ -4078,9 +4078,9 @@
       "name": "Seth Magaziner",
       "party": "Democrat",
       "state": "RI",
-      "score": 32,
+      "score": 31.8,
       "pro": 64,
-      "total": 200,
+      "total": 201,
       "rank": 268,
       "partyRank": 47
     },
@@ -4089,9 +4089,9 @@
       "name": "Scott H. Peters",
       "party": "Democrat",
       "state": "CA",
-      "score": 31.8,
+      "score": 31.7,
       "pro": 63,
-      "total": 198,
+      "total": 199,
       "rank": 269,
       "partyRank": 48
     },
@@ -4100,22 +4100,11 @@
       "name": "Bradley Scott Schneider",
       "party": "Democrat",
       "state": "IL",
-      "score": 31.7,
-      "pro": 63,
-      "total": 199,
-      "rank": 270,
-      "partyRank": 49
-    },
-    {
-      "subjectId": "L000593",
-      "name": "Mike Levin",
-      "party": "Democrat",
-      "state": "CA",
       "score": 31.5,
       "pro": 63,
       "total": 200,
-      "rank": 271,
-      "partyRank": 50
+      "rank": 270,
+      "partyRank": 49
     },
     {
       "subjectId": "S001185",
@@ -4125,8 +4114,8 @@
       "score": 31.5,
       "pro": 62,
       "total": 197,
-      "rank": 271,
-      "partyRank": 51
+      "rank": 270,
+      "partyRank": 50
     },
     {
       "subjectId": "S001215",
@@ -4136,8 +4125,8 @@
       "score": 31.4,
       "pro": 61,
       "total": 194,
-      "rank": 273,
-      "partyRank": 52
+      "rank": 272,
+      "partyRank": 51
     },
     {
       "subjectId": "J000310",
@@ -4147,7 +4136,18 @@
       "score": 31.4,
       "pro": 60,
       "total": 191,
-      "rank": 273,
+      "rank": 272,
+      "partyRank": 52
+    },
+    {
+      "subjectId": "L000593",
+      "name": "Mike Levin",
+      "party": "Democrat",
+      "state": "CA",
+      "score": 31.3,
+      "pro": 63,
+      "total": 201,
+      "rank": 274,
       "partyRank": 53
     },
     {
@@ -4155,9 +4155,9 @@
       "name": "April McClain Delaney",
       "party": "Democrat",
       "state": "MD",
-      "score": 31.3,
+      "score": 31.1,
       "pro": 61,
-      "total": 195,
+      "total": 196,
       "rank": 275,
       "partyRank": 54
     },
@@ -4166,9 +4166,9 @@
       "name": "Salud O. Carbajal",
       "party": "Democrat",
       "state": "CA",
-      "score": 31.2,
+      "score": 31,
       "pro": 62,
-      "total": 199,
+      "total": 200,
       "rank": 276,
       "partyRank": 55
     },
@@ -4177,10 +4177,10 @@
       "name": "Shomari Figures",
       "party": "Democrat",
       "state": "AL",
-      "score": 31.1,
+      "score": 31,
       "pro": 61,
-      "total": 196,
-      "rank": 277,
+      "total": 197,
+      "rank": 276,
       "partyRank": 56
     },
     {
@@ -4188,77 +4188,66 @@
       "name": "Ed Case",
       "party": "Democrat",
       "state": "HI",
-      "score": 31,
+      "score": 30.8,
       "pro": 62,
-      "total": 200,
+      "total": 201,
       "rank": 278,
       "partyRank": 57
-    },
-    {
-      "subjectId": "P000621",
-      "name": "Nellie Pou",
-      "party": "Democrat",
-      "state": "NJ",
-      "score": 30.5,
-      "pro": 61,
-      "total": 200,
-      "rank": 279,
-      "partyRank": 58
-    },
-    {
-      "subjectId": "H000874",
-      "name": "Steny H. Hoyer",
-      "party": "Democrat",
-      "state": "MD",
-      "score": 30.5,
-      "pro": 60,
-      "total": 197,
-      "rank": 279,
-      "partyRank": 59
-    },
-    {
-      "subjectId": "G000606",
-      "name": "Adelita S. Grijalva",
-      "party": "Democrat",
-      "state": "AZ",
-      "score": 30.4,
-      "pro": 41,
-      "total": 135,
-      "rank": 281,
-      "partyRank": 60
     },
     {
       "subjectId": "B001296",
       "name": "Brendan F. Boyle",
       "party": "Democrat",
       "state": "PA",
-      "score": 30.4,
+      "score": 30.3,
       "pro": 59,
-      "total": 194,
-      "rank": 281,
-      "partyRank": 61
+      "total": 195,
+      "rank": 279,
+      "partyRank": 58
+    },
+    {
+      "subjectId": "P000621",
+      "name": "Nellie Pou",
+      "party": "Democrat",
+      "state": "NJ",
+      "score": 30.3,
+      "pro": 61,
+      "total": 201,
+      "rank": 279,
+      "partyRank": 59
+    },
+    {
+      "subjectId": "H000874",
+      "name": "Steny H. Hoyer",
+      "party": "Democrat",
+      "state": "MD",
+      "score": 30.3,
+      "pro": 60,
+      "total": 198,
+      "rank": 279,
+      "partyRank": 60
     },
     {
       "subjectId": "Q000023",
       "name": "Mike Quigley",
       "party": "Democrat",
       "state": "IL",
-      "score": 30.3,
+      "score": 30.2,
       "pro": 57,
-      "total": 188,
-      "rank": 283,
-      "partyRank": 62
+      "total": 189,
+      "rank": 282,
+      "partyRank": 61
     },
     {
-      "subjectId": "C001136",
-      "name": "Herbert C. Conaway, Jr.",
+      "subjectId": "G000606",
+      "name": "Adelita S. Grijalva",
       "party": "Democrat",
-      "state": "NJ",
+      "state": "AZ",
       "score": 30.1,
-      "pro": 58,
-      "total": 193,
-      "rank": 284,
-      "partyRank": 63
+      "pro": 41,
+      "total": 136,
+      "rank": 283,
+      "partyRank": 62
     },
     {
       "subjectId": "S001223",
@@ -4268,7 +4257,18 @@
       "score": 29.9,
       "pro": 58,
       "total": 194,
-      "rank": 285,
+      "rank": 284,
+      "partyRank": 63
+    },
+    {
+      "subjectId": "C001136",
+      "name": "Herbert C. Conaway, Jr.",
+      "party": "Democrat",
+      "state": "NJ",
+      "score": 29.9,
+      "pro": 58,
+      "total": 194,
+      "rank": 284,
       "partyRank": 64
     },
     {
@@ -4276,9 +4276,9 @@
       "name": "Kathy Castor",
       "party": "Democrat",
       "state": "FL",
-      "score": 29.8,
+      "score": 29.6,
       "pro": 59,
-      "total": 198,
+      "total": 199,
       "rank": 286,
       "partyRank": 65
     },
@@ -4287,9 +4287,9 @@
       "name": "Ami Bera",
       "party": "Democrat",
       "state": "CA",
-      "score": 29.6,
+      "score": 29.5,
       "pro": 59,
-      "total": 199,
+      "total": 200,
       "rank": 287,
       "partyRank": 66
     },
@@ -4298,39 +4298,39 @@
       "name": "Mike Thompson",
       "party": "Democrat",
       "state": "CA",
-      "score": 29.4,
+      "score": 29.2,
       "pro": 59,
-      "total": 201,
+      "total": 202,
       "rank": 288,
       "partyRank": 67
-    },
-    {
-      "subjectId": "T000468",
-      "name": "Dina Titus",
-      "party": "Democrat",
-      "state": "NV",
-      "score": 29.2,
-      "pro": 56,
-      "total": 192,
-      "rank": 289,
-      "partyRank": 68
     },
     {
       "subjectId": "F000454",
       "name": "Bill Foster",
       "party": "Democrat",
       "state": "IL",
-      "score": 29.1,
+      "score": 29,
       "pro": 58,
-      "total": 199,
-      "rank": 290,
+      "total": 200,
+      "rank": 289,
+      "partyRank": 68
+    },
+    {
+      "subjectId": "T000468",
+      "name": "Dina Titus",
+      "party": "Democrat",
+      "state": "NV",
+      "score": 29,
+      "pro": 56,
+      "total": 193,
+      "rank": 289,
       "partyRank": 69
     },
     {
-      "subjectId": "W000797",
-      "name": "Debbie Wasserman Schultz",
+      "subjectId": "T000486",
+      "name": "Ritchie Torres",
       "party": "Democrat",
-      "state": "FL",
+      "state": "NY",
       "score": 28.9,
       "pro": 57,
       "total": 197,
@@ -4338,80 +4338,80 @@
       "partyRank": 70
     },
     {
+      "subjectId": "W000797",
+      "name": "Debbie Wasserman Schultz",
+      "party": "Democrat",
+      "state": "FL",
+      "score": 28.8,
+      "pro": 57,
+      "total": 198,
+      "rank": 292,
+      "partyRank": 71
+    },
+    {
       "subjectId": "L000606",
       "name": "George Latimer",
       "party": "Democrat",
       "state": "NY",
-      "score": 28.9,
+      "score": 28.8,
       "pro": 57,
-      "total": 197,
-      "rank": 291,
-      "partyRank": 71
+      "total": 198,
+      "rank": 292,
+      "partyRank": 72
     },
     {
       "subjectId": "M001206",
       "name": "Joseph D. Morelle",
       "party": "Democrat",
       "state": "NY",
-      "score": 28.9,
+      "score": 28.8,
       "pro": 57,
-      "total": 197,
-      "rank": 291,
-      "partyRank": 72
+      "total": 198,
+      "rank": 292,
+      "partyRank": 73
     },
     {
       "subjectId": "T000474",
       "name": "Norma J. Torres",
       "party": "Democrat",
       "state": "CA",
-      "score": 28.9,
+      "score": 28.7,
       "pro": 58,
-      "total": 201,
-      "rank": 291,
-      "partyRank": 73
+      "total": 202,
+      "rank": 295,
+      "partyRank": 74
     },
     {
       "subjectId": "M001238",
       "name": "Sarah McBride",
       "party": "Democrat",
       "state": "DE",
-      "score": 28.9,
+      "score": 28.7,
       "pro": 58,
-      "total": 201,
-      "rank": 291,
-      "partyRank": 74
+      "total": 202,
+      "rank": 295,
+      "partyRank": 75
     },
     {
       "subjectId": "L000562",
       "name": "Stephen F. Lynch",
       "party": "Democrat",
       "state": "MA",
-      "score": 28.9,
+      "score": 28.7,
       "pro": 56,
-      "total": 194,
-      "rank": 291,
-      "partyRank": 75
+      "total": 195,
+      "rank": 295,
+      "partyRank": 76
     },
     {
       "subjectId": "K000402",
       "name": "Timothy M. Kennedy",
       "party": "Democrat",
       "state": "NY",
-      "score": 28.9,
-      "pro": 58,
-      "total": 201,
-      "rank": 291,
-      "partyRank": 76
-    },
-    {
-      "subjectId": "M001208",
-      "name": "Lucy McBath",
-      "party": "Democrat",
-      "state": "GA",
       "score": 28.7,
-      "pro": 56,
-      "total": 195,
-      "rank": 298,
+      "pro": 58,
+      "total": 202,
+      "rank": 295,
       "partyRank": 77
     },
     {
@@ -4426,10 +4426,10 @@
       "partyRank": 78
     },
     {
-      "subjectId": "T000486",
-      "name": "Ritchie Torres",
+      "subjectId": "M001208",
+      "name": "Lucy McBath",
       "party": "Democrat",
-      "state": "NY",
+      "state": "GA",
       "score": 28.6,
       "pro": 56,
       "total": 196,
@@ -4441,10 +4441,10 @@
       "name": "Shri Thanedar",
       "party": "Democrat",
       "state": "MI",
-      "score": 28.6,
+      "score": 28.5,
       "pro": 57,
-      "total": 199,
-      "rank": 299,
+      "total": 200,
+      "rank": 301,
       "partyRank": 80
     },
     {
@@ -4452,9 +4452,9 @@
       "name": "Joe Courtney",
       "party": "Democrat",
       "state": "CT",
-      "score": 28.5,
+      "score": 28.4,
       "pro": 57,
-      "total": 200,
+      "total": 201,
       "rank": 302,
       "partyRank": 81
     },
@@ -4466,7 +4466,7 @@
       "score": 28.4,
       "pro": 56,
       "total": 197,
-      "rank": 303,
+      "rank": 302,
       "partyRank": 82
     },
     {
@@ -4496,9 +4496,9 @@
       "name": "Lori Trahan",
       "party": "Democrat",
       "state": "MA",
-      "score": 28,
+      "score": 27.9,
       "pro": 53,
-      "total": 189,
+      "total": 190,
       "rank": 306,
       "partyRank": 85
     },
@@ -4507,9 +4507,9 @@
       "name": "Suhas Subramanyam",
       "party": "Democrat",
       "state": "VA",
-      "score": 28,
+      "score": 27.9,
       "pro": 56,
-      "total": 200,
+      "total": 201,
       "rank": 306,
       "partyRank": 86
     },
@@ -4518,9 +4518,9 @@
       "name": "Sarah Elfreth",
       "party": "Democrat",
       "state": "MD",
-      "score": 27.9,
+      "score": 27.7,
       "pro": 56,
-      "total": 201,
+      "total": 202,
       "rank": 308,
       "partyRank": 87
     },
@@ -4529,10 +4529,10 @@
       "name": "William R. Keating",
       "party": "Democrat",
       "state": "MA",
-      "score": 27.8,
+      "score": 27.7,
       "pro": 54,
-      "total": 194,
-      "rank": 309,
+      "total": 195,
+      "rank": 308,
       "partyRank": 88
     },
     {
@@ -4551,10 +4551,10 @@
       "name": "Pete Aguilar",
       "party": "Democrat",
       "state": "CA",
-      "score": 27.5,
+      "score": 27.4,
       "pro": 55,
-      "total": 200,
-      "rank": 310,
+      "total": 201,
+      "rank": 311,
       "partyRank": 90
     },
     {
@@ -4562,44 +4562,11 @@
       "name": "Sam T. Liccardo",
       "party": "Democrat",
       "state": "CA",
-      "score": 27.5,
-      "pro": 55,
-      "total": 200,
-      "rank": 310,
-      "partyRank": 91
-    },
-    {
-      "subjectId": "P000620",
-      "name": "Brittany Pettersen",
-      "party": "Democrat",
-      "state": "CO",
-      "score": 27.4,
-      "pro": 49,
-      "total": 179,
-      "rank": 313,
-      "partyRank": 92
-    },
-    {
-      "subjectId": "O000176",
-      "name": "Johnny Olszewski, Jr.",
-      "party": "Democrat",
-      "state": "MD",
       "score": 27.4,
       "pro": 55,
       "total": 201,
-      "rank": 313,
-      "partyRank": 93
-    },
-    {
-      "subjectId": "B001281",
-      "name": "Joyce Beatty",
-      "party": "Democrat",
-      "state": "OH",
-      "score": 27.4,
-      "pro": 52,
-      "total": 190,
-      "rank": 313,
-      "partyRank": 94
+      "rank": 311,
+      "partyRank": 91
     },
     {
       "subjectId": "C001068",
@@ -4609,7 +4576,40 @@
       "score": 27.4,
       "pro": 51,
       "total": 186,
-      "rank": 313,
+      "rank": 311,
+      "partyRank": 92
+    },
+    {
+      "subjectId": "P000620",
+      "name": "Brittany Pettersen",
+      "party": "Democrat",
+      "state": "CO",
+      "score": 27.2,
+      "pro": 49,
+      "total": 180,
+      "rank": 314,
+      "partyRank": 93
+    },
+    {
+      "subjectId": "O000176",
+      "name": "Johnny Olszewski, Jr.",
+      "party": "Democrat",
+      "state": "MD",
+      "score": 27.2,
+      "pro": 55,
+      "total": 202,
+      "rank": 314,
+      "partyRank": 94
+    },
+    {
+      "subjectId": "B001281",
+      "name": "Joyce Beatty",
+      "party": "Democrat",
+      "state": "OH",
+      "score": 27.2,
+      "pro": 52,
+      "total": 191,
+      "rank": 314,
       "partyRank": 95
     },
     {
@@ -4617,54 +4617,54 @@
       "name": "Ted Lieu",
       "party": "Democrat",
       "state": "CA",
-      "score": 27.3,
+      "score": 27.1,
       "pro": 54,
-      "total": 198,
+      "total": 199,
       "rank": 317,
       "partyRank": 96
-    },
-    {
-      "subjectId": "J000309",
-      "name": "Jonathan L. Jackson",
-      "party": "Democrat",
-      "state": "IL",
-      "score": 27,
-      "pro": 51,
-      "total": 189,
-      "rank": 318,
-      "partyRank": 97
     },
     {
       "subjectId": "H001094",
       "name": "Val T. Hoyle",
       "party": "Democrat",
       "state": "OR",
-      "score": 27,
+      "score": 26.9,
       "pro": 53,
-      "total": 196,
+      "total": 197,
       "rank": 318,
-      "partyRank": 98
+      "partyRank": 97
     },
     {
-      "subjectId": "S001226",
-      "name": "Andrea Salinas",
+      "subjectId": "J000309",
+      "name": "Jonathan L. Jackson",
       "party": "Democrat",
-      "state": "OR",
-      "score": 26.9,
-      "pro": 54,
-      "total": 201,
-      "rank": 320,
-      "partyRank": 99
+      "state": "IL",
+      "score": 26.8,
+      "pro": 51,
+      "total": 190,
+      "rank": 319,
+      "partyRank": 98
     },
     {
       "subjectId": "B001324",
       "name": "Wesley Bell",
       "party": "Democrat",
       "state": "MO",
-      "score": 26.9,
+      "score": 26.8,
       "pro": 53,
-      "total": 197,
-      "rank": 320,
+      "total": 198,
+      "rank": 319,
+      "partyRank": 99
+    },
+    {
+      "subjectId": "S001226",
+      "name": "Andrea Salinas",
+      "party": "Democrat",
+      "state": "OR",
+      "score": 26.7,
+      "pro": 54,
+      "total": 202,
+      "rank": 321,
       "partyRank": 100
     },
     {
@@ -4672,9 +4672,9 @@
       "name": "Troy A. Carter",
       "party": "Democrat",
       "state": "LA",
-      "score": 26.8,
+      "score": 26.6,
       "pro": 53,
-      "total": 198,
+      "total": 199,
       "rank": 322,
       "partyRank": 101
     },
@@ -4683,9 +4683,9 @@
       "name": "Brad Sherman",
       "party": "Democrat",
       "state": "CA",
-      "score": 26.5,
+      "score": 26.4,
       "pro": 52,
-      "total": 196,
+      "total": 197,
       "rank": 323,
       "partyRank": 102
     },
@@ -4694,9 +4694,9 @@
       "name": "Gabe Amo",
       "party": "Democrat",
       "state": "RI",
-      "score": 26.5,
+      "score": 26.4,
       "pro": 53,
-      "total": 200,
+      "total": 201,
       "rank": 323,
       "partyRank": 103
     },
@@ -4705,9 +4705,9 @@
       "name": "Gilbert Ray Cisneros, Jr.",
       "party": "Democrat",
       "state": "CA",
-      "score": 26.5,
+      "score": 26.4,
       "pro": 53,
-      "total": 200,
+      "total": 201,
       "rank": 323,
       "partyRank": 104
     },
@@ -4716,33 +4716,11 @@
       "name": "Kelly Morrison",
       "party": "Democrat",
       "state": "MN",
-      "score": 26.5,
-      "pro": 53,
-      "total": 200,
-      "rank": 323,
-      "partyRank": 105
-    },
-    {
-      "subjectId": "D000530",
-      "name": "Christopher R. Deluzio",
-      "party": "Democrat",
-      "state": "PA",
       "score": 26.4,
       "pro": 53,
       "total": 201,
-      "rank": 327,
-      "partyRank": 106
-    },
-    {
-      "subjectId": "L000560",
-      "name": "Rick Larsen",
-      "party": "Democrat",
-      "state": "WA",
-      "score": 26.4,
-      "pro": 52,
-      "total": 197,
-      "rank": 327,
-      "partyRank": 107
+      "rank": 323,
+      "partyRank": 105
     },
     {
       "subjectId": "G000585",
@@ -4752,8 +4730,8 @@
       "score": 26.3,
       "pro": 47,
       "total": 179,
-      "rank": 329,
-      "partyRank": 108
+      "rank": 327,
+      "partyRank": 106
     },
     {
       "subjectId": "B001285",
@@ -4763,7 +4741,29 @@
       "score": 26.3,
       "pro": 51,
       "total": 194,
-      "rank": 329,
+      "rank": 327,
+      "partyRank": 107
+    },
+    {
+      "subjectId": "L000560",
+      "name": "Rick Larsen",
+      "party": "Democrat",
+      "state": "WA",
+      "score": 26.3,
+      "pro": 52,
+      "total": 198,
+      "rank": 327,
+      "partyRank": 108
+    },
+    {
+      "subjectId": "D000530",
+      "name": "Christopher R. Deluzio",
+      "party": "Democrat",
+      "state": "PA",
+      "score": 26.2,
+      "pro": 53,
+      "total": 202,
+      "rank": 330,
       "partyRank": 109
     },
     {
@@ -4771,10 +4771,10 @@
       "name": "Raja Krishnamoorthi",
       "party": "Democrat",
       "state": "IL",
-      "score": 26.3,
+      "score": 26.1,
       "pro": 52,
-      "total": 198,
-      "rank": 329,
+      "total": 199,
+      "rank": 331,
       "partyRank": 110
     },
     {
@@ -4782,33 +4782,11 @@
       "name": "Emanuel Cleaver",
       "party": "Democrat",
       "state": "MO",
-      "score": 26.2,
+      "score": 26,
       "pro": 51,
-      "total": 195,
+      "total": 196,
       "rank": 332,
       "partyRank": 111
-    },
-    {
-      "subjectId": "L000557",
-      "name": "John B. Larson",
-      "party": "Democrat",
-      "state": "CT",
-      "score": 26,
-      "pro": 52,
-      "total": 200,
-      "rank": 333,
-      "partyRank": 112
-    },
-    {
-      "subjectId": "D000216",
-      "name": "Rosa L. DeLauro",
-      "party": "Democrat",
-      "state": "CT",
-      "score": 26,
-      "pro": 52,
-      "total": 200,
-      "rank": 333,
-      "partyRank": 113
     },
     {
       "subjectId": "D000617",
@@ -4818,19 +4796,30 @@
       "score": 26,
       "pro": 51,
       "total": 196,
-      "rank": 333,
-      "partyRank": 114
+      "rank": 332,
+      "partyRank": 112
     },
     {
-      "subjectId": "C000537",
-      "name": "James E. Clyburn",
+      "subjectId": "L000557",
+      "name": "John B. Larson",
       "party": "Democrat",
-      "state": "SC",
-      "score": 25.8,
-      "pro": 51,
-      "total": 198,
-      "rank": 336,
-      "partyRank": 115
+      "state": "CT",
+      "score": 25.9,
+      "pro": 52,
+      "total": 201,
+      "rank": 334,
+      "partyRank": 113
+    },
+    {
+      "subjectId": "D000216",
+      "name": "Rosa L. DeLauro",
+      "party": "Democrat",
+      "state": "CT",
+      "score": 25.9,
+      "pro": 52,
+      "total": 201,
+      "rank": 334,
+      "partyRank": 114
     },
     {
       "subjectId": "P000197",
@@ -4840,6 +4829,17 @@
       "score": 25.7,
       "pro": 47,
       "total": 183,
+      "rank": 336,
+      "partyRank": 115
+    },
+    {
+      "subjectId": "C000537",
+      "name": "James E. Clyburn",
+      "party": "Democrat",
+      "state": "SC",
+      "score": 25.6,
+      "pro": 51,
+      "total": 199,
       "rank": 337,
       "partyRank": 116
     },
@@ -4851,19 +4851,8 @@
       "score": 25.6,
       "pro": 50,
       "total": 195,
-      "rank": 338,
+      "rank": 337,
       "partyRank": 117
-    },
-    {
-      "subjectId": "C001101",
-      "name": "Katherine M. Clark",
-      "party": "Democrat",
-      "state": "MA",
-      "score": 25.5,
-      "pro": 51,
-      "total": 200,
-      "rank": 339,
-      "partyRank": 118
     },
     {
       "subjectId": "K000389",
@@ -4874,6 +4863,17 @@
       "pro": 49,
       "total": 192,
       "rank": 339,
+      "partyRank": 118
+    },
+    {
+      "subjectId": "C001101",
+      "name": "Katherine M. Clark",
+      "party": "Democrat",
+      "state": "MA",
+      "score": 25.4,
+      "pro": 51,
+      "total": 201,
+      "rank": 340,
       "partyRank": 119
     },
     {
@@ -4888,35 +4888,35 @@
       "partyRank": 120
     },
     {
+      "subjectId": "C001130",
+      "name": "Jasmine Crockett",
+      "party": "Democrat",
+      "state": "TX",
+      "score": 25.3,
+      "pro": 49,
+      "total": 194,
+      "rank": 341,
+      "partyRank": 121
+    },
+    {
       "subjectId": "N000015",
       "name": "Richard E. Neal",
       "party": "Democrat",
       "state": "MA",
-      "score": 25.3,
+      "score": 25.1,
       "pro": 46,
-      "total": 182,
-      "rank": 341,
-      "partyRank": 121
+      "total": 183,
+      "rank": 343,
+      "partyRank": 122
     },
     {
       "subjectId": "M001137",
       "name": "Gregory W. Meeks",
       "party": "Democrat",
       "state": "NY",
-      "score": 25.1,
-      "pro": 49,
-      "total": 195,
-      "rank": 343,
-      "partyRank": 122
-    },
-    {
-      "subjectId": "J000294",
-      "name": "Hakeem S. Jeffries",
-      "party": "Democrat",
-      "state": "NY",
       "score": 25,
-      "pro": 50,
-      "total": 200,
+      "pro": 49,
+      "total": 196,
       "rank": 344,
       "partyRank": 123
     },
@@ -4932,10 +4932,10 @@
       "partyRank": 124
     },
     {
-      "subjectId": "A000370",
-      "name": "Alma S. Adams",
+      "subjectId": "J000294",
+      "name": "Hakeem S. Jeffries",
       "party": "Democrat",
-      "state": "NC",
+      "state": "NY",
       "score": 24.9,
       "pro": 50,
       "total": 201,
@@ -4943,14 +4943,14 @@
       "partyRank": 125
     },
     {
-      "subjectId": "P000597",
-      "name": "Chellie Pingree",
+      "subjectId": "A000370",
+      "name": "Alma S. Adams",
       "party": "Democrat",
-      "state": "ME",
-      "score": 24.9,
-      "pro": 48,
-      "total": 193,
-      "rank": 346,
+      "state": "NC",
+      "score": 24.8,
+      "pro": 50,
+      "total": 202,
+      "rank": 347,
       "partyRank": 126
     },
     {
@@ -4958,54 +4958,54 @@
       "name": "Deborah K. Ross",
       "party": "Democrat",
       "state": "NC",
-      "score": 24.9,
+      "score": 24.8,
       "pro": 50,
-      "total": 201,
-      "rank": 346,
+      "total": 202,
+      "rank": 347,
       "partyRank": 127
-    },
-    {
-      "subjectId": "C001130",
-      "name": "Jasmine Crockett",
-      "party": "Democrat",
-      "state": "TX",
-      "score": 24.9,
-      "pro": 48,
-      "total": 193,
-      "rank": 346,
-      "partyRank": 128
     },
     {
       "subjectId": "F000483",
       "name": "Laura Friedman",
       "party": "Democrat",
       "state": "CA",
-      "score": 24.9,
+      "score": 24.8,
       "pro": 50,
-      "total": 201,
-      "rank": 346,
-      "partyRank": 129
+      "total": 202,
+      "rank": 347,
+      "partyRank": 128
     },
     {
       "subjectId": "D000631",
       "name": "Madeleine Dean",
       "party": "Democrat",
       "state": "PA",
-      "score": 24.9,
+      "score": 24.8,
       "pro": 50,
-      "total": 201,
-      "rank": 346,
-      "partyRank": 130
+      "total": 202,
+      "rank": 347,
+      "partyRank": 129
     },
     {
       "subjectId": "M001226",
       "name": "Robert Menendez",
       "party": "Democrat",
       "state": "NJ",
-      "score": 24.9,
+      "score": 24.8,
       "pro": 50,
-      "total": 201,
-      "rank": 346,
+      "total": 202,
+      "rank": 347,
+      "partyRank": 130
+    },
+    {
+      "subjectId": "P000597",
+      "name": "Chellie Pingree",
+      "party": "Democrat",
+      "state": "ME",
+      "score": 24.7,
+      "pro": 48,
+      "total": 194,
+      "rank": 352,
       "partyRank": 131
     },
     {
@@ -5013,44 +5013,11 @@
       "name": "Robin L. Kelly",
       "party": "Democrat",
       "state": "IL",
-      "score": 24.9,
-      "pro": 49,
-      "total": 197,
-      "rank": 346,
-      "partyRank": 132
-    },
-    {
-      "subjectId": "S001156",
-      "name": "Linda T. Sánchez",
-      "party": "Democrat",
-      "state": "CA",
       "score": 24.7,
       "pro": 49,
       "total": 198,
-      "rank": 354,
-      "partyRank": 133
-    },
-    {
-      "subjectId": "B001300",
-      "name": "Nanette Diaz Barragán",
-      "party": "Democrat",
-      "state": "CA",
-      "score": 24.7,
-      "pro": 48,
-      "total": 194,
-      "rank": 354,
-      "partyRank": 134
-    },
-    {
-      "subjectId": "I000058",
-      "name": "Glenn Ivey",
-      "party": "Democrat",
-      "state": "MD",
-      "score": 24.6,
-      "pro": 49,
-      "total": 199,
-      "rank": 356,
-      "partyRank": 135
+      "rank": 352,
+      "partyRank": 132
     },
     {
       "subjectId": "V000130",
@@ -5060,7 +5027,40 @@
       "score": 24.6,
       "pro": 49,
       "total": 199,
-      "rank": 356,
+      "rank": 354,
+      "partyRank": 133
+    },
+    {
+      "subjectId": "S001156",
+      "name": "Linda T. Sánchez",
+      "party": "Democrat",
+      "state": "CA",
+      "score": 24.6,
+      "pro": 49,
+      "total": 199,
+      "rank": 354,
+      "partyRank": 134
+    },
+    {
+      "subjectId": "B001300",
+      "name": "Nanette Diaz Barragán",
+      "party": "Democrat",
+      "state": "CA",
+      "score": 24.6,
+      "pro": 48,
+      "total": 195,
+      "rank": 354,
+      "partyRank": 135
+    },
+    {
+      "subjectId": "I000058",
+      "name": "Glenn Ivey",
+      "party": "Democrat",
+      "state": "MD",
+      "score": 24.5,
+      "pro": 49,
+      "total": 200,
+      "rank": 357,
       "partyRank": 136
     },
     {
@@ -5068,22 +5068,11 @@
       "name": "Frank Pallone, Jr.",
       "party": "Democrat",
       "state": "NJ",
-      "score": 24.5,
+      "score": 24.4,
       "pro": 49,
-      "total": 200,
+      "total": 201,
       "rank": 358,
       "partyRank": 137
-    },
-    {
-      "subjectId": "S001218",
-      "name": "Melanie A. Stansbury",
-      "party": "Democrat",
-      "state": "NM",
-      "score": 24.5,
-      "pro": 48,
-      "total": 196,
-      "rank": 358,
-      "partyRank": 138
     },
     {
       "subjectId": "H001081",
@@ -5093,52 +5082,52 @@
       "score": 24.4,
       "pro": 48,
       "total": 197,
-      "rank": 360,
+      "rank": 358,
+      "partyRank": 138
+    },
+    {
+      "subjectId": "S001218",
+      "name": "Melanie A. Stansbury",
+      "party": "Democrat",
+      "state": "NM",
+      "score": 24.4,
+      "pro": 48,
+      "total": 197,
+      "rank": 358,
       "partyRank": 139
+    },
+    {
+      "subjectId": "F000468",
+      "name": "Lizzie Fletcher",
+      "party": "Democrat",
+      "state": "TX",
+      "score": 24.3,
+      "pro": 49,
+      "total": 202,
+      "rank": 361,
+      "partyRank": 140
     },
     {
       "subjectId": "B001313",
       "name": "Shontel M. Brown",
       "party": "Democrat",
       "state": "OH",
-      "score": 24.4,
+      "score": 24.3,
       "pro": 49,
-      "total": 201,
-      "rank": 360,
-      "partyRank": 140
+      "total": 202,
+      "rank": 361,
+      "partyRank": 141
     },
     {
       "subjectId": "L000273",
       "name": "Teresa Leger Fernandez",
       "party": "Democrat",
       "state": "NM",
-      "score": 24.3,
-      "pro": 45,
-      "total": 185,
-      "rank": 362,
-      "partyRank": 141
-    },
-    {
-      "subjectId": "C001117",
-      "name": "Sean Casten",
-      "party": "Democrat",
-      "state": "IL",
       "score": 24.2,
-      "pro": 48,
-      "total": 198,
+      "pro": 45,
+      "total": 186,
       "rank": 363,
       "partyRank": 142
-    },
-    {
-      "subjectId": "D000096",
-      "name": "Danny K. Davis",
-      "party": "Democrat",
-      "state": "IL",
-      "score": 24.1,
-      "pro": 48,
-      "total": 199,
-      "rank": 364,
-      "partyRank": 143
     },
     {
       "subjectId": "M001163",
@@ -5149,18 +5138,7 @@
       "pro": 48,
       "total": 199,
       "rank": 364,
-      "partyRank": 144
-    },
-    {
-      "subjectId": "C001121",
-      "name": "Jason Crow",
-      "party": "Democrat",
-      "state": "CO",
-      "score": 24.1,
-      "pro": 48,
-      "total": 199,
-      "rank": 364,
-      "partyRank": 145
+      "partyRank": 143
     },
     {
       "subjectId": "W000187",
@@ -5171,7 +5149,18 @@
       "pro": 46,
       "total": 191,
       "rank": 364,
-      "partyRank": 146
+      "partyRank": 144
+    },
+    {
+      "subjectId": "C001117",
+      "name": "Sean Casten",
+      "party": "Democrat",
+      "state": "IL",
+      "score": 24.1,
+      "pro": 48,
+      "total": 199,
+      "rank": 364,
+      "partyRank": 145
     },
     {
       "subjectId": "E000299",
@@ -5182,35 +5171,46 @@
       "pro": 48,
       "total": 199,
       "rank": 364,
+      "partyRank": 146
+    },
+    {
+      "subjectId": "G000553",
+      "name": "Al Green",
+      "party": "Democrat",
+      "state": "TX",
+      "score": 24,
+      "pro": 48,
+      "total": 200,
+      "rank": 368,
       "partyRank": 147
+    },
+    {
+      "subjectId": "D000096",
+      "name": "Danny K. Davis",
+      "party": "Democrat",
+      "state": "IL",
+      "score": 24,
+      "pro": 48,
+      "total": 200,
+      "rank": 368,
+      "partyRank": 148
+    },
+    {
+      "subjectId": "C001121",
+      "name": "Jason Crow",
+      "party": "Democrat",
+      "state": "CO",
+      "score": 24,
+      "pro": 48,
+      "total": 200,
+      "rank": 368,
+      "partyRank": 149
     },
     {
       "subjectId": "M001227",
       "name": "Jennifer L. McClellan",
       "party": "Democrat",
       "state": "VA",
-      "score": 24,
-      "pro": 48,
-      "total": 200,
-      "rank": 369,
-      "partyRank": 148
-    },
-    {
-      "subjectId": "W000788",
-      "name": "Nikema Williams",
-      "party": "Democrat",
-      "state": "GA",
-      "score": 24,
-      "pro": 47,
-      "total": 196,
-      "rank": 369,
-      "partyRank": 149
-    },
-    {
-      "subjectId": "C001072",
-      "name": "André Carson",
-      "party": "Democrat",
-      "state": "IN",
       "score": 23.9,
       "pro": 48,
       "total": 201,
@@ -5218,65 +5218,65 @@
       "partyRank": 150
     },
     {
+      "subjectId": "W000788",
+      "name": "Nikema Williams",
+      "party": "Democrat",
+      "state": "GA",
+      "score": 23.9,
+      "pro": 47,
+      "total": 197,
+      "rank": 371,
+      "partyRank": 151
+    },
+    {
+      "subjectId": "C001072",
+      "name": "André Carson",
+      "party": "Democrat",
+      "state": "IN",
+      "score": 23.8,
+      "pro": 48,
+      "total": 202,
+      "rank": 373,
+      "partyRank": 152
+    },
+    {
       "subjectId": "T000487",
       "name": "Jill N. Tokuda",
       "party": "Democrat",
       "state": "HI",
-      "score": 23.9,
+      "score": 23.8,
       "pro": 48,
-      "total": 201,
-      "rank": 371,
-      "partyRank": 151
+      "total": 202,
+      "rank": 373,
+      "partyRank": 153
     },
     {
       "subjectId": "C001080",
       "name": "Judy Chu",
       "party": "Democrat",
       "state": "CA",
-      "score": 23.9,
+      "score": 23.8,
       "pro": 48,
-      "total": 201,
-      "rank": 371,
-      "partyRank": 152
-    },
-    {
-      "subjectId": "F000468",
-      "name": "Lizzie Fletcher",
-      "party": "Democrat",
-      "state": "TX",
-      "score": 23.9,
-      "pro": 48,
-      "total": 201,
-      "rank": 371,
-      "partyRank": 153
+      "total": 202,
+      "rank": 373,
+      "partyRank": 154
     },
     {
       "subjectId": "M001220",
       "name": "Morgan McGarvey",
       "party": "Democrat",
       "state": "KY",
-      "score": 23.9,
+      "score": 23.8,
       "pro": 48,
-      "total": 201,
-      "rank": 371,
-      "partyRank": 154
+      "total": 202,
+      "rank": 373,
+      "partyRank": 155
     },
     {
       "subjectId": "M001160",
       "name": "Gwen Moore",
       "party": "Democrat",
       "state": "WI",
-      "score": 23.8,
-      "pro": 46,
-      "total": 193,
-      "rank": 376,
-      "partyRank": 155
-    },
-    {
-      "subjectId": "T000193",
-      "name": "Bennie G. Thompson",
-      "party": "Democrat",
-      "state": "MS",
       "score": 23.7,
       "pro": 46,
       "total": 194,
@@ -5284,26 +5284,15 @@
       "partyRank": 156
     },
     {
-      "subjectId": "G000553",
-      "name": "Al Green",
+      "subjectId": "T000193",
+      "name": "Bennie G. Thompson",
       "party": "Democrat",
-      "state": "TX",
+      "state": "MS",
       "score": 23.6,
-      "pro": 47,
-      "total": 199,
+      "pro": 46,
+      "total": 195,
       "rank": 378,
       "partyRank": 157
-    },
-    {
-      "subjectId": "E000296",
-      "name": "Dwight Evans",
-      "party": "Democrat",
-      "state": "PA",
-      "score": 23.6,
-      "pro": 45,
-      "total": 191,
-      "rank": 378,
-      "partyRank": 158
     },
     {
       "subjectId": "J000288",
@@ -5313,40 +5302,51 @@
       "score": 23.5,
       "pro": 46,
       "total": 196,
-      "rank": 380,
+      "rank": 379,
+      "partyRank": 158
+    },
+    {
+      "subjectId": "C001091",
+      "name": "Joaquin Castro",
+      "party": "Democrat",
+      "state": "TX",
+      "score": 23.5,
+      "pro": 47,
+      "total": 200,
+      "rank": 379,
       "partyRank": 159
+    },
+    {
+      "subjectId": "E000296",
+      "name": "Dwight Evans",
+      "party": "Democrat",
+      "state": "PA",
+      "score": 23.4,
+      "pro": 45,
+      "total": 192,
+      "rank": 381,
+      "partyRank": 160
     },
     {
       "subjectId": "R000606",
       "name": "Jamie Raskin",
       "party": "Democrat",
       "state": "MD",
-      "score": 23.5,
+      "score": 23.4,
       "pro": 47,
-      "total": 200,
-      "rank": 380,
-      "partyRank": 160
+      "total": 201,
+      "rank": 381,
+      "partyRank": 161
     },
     {
       "subjectId": "U000040",
       "name": "Lauren Underwood",
       "party": "Democrat",
       "state": "IL",
-      "score": 23.5,
-      "pro": 47,
-      "total": 200,
-      "rank": 380,
-      "partyRank": 161
-    },
-    {
-      "subjectId": "R000620",
-      "name": "Luz M. Rivas",
-      "party": "Democrat",
-      "state": "CA",
       "score": 23.4,
       "pro": 47,
       "total": 201,
-      "rank": 383,
+      "rank": 381,
       "partyRank": 162
     },
     {
@@ -5357,51 +5357,51 @@
       "score": 23.4,
       "pro": 46,
       "total": 197,
-      "rank": 383,
+      "rank": 381,
       "partyRank": 163
+    },
+    {
+      "subjectId": "G000587",
+      "name": "Sylvia R. Garcia",
+      "party": "Democrat",
+      "state": "TX",
+      "score": 23.4,
+      "pro": 46,
+      "total": 197,
+      "rank": 381,
+      "partyRank": 164
+    },
+    {
+      "subjectId": "R000620",
+      "name": "Luz M. Rivas",
+      "party": "Democrat",
+      "state": "CA",
+      "score": 23.3,
+      "pro": 47,
+      "total": 202,
+      "rank": 386,
+      "partyRank": 165
     },
     {
       "subjectId": "P000607",
       "name": "Mark Pocan",
       "party": "Democrat",
       "state": "WI",
-      "score": 23.4,
+      "score": 23.3,
       "pro": 47,
-      "total": 201,
-      "rank": 383,
-      "partyRank": 164
+      "total": 202,
+      "rank": 386,
+      "partyRank": 166
     },
     {
       "subjectId": "S001205",
       "name": "Mary Gay Scanlon",
       "party": "Democrat",
       "state": "PA",
-      "score": 23.4,
+      "score": 23.3,
       "pro": 47,
-      "total": 201,
-      "rank": 383,
-      "partyRank": 165
-    },
-    {
-      "subjectId": "M001143",
-      "name": "Betty McCollum",
-      "party": "Democrat",
-      "state": "MN",
-      "score": 23.2,
-      "pro": 45,
-      "total": 194,
-      "rank": 387,
-      "partyRank": 166
-    },
-    {
-      "subjectId": "B001292",
-      "name": "Donald S. Beyer, Jr.",
-      "party": "Democrat",
-      "state": "VA",
-      "score": 23.2,
-      "pro": 46,
-      "total": 198,
-      "rank": 387,
+      "total": 202,
+      "rank": 386,
       "partyRank": 167
     },
     {
@@ -5412,14 +5412,14 @@
       "score": 23.2,
       "pro": 45,
       "total": 194,
-      "rank": 387,
+      "rank": 389,
       "partyRank": 168
     },
     {
-      "subjectId": "M001188",
-      "name": "Grace Meng",
+      "subjectId": "M001143",
+      "name": "Betty McCollum",
       "party": "Democrat",
-      "state": "NY",
+      "state": "MN",
       "score": 23.1,
       "pro": 45,
       "total": 195,
@@ -5427,10 +5427,10 @@
       "partyRank": 169
     },
     {
-      "subjectId": "C001091",
-      "name": "Joaquin Castro",
+      "subjectId": "B001292",
+      "name": "Donald S. Beyer, Jr.",
       "party": "Democrat",
-      "state": "TX",
+      "state": "VA",
       "score": 23.1,
       "pro": 46,
       "total": 199,
@@ -5438,37 +5438,15 @@
       "partyRank": 170
     },
     {
-      "subjectId": "T000469",
-      "name": "Paul Tonko",
+      "subjectId": "M001188",
+      "name": "Grace Meng",
       "party": "Democrat",
       "state": "NY",
-      "score": 23.1,
-      "pro": 46,
-      "total": 199,
-      "rank": 390,
+      "score": 23,
+      "pro": 45,
+      "total": 196,
+      "rank": 392,
       "partyRank": 171
-    },
-    {
-      "subjectId": "S000185",
-      "name": "Robert C. \"Bobby\" Scott",
-      "party": "Democrat",
-      "state": "VA",
-      "score": 23.1,
-      "pro": 46,
-      "total": 199,
-      "rank": 390,
-      "partyRank": 172
-    },
-    {
-      "subjectId": "F000477",
-      "name": "Valerie P. Foushee",
-      "party": "Democrat",
-      "state": "NC",
-      "score": 23.1,
-      "pro": 46,
-      "total": 199,
-      "rank": 390,
-      "partyRank": 173
     },
     {
       "subjectId": "D000399",
@@ -5478,63 +5456,52 @@
       "score": 23,
       "pro": 45,
       "total": 196,
-      "rank": 395,
+      "rank": 392,
+      "partyRank": 172
+    },
+    {
+      "subjectId": "T000469",
+      "name": "Paul Tonko",
+      "party": "Democrat",
+      "state": "NY",
+      "score": 23,
+      "pro": 46,
+      "total": 200,
+      "rank": 392,
+      "partyRank": 173
+    },
+    {
+      "subjectId": "S000185",
+      "name": "Robert C. \"Bobby\" Scott",
+      "party": "Democrat",
+      "state": "VA",
+      "score": 23,
+      "pro": 46,
+      "total": 200,
+      "rank": 392,
       "partyRank": 174
+    },
+    {
+      "subjectId": "F000477",
+      "name": "Valerie P. Foushee",
+      "party": "Democrat",
+      "state": "NC",
+      "score": 23,
+      "pro": 46,
+      "total": 200,
+      "rank": 392,
+      "partyRank": 175
     },
     {
       "subjectId": "T000472",
       "name": "Mark Takano",
       "party": "Democrat",
       "state": "CA",
-      "score": 23,
+      "score": 22.9,
       "pro": 46,
-      "total": 200,
-      "rank": 395,
-      "partyRank": 175
-    },
-    {
-      "subjectId": "K000400",
-      "name": "Sydney Kamlager-Dove",
-      "party": "Democrat",
-      "state": "CA",
-      "score": 23,
-      "pro": 45,
-      "total": 196,
-      "rank": 395,
+      "total": 201,
+      "rank": 397,
       "partyRank": 176
-    },
-    {
-      "subjectId": "G000587",
-      "name": "Sylvia R. Garcia",
-      "party": "Democrat",
-      "state": "TX",
-      "score": 23,
-      "pro": 45,
-      "total": 196,
-      "rank": 395,
-      "partyRank": 177
-    },
-    {
-      "subjectId": "N000191",
-      "name": "Joe Neguse",
-      "party": "Democrat",
-      "state": "CO",
-      "score": 22.9,
-      "pro": 46,
-      "total": 201,
-      "rank": 399,
-      "partyRank": 178
-    },
-    {
-      "subjectId": "B001278",
-      "name": "Suzanne Bonamici",
-      "party": "Democrat",
-      "state": "OR",
-      "score": 22.9,
-      "pro": 46,
-      "total": 201,
-      "rank": 399,
-      "partyRank": 179
     },
     {
       "subjectId": "D000197",
@@ -5544,7 +5511,40 @@
       "score": 22.8,
       "pro": 45,
       "total": 197,
-      "rank": 401,
+      "rank": 398,
+      "partyRank": 177
+    },
+    {
+      "subjectId": "N000191",
+      "name": "Joe Neguse",
+      "party": "Democrat",
+      "state": "CO",
+      "score": 22.8,
+      "pro": 46,
+      "total": 202,
+      "rank": 398,
+      "partyRank": 178
+    },
+    {
+      "subjectId": "B001278",
+      "name": "Suzanne Bonamici",
+      "party": "Democrat",
+      "state": "OR",
+      "score": 22.8,
+      "pro": 46,
+      "total": 202,
+      "rank": 398,
+      "partyRank": 179
+    },
+    {
+      "subjectId": "K000400",
+      "name": "Sydney Kamlager-Dove",
+      "party": "Democrat",
+      "state": "CA",
+      "score": 22.8,
+      "pro": 45,
+      "total": 197,
+      "rank": 398,
       "partyRank": 180
     },
     {
@@ -5552,10 +5552,10 @@
       "name": "Lateefah Simon",
       "party": "Democrat",
       "state": "CA",
-      "score": 22.8,
+      "score": 22.7,
       "pro": 45,
-      "total": 197,
-      "rank": 401,
+      "total": 198,
+      "rank": 402,
       "partyRank": 181
     },
     {
@@ -5566,7 +5566,7 @@
       "score": 22.7,
       "pro": 45,
       "total": 198,
-      "rank": 403,
+      "rank": 402,
       "partyRank": 182
     },
     {
@@ -5574,10 +5574,10 @@
       "name": "Yvette D. Clarke",
       "party": "Democrat",
       "state": "NY",
-      "score": 22.7,
+      "score": 22.6,
       "pro": 44,
-      "total": 194,
-      "rank": 403,
+      "total": 195,
+      "rank": 404,
       "partyRank": 183
     },
     {
@@ -5585,9 +5585,9 @@
       "name": "Adriano Espaillat",
       "party": "Democrat",
       "state": "NY",
-      "score": 22.6,
+      "score": 22.5,
       "pro": 45,
-      "total": 199,
+      "total": 200,
       "rank": 405,
       "partyRank": 184
     },
@@ -5596,9 +5596,9 @@
       "name": "Frederica S. Wilson",
       "party": "Democrat",
       "state": "FL",
-      "score": 22.5,
+      "score": 22.4,
       "pro": 34,
-      "total": 151,
+      "total": 152,
       "rank": 406,
       "partyRank": 185
     },
@@ -5607,22 +5607,11 @@
       "name": "James P. McGovern",
       "party": "Democrat",
       "state": "MA",
-      "score": 22.4,
+      "score": 22.3,
       "pro": 44,
-      "total": 196,
+      "total": 197,
       "rank": 407,
       "partyRank": 186
-    },
-    {
-      "subjectId": "A000381",
-      "name": "Yassamin Ansari",
-      "party": "Democrat",
-      "state": "AZ",
-      "score": 22.4,
-      "pro": 44,
-      "total": 196,
-      "rank": 407,
-      "partyRank": 187
     },
     {
       "subjectId": "H001068",
@@ -5632,7 +5621,18 @@
       "score": 22.3,
       "pro": 44,
       "total": 197,
-      "rank": 409,
+      "rank": 407,
+      "partyRank": 187
+    },
+    {
+      "subjectId": "A000381",
+      "name": "Yassamin Ansari",
+      "party": "Democrat",
+      "state": "AZ",
+      "score": 22.3,
+      "pro": 44,
+      "total": 197,
+      "rank": 407,
       "partyRank": 188
     },
     {
@@ -5640,9 +5640,9 @@
       "name": "Becca Balint",
       "party": "Democrat",
       "state": "VT",
-      "score": 22.2,
+      "score": 22.1,
       "pro": 44,
-      "total": 198,
+      "total": 199,
       "rank": 410,
       "partyRank": 189
     },
@@ -5651,33 +5651,11 @@
       "name": "Jesús G. \"Chuy\" García",
       "party": "Democrat",
       "state": "IL",
-      "score": 22.2,
-      "pro": 44,
-      "total": 198,
-      "rank": 410,
-      "partyRank": 190
-    },
-    {
-      "subjectId": "M001196",
-      "name": "Seth Moulton",
-      "party": "Democrat",
-      "state": "MA",
-      "score": 22.2,
-      "pro": 35,
-      "total": 158,
-      "rank": 410,
-      "partyRank": 191
-    },
-    {
-      "subjectId": "M001229",
-      "name": "LaMonica McIver",
-      "party": "Democrat",
-      "state": "NJ",
       "score": 22.1,
       "pro": 44,
       "total": 199,
-      "rank": 413,
-      "partyRank": 192
+      "rank": 410,
+      "partyRank": 190
     },
     {
       "subjectId": "G000598",
@@ -5687,6 +5665,28 @@
       "score": 22.1,
       "pro": 42,
       "total": 190,
+      "rank": 410,
+      "partyRank": 191
+    },
+    {
+      "subjectId": "M001229",
+      "name": "LaMonica McIver",
+      "party": "Democrat",
+      "state": "NJ",
+      "score": 22,
+      "pro": 44,
+      "total": 200,
+      "rank": 413,
+      "partyRank": 192
+    },
+    {
+      "subjectId": "M001196",
+      "name": "Seth Moulton",
+      "party": "Democrat",
+      "state": "MA",
+      "score": 22,
+      "pro": 35,
+      "total": 159,
       "rank": 413,
       "partyRank": 193
     },
@@ -5717,10 +5717,10 @@
       "name": "Maxine Dexter",
       "party": "Democrat",
       "state": "OR",
-      "score": 21.7,
+      "score": 21.6,
       "pro": 43,
-      "total": 198,
-      "rank": 416,
+      "total": 199,
+      "rank": 417,
       "partyRank": 196
     },
     {
@@ -5728,9 +5728,9 @@
       "name": "Jerrold Nadler",
       "party": "Democrat",
       "state": "NY",
-      "score": 21.5,
+      "score": 21.4,
       "pro": 41,
-      "total": 191,
+      "total": 192,
       "rank": 418,
       "partyRank": 197
     },
@@ -5746,26 +5746,37 @@
       "partyRank": 198
     },
     {
+      "subjectId": "F000476",
+      "name": "Maxwell Frost",
+      "party": "Democrat",
+      "state": "FL",
+      "score": 21.3,
+      "pro": 43,
+      "total": 202,
+      "rank": 419,
+      "partyRank": 199
+    },
+    {
       "subjectId": "O000172",
       "name": "Alexandria Ocasio-Cortez",
       "party": "Democrat",
       "state": "NY",
-      "score": 21.2,
+      "score": 21.1,
       "pro": 42,
-      "total": 198,
-      "rank": 420,
-      "partyRank": 199
+      "total": 199,
+      "rank": 421,
+      "partyRank": 200
     },
     {
       "subjectId": "O000173",
       "name": "Ilhan Omar",
       "party": "Democrat",
       "state": "MN",
-      "score": 21.2,
+      "score": 21.1,
       "pro": 41,
-      "total": 193,
-      "rank": 420,
-      "partyRank": 200
+      "total": 194,
+      "rank": 421,
+      "partyRank": 201
     },
     {
       "subjectId": "V000081",
@@ -5775,19 +5786,19 @@
       "score": 21.1,
       "pro": 37,
       "total": 175,
-      "rank": 422,
-      "partyRank": 201
+      "rank": 421,
+      "partyRank": 202
     },
     {
-      "subjectId": "F000476",
-      "name": "Maxwell Frost",
+      "subjectId": "C001131",
+      "name": "Greg Casar",
       "party": "Democrat",
-      "state": "FL",
-      "score": 20.9,
-      "pro": 42,
-      "total": 201,
-      "rank": 423,
-      "partyRank": 202
+      "state": "TX",
+      "score": 21,
+      "pro": 39,
+      "total": 186,
+      "rank": 424,
+      "partyRank": 203
     },
     {
       "subjectId": "G000559",
@@ -5797,8 +5808,8 @@
       "score": 20.8,
       "pro": 33,
       "total": 159,
-      "rank": 424,
-      "partyRank": 203
+      "rank": 425,
+      "partyRank": 204
     },
     {
       "subjectId": "S000510",
@@ -5808,17 +5819,6 @@
       "score": 20.6,
       "pro": 36,
       "total": 175,
-      "rank": 425,
-      "partyRank": 204
-    },
-    {
-      "subjectId": "C001131",
-      "name": "Greg Casar",
-      "party": "Democrat",
-      "state": "TX",
-      "score": 20.5,
-      "pro": 38,
-      "total": 185,
       "rank": 426,
       "partyRank": 205
     },
@@ -5827,9 +5827,9 @@
       "name": "Summer L. Lee",
       "party": "Democrat",
       "state": "PA",
-      "score": 20.4,
+      "score": 20.3,
       "pro": 41,
-      "total": 201,
+      "total": 202,
       "rank": 427,
       "partyRank": 206
     },
@@ -5838,9 +5838,9 @@
       "name": "Ayanna Pressley",
       "party": "Democrat",
       "state": "MA",
-      "score": 20,
+      "score": 19.9,
       "pro": 38,
-      "total": 190,
+      "total": 191,
       "rank": 428,
       "partyRank": 207
     },
@@ -5852,7 +5852,7 @@
       "score": 19.9,
       "pro": 39,
       "total": 196,
-      "rank": 429,
+      "rank": 428,
       "partyRank": 208
     },
     {
@@ -5863,7 +5863,7 @@
       "score": 19.9,
       "pro": 36,
       "total": 181,
-      "rank": 429,
+      "rank": 428,
       "partyRank": 209
     },
     {
@@ -5874,7 +5874,7 @@
       "score": 19.9,
       "pro": 39,
       "total": 196,
-      "rank": 429,
+      "rank": 428,
       "partyRank": 210
     },
     {
@@ -5904,9 +5904,9 @@
       "name": "Aisha Wahab",
       "party": "Democrat",
       "state": "CA",
-      "score": 16.7,
+      "score": 15.4,
       "pro": 2,
-      "total": 12,
+      "total": 13,
       "rank": 434,
       "partyRank": 213
     },
@@ -5915,9 +5915,9 @@
       "name": "Analilia Mejia",
       "party": "Democrat",
       "state": "NJ",
-      "score": 16.7,
+      "score": 15.4,
       "pro": 2,
-      "total": 12,
+      "total": 13,
       "rank": 434,
       "partyRank": 214
     },
@@ -5926,9 +5926,9 @@
       "name": "Everton Blair Jr.",
       "party": "Democrat",
       "state": "GA",
-      "score": 16.7,
+      "score": 15.4,
       "pro": 2,
-      "total": 12,
+      "total": 13,
       "rank": 434,
       "partyRank": 215
     },
@@ -5957,8 +5957,8 @@
   ],
   "admin": [],
   "meta": {
-    "totalEvents": 309,
-    "senateEvents": 108,
-    "houseEvents": 201
+    "totalEvents": 313,
+    "senateEvents": 111,
+    "houseEvents": 202
   }
 }

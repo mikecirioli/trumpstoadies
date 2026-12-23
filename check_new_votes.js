@@ -38,6 +38,7 @@ const TRACK_QUESTIONS = [
     'On Motion to Concur',          // substantive concurrence motions
     'On Motion to Refer',           // substantive motions (e.g. impeachment referral)
     'On Motion to Suspend the Rules and Pass', // substantive bills passing under suspension
+    'On Motion to Suspend the Rules and Concur', // concurrence under suspension in House
     'Passage, Objections of the President',    // Presidential veto override in House
     'On Overriding the Veto',                  // Presidential veto override in Senate
 ];
@@ -49,7 +50,6 @@ const SKIP_TITLE_PATTERNS = [
     /previous question/i,
     /cloture/i,
     /adjourn/i,
-    /en bloc/i,
     /motion to recommit/i,
     /smithsonian/i,           // non-political museum bills etc
     /commemorat/i,
@@ -58,8 +58,17 @@ const SKIP_TITLE_PATTERNS = [
 
 function shouldSkip(question = '', title = '') {
     const q = question.trim();
+    const t = title.trim();
+    // Senate en bloc confirmations sometimes omit <question> in vote_menu XML
+    if (/^confirmation:\s*en bloc nominations/i.test(t) && !/cloture/i.test(t)) {
+        return false;
+    }
+    // Senate concurrence motions use generic "On the Motion" question text
+    if (q === 'On the Motion' && /motion to concur/i.test(t)) {
+        return false;
+    }
     if (q.startsWith('On Motion to Refer')) {
-        if (!/impeach/i.test(title)) return true;
+        if (!/impeach/i.test(t)) return true;
         return false;
     }
     if (!TRACK_QUESTIONS.some(s => q.startsWith(s))) return true;
@@ -67,7 +76,7 @@ function shouldSkip(question = '', title = '') {
         // Discharge petitions provide floor consideration by bypassing leadership
         return false;
     }
-    if (SKIP_TITLE_PATTERNS.some(r => r.test(title))) return true;
+    if (SKIP_TITLE_PATTERNS.some(r => r.test(t))) return true;
     return false;
 }
 

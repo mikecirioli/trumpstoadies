@@ -4016,5 +4016,55 @@
       "Competitiveness"
     ],
     "enriched": "2026-12-23T13:09:09.578Z"
+  },
+  "2026-12-20-pn-937-3-confirmation-en-bloc-nominati": {
+    "summary": "This legislation is about confirming numerous nominees for various government positions, including Assistant Secretaries, Commissioners, Ambassadors, and Judges across different departments.",
+    "why_yes": "Voting Yea supports the President's efforts to fill key positions in his administration, ensuring the smooth functioning of various government agencies.",
+    "why_no": "Voting Nay could potentially delay or obstruct the President's nominees from taking up their roles, which could impact the functioning of the respective departments and agencies.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of filling key positions in his administration to advance his policies and priorities.",
+    "tags": [
+      "nominations",
+      "government positions",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-23T13:13:32.271Z"
+  },
+  "2026-12-20-s-4668-motion-to-concur-in-the-house-": {
+    "summary": "This legislation aims to grant student athletes the right to profit from their name, image, and likeness, and provides protections for fair competition in intercollegiate athletics.",
+    "why_yes": "Voting Yea supports the rights of student athletes to earn money from their own name, image, and likeness, promoting fairness and economic opportunities.",
+    "why_no": "Voting Nay opposes the financial empowerment of student athletes, potentially maintaining the status quo of unequal compensation in intercollegiate athletics.",
+    "trump_signal": "Aligning with this bill supports Trump's stance on promoting fairness and economic opportunities for American athletes.",
+    "tags": [
+      "Student Athletes",
+      "Name, Image, and Likeness Rights",
+      "Fair Competition",
+      "Intercollegiate Athletics"
+    ],
+    "enriched": "2026-12-23T13:13:39.776Z"
+  },
+  "2026-12-20-s-1353-motion-to-concur-in-the-house-": {
+    "summary": "This legislation extends the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "why_yes": "Supporters argue that this bill allows for necessary updates and improvements to the memorial.",
+    "why_no": "Opponents may be concerned about potential changes to the historical integrity of the memorial.",
+    "trump_signal": "Voting Yea aligns with Trump's interest in honoring military veterans and their memorials.",
+    "tags": [
+      "Military",
+      "Memorials",
+      "District of Columbia"
+    ],
+    "enriched": "2026-12-23T13:13:44.748Z"
+  },
+  "2026-12-21-h-r-6504-haiti-economic-lift-program-ex": {
+    "summary": "This legislation extends the Haiti Economic Lift Program, which aims to support economic growth and development in Haiti.",
+    "why_yes": "Voting Yea supports continued economic aid and development for Haiti, which could potentially improve living conditions and reduce poverty.",
+    "why_no": "Voting Nay opposes the extension of economic aid to Haiti, which some may argue could lead to dependency and hinder Haiti's self-sufficiency.",
+    "trump_signal": "Voting Yea aligns with Trump's stance on foreign aid, as he has previously expressed support for providing aid to countries in need.",
+    "tags": [
+      "Foreign Policy",
+      "Haiti",
+      "Economic Aid",
+      "Trump"
+    ],
+    "enriched": "2026-12-23T13:13:51.469Z"
   }
 }
