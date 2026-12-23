@@ -12,7 +12,7 @@
  */
 
 import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'fs';
-import { execSync } from 'child_process';
+import { execSync, execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 
@@ -22,7 +22,21 @@ const META_PATH  = join(__dirname, 'src/data/events_meta.json');
 const STATE_FILE = process.env.STATE_FILE ?? join(__dirname, 'state/.vote_state.json');
 const LOG_FILE   = process.env.LOG_FILE   ?? join(__dirname, 'state/.ingest.log');
 
-// Ollama endpoint — laptop LAN IP. Falls back to localhost if running on dev machine.
+// Primary enricher: personal AGY CLI (never uses corporate AWS Bedrock).
+// Fallback: local Ollama instance if AGY is unavailable (e.g. headless container).
+const AGY_BIN = process.env.AGY_BIN ?? 'agy';
+const ENRICH_SCHEMA = JSON.stringify({
+    type: 'object',
+    properties: {
+        summary:      { type: 'string' },
+        why_yes:      { type: 'string' },
+        why_no:       { type: 'string' },
+        trump_signal: { type: 'string' },
+        tags:         { type: 'array', items: { type: 'string' } },
+    },
+    required: ['summary', 'why_yes', 'why_no', 'trump_signal', 'tags'],
+});
+
 const OLLAMA_HOSTS = [
     'http://192.168.1.47:11434',   // mcirioli laptop LAN
     'http://localhost:11434',       // dev machine fallback
@@ -86,6 +100,36 @@ Respond ONLY with valid JSON and no other text:
 }`;
 }
 
+function hasAgy() {
+    if (process.env.USE_OLLAMA === '1') return false;
+    try {
+        execFileSync(AGY_BIN, ['--version'], { stdio: 'ignore', timeout: 5000 });
+        return true;
+    } catch {
+        return false;
+    }
+}
+
+function callAgy(prompt) {
+    // Strip any corporate AWS/Bedrock env vars to guarantee personal AGY only
+    const env = { ...process.env };
+    delete env.CLAUDE_CODE_USE_BEDROCK;
+    delete env.AWS_REGION;
+    delete env.AWS_DEFAULT_REGION;
+    delete env.AWS_PROFILE;
+    delete env.AWS_ACCESS_KEY_ID;
+    delete env.AWS_SECRET_ACCESS_KEY;
+    delete env.ANTHROPIC_API_KEY;
+    delete env.ANTHROPIC_BASE_URL;
+
+    const stdout = execFileSync(
+        AGY_BIN,
+        ['--print', prompt, '--output-format', 'json', '--json-schema', ENRICH_SCHEMA, '--print-timeout', '120s', '--no-server'],
+        { encoding: 'utf8', timeout: 135000, env, maxBuffer: 4 * 1024 * 1024 }
+    );
+    return stdout;
+}
+
 async function callOllama(ollamaHost, prompt) {
     const res = await fetch(`${ollamaHost}/api/generate`, {
         method: 'POST',
@@ -101,19 +145,30 @@ function parseJSON(raw) {
     const cleaned = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```\s*$/, '').trim();
     const match = cleaned.match(/\{[\s\S]*\}/);
     if (!match) throw new Error('No JSON found in response');
-    return JSON.parse(match[0]);
+    const obj = JSON.parse(match[0]);
+    // Unwrap agy --output-format json wrapper if present
+    if (obj && !obj.summary && typeof obj.result === 'string') return parseJSON(obj.result);
+    if (obj && !obj.summary && obj.structured_output && typeof obj.structured_output === 'object') return obj.structured_output;
+    if (obj && !obj.summary && obj.response && typeof obj.response === 'string') return parseJSON(obj.response);
+    return obj;
 }
 
 // ── Main ──────────────────────────────────────────────────────────────────────
 
 async function main() {
-    // 1. Check if Ollama is reachable
-    const ollamaHost = await findOllama();
-    if (!ollamaHost) {
-        log('Ollama not reachable — skipping enrichment');
-        return;
+    // 1. Prefer AGY CLI (personal account, never Bedrock); fall back to Ollama
+    const useAgy = hasAgy();
+    let ollamaHost = null;
+    if (useAgy) {
+        log(`Using AGY CLI (${AGY_BIN}) for enrichment`);
+    } else {
+        ollamaHost = await findOllama();
+        if (!ollamaHost) {
+            log('Neither AGY nor Ollama reachable — skipping enrichment');
+            return;
+        }
+        log(`Ollama found at ${ollamaHost}`);
     }
-    log(`Ollama found at ${ollamaHost}`);
 
     // 2. Load data
     const actions = JSON.parse(readFileSync(ACTIONS, 'utf8'));
@@ -161,7 +216,8 @@ async function main() {
         log(`Enriching ${i + 1}/${pending.length}: ${ev.eventTitle.slice(0, 60)} (attempt ${attempts})`);
 
         try {
-            const raw    = await callOllama(ollamaHost, buildPrompt(ev, proVoteWord));
+            const prompt = buildPrompt(ev, proVoteWord);
+            const raw    = useAgy ? callAgy(prompt) : await callOllama(ollamaHost, prompt);
             const parsed = parseJSON(raw);
 
             if (!parsed.summary || !parsed.trump_signal || !Array.isArray(parsed.tags)) {

@@ -30,9 +30,16 @@
   * **Senate Roll 339 (2026-12-20):** S. 1353 — Motion to Concur in House Amendment to Second Division Memorial authority extension (R: 45-6, D: 27-18).
   * **House Roll 383 (2026-12-21):** H.R. 6504 — Haiti Economic Lift Program Extension Act concurrence (R: 167-0, D: 15-150, failed 2/3).
 
-### 3. Data Totals & Deployments
+### 3. Full Corpus Re-Enrichment via AGY (No AWS Bedrock)
+* Replaced all local Ollama (`mistral:7b-instruct`) summaries across the entire 313-event corpus using **personal AGY** (8 parallel batches, zero AWS Bedrock usage).
+  * Fixed swapped `why_yes`/`why_no` fields (e.g., `S.J.Res. 37`), removed generic/fabricated `trump_signal` claims (e.g., `H.R. 6504`), identified legislative vehicle swaps (e.g., `S. 1383` → SAVE America Act, `S. 1318` → FISA Section 702), and accurately noted bipartisan vs. partisan votes.
+  * Cleaned 8 orphaned cloture/procedural keys (including stuck `2026-06-11-pn-851-7-motion-to-invoke-cloture-just`).
+  * **Follow-up anomaly noted**: Several earlier 2026 events in `actions.json` (flagged in batches 3–6) are coded `proVote: "Yea"` despite Republican majorities voting Nay and Democratic majorities voting Yea; `trump_signal` accurately flags those discrepancies.
+* Updated `enrich_pending.js` to use `agy --print --output-format json --json-schema ...` by default (explicitly stripping `CLAUDE_CODE_USE_BEDROCK` and `AWS_*` env vars), falling back to Ollama only if `agy` is unavailable or `USE_OLLAMA=1` is set.
+
+### 4. Data Totals & Deployments
 * **Match Rate**: 0 unmatched members across all 16 newly ingested votes.
-* **Enrichment**: All 16 new events enriched via Ollama (`mistral:7b-instruct`, 0 failed). Total entries in `events_meta.json`: 321.
+* **Enrichment**: All 313 active events enriched via AGY (0 missing, 0 failed, 0 orphaned keys). Total entries in `events_meta.json`: 313.
 * **Actions & Rankings**: 94,475 total voting actions across 313 substantive tracked events (111 Senate, 202 House) spanning 541 lawmakers (103 Senate, 438 House).
 * **Build & Deploy**: 895 static pages built cleanly, mirrored to Optiplex (`/export/homeassistant/trumpstoadies/dist/`), pushed to `origin/main` for GitHub Pages deployment.
 
