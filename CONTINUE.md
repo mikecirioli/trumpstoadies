@@ -37,7 +37,15 @@
   * **Follow-up anomaly noted**: Several earlier 2026 events in `actions.json` (flagged in batches 3–6) are coded `proVote: "Yea"` despite Republican majorities voting Nay and Democratic majorities voting Yea; `trump_signal` accurately flags those discrepancies.
 * Updated `enrich_pending.js` to use `agy --print --output-format json --json-schema ...` by default (explicitly stripping `CLAUDE_CODE_USE_BEDROCK` and `AWS_*` env vars), falling back to Ollama only if `agy` is unavailable or `USE_OLLAMA=1` is set.
 
-### 4. Data Totals & Deployments
+### 4. Fixed 23 Inverted `proVote` Alignments
+* Audited and flipped `pro` ↔ `anti` across **23 events (5,450 action rows)** in `src/data/actions.json` that had been ingested with default `proVote: "Yea"` despite Republican majorities voting Nay and Democratic majorities voting Yea (0 remaining anomalies across all 313 events):
+  * Iran War Powers resolutions (`S.J.Res. 185`, `H.Con.Res. 86` House & Senate, `S.J.Res. 172`, `S.J.Res. 180`, `H.Con.Res. 89`, `S.J.Res. 181`, `H.Con.Res. 93`).
+  * CRA disapprovals of Trump-era rules (`S.J.Res. 188`, `S.J.Res. 190`, `S.J.Res. 198`, `S.J.Res. 199`, `S.J.Res. 187`).
+  * Emergency tariff & foreign-policy resolutions (`H.J.Res. 72`, `H.R. 2913`, `H.Res. 518`, `S.Res. 616`, `S.Res. 932`, `S.Amdt. 6715`).
+  * Domestic partisan votes (`H.R. 1834`, `H.R. 5408`, `H.Res. 1140`, `H.R. 9237`).
+* Cleaned all 23 `trump_signal` strings in `src/data/events_meta.json` and recalculated `src/data/rankings.json`.
+
+### 5. Data Totals & Deployments
 * **Match Rate**: 0 unmatched members across all 16 newly ingested votes.
 * **Enrichment**: All 313 active events enriched via AGY (0 missing, 0 failed, 0 orphaned keys). Total entries in `events_meta.json`: 313.
 * **Actions & Rankings**: 94,475 total voting actions across 313 substantive tracked events (111 Senate, 202 House) spanning 541 lawmakers (103 Senate, 438 House).

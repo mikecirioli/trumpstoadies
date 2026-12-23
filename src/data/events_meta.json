@@ -1071,7 +1071,7 @@
     "summary": "The Breaking the Gridlock Act is a multi-provision House legislative package whose headline policy extends enhanced Affordable Care Act premium tax credits to prevent sharp health insurance rate increases. It also bundles narrower items including data-broker restrictions involving foreign adversaries, wildfire cost-sharing reforms, U.S.-made federal flag mandates, and a congressional time capsule.",
     "why_yes": "Supporters argue extending enhanced ACA subsidies keeps health coverage affordable for millions of Americans while advancing several bipartisan privacy, wildfire, and veteran-focused provisions.",
     "why_no": "Opponents argue extending the temporary subsidies adds substantially to the federal deficit and locks in pandemic-era ACA expansions without structural cost or eligibility reforms.",
-    "trump_signal": "Although coded Yea in this dataset, House Republicans overwhelmingly opposed the bill (17–196) while Democrats unanimously backed it (213–0), reflecting GOP and administration resistance to extending enhanced ACA subsidies without reforms.",
+    "trump_signal": "Voting Nay aligns with House Republicans (196 Nay, 17 Yea) and the administration in opposing the extension of enhanced ACA subsidies without reforms, while Democrats unanimously voted Yea (213–0).",
     "tags": [
       "Health Care",
       "ACA",
@@ -1227,7 +1227,7 @@
     "summary": "This privileged joint resolution terminates the national emergency President Trump declared on February 1, 2025, under Executive Order 14193 citing fentanyl trafficking and border security to impose sweeping tariffs on Canadian imports. Passing the House 219–211 marked a rare bipartisan rebuke of the administration's use of emergency powers to levy duties on a close trading partner.",
     "why_yes": "Supporters argued tariffs on Canada raise costs for American families and manufacturers, trigger retaliatory duties, and improperly stretch emergency-powers statutes to bypass Congress on trade.",
     "why_no": "Opponents argued ending the emergency removes leverage used to press Canada on border security and illicit fentanyl while undermining presidential authority over national security trade actions.",
-    "trump_signal": "Although coded Yea in this dataset, voting Yea directly opposed President Trump's emergency tariffs on Canada; 210 Republicans voted Nay to defend his action while 6 Republicans joined 213 Democrats in voting Yea.",
+    "trump_signal": "Voting Nay aligns with President Trump by defending his emergency tariffs on Canada (210 Republicans voted Nay), while 6 Republicans joined 213 Democrats in voting Yea to end them.",
     "tags": [
       "Trade",
       "Tariffs",
@@ -1575,7 +1575,7 @@
     "summary": "This Senate vote was on a motion to discharge S.J.Res. 185, a bipartisan War Powers resolution directing the President to remove U.S. Armed Forces from unauthorized hostilities within or against Iran. The measure includes exceptions permitting defensive actions to protect U.S. personnel and regional facilities from imminent attack.",
     "why_yes": "Supporters argued Congress must reassert its constitutional authority over war and peace and halt unauthorized military hostilities against Iran.",
     "why_no": "Opponents contended the resolution would undermine military operations, weaken deterrence against Iran, and improperly restrict the President's commander-in-chief authority.",
-    "trump_signal": "Although this dataset record lists Yea as proVote, voting Yea actually went against President Trump's Iran military operations: Democrats voted 44-1 Yea while Republicans voted 4-45 Nay.",
+    "trump_signal": "Voting Nay aligns with President Trump by preserving executive military authority regarding Iran; Republicans voted 45–4 Nay while Democrats voted 44–1 Yea.",
     "tags": [
       "Foreign Policy",
       "War Powers",
@@ -1683,7 +1683,7 @@
     "summary": "H.Con.Res. 86 invokes Section 5(c) of the War Powers Resolution to direct the President to remove U.S. Armed Forces from hostilities against Iran unless Congress declares war or passes an authorization for use of force. It carves out exceptions for defending against imminent attacks on the U.S., its allies, or partners.",
     "why_yes": "Supporters argued Congress must enforce the War Powers Resolution and prohibit prolonged unauthorized military conflict with Iran.",
     "why_no": "Opponents argued the concurrent resolution would constrain U.S. military deterrence and self-defense operations against Iranian threats and lacks the force of law.",
-    "trump_signal": "Although this dataset record lists Yea as proVote, voting Yea directly opposed President Trump's Iran military operations: Democrats voted 210-0 Yea while Republicans voted 4-207 Nay.",
+    "trump_signal": "Voting Nay aligns with President Trump by opposing congressional limits on Iran military operations; Republicans voted 207–4 Nay while Democrats voted 210–0 Yea.",
     "tags": [
       "Foreign Policy",
       "War Powers",
@@ -1767,7 +1767,7 @@
     "summary": "This Senate vote was a motion to proceed to S.J.Res. 188, a Congressional Review Act resolution seeking to overturn the EPA's final repeal of National Emission Standards for Hazardous Air Pollutants for coal- and oil-fired electric utility steam generating units. Disapproval under the CRA would reinstate the stricter air-toxics standards.",
     "why_yes": "Supporters argued repealing mercury and air-toxics limits exposes communities to dangerous pollution and increases public health risks.",
     "why_no": "Opponents supported the Trump EPA's repeal, arguing the stricter rules imposed heavy compliance costs on coal and oil power plants and threatened grid reliability.",
-    "trump_signal": "Although this dataset record lists Yea as proVote, voting Yea opposed the Trump EPA's deregulation rule: Republicans voted 0-52 Nay while Democrats voted 44-0 Yea.",
+    "trump_signal": "Voting Nay aligns with the Trump administration by defending its EPA deregulation rule against congressional disapproval; Republicans voted 52–0 Nay while Democrats voted 44–0 Yea.",
     "tags": [
       "Environment",
       "EPA",
@@ -1791,7 +1791,7 @@
     "summary": "The Ukraine Support Act imposes stringent sanctions and 500% tariffs on Russian imports, taxes earnings from frozen Russian and Belarusian sovereign assets, and extends Lend-Lease military aid authority through 2028. It also creates a Ukraine Reconstruction Trust Fund, war-risk insurance initiative, and special coordinator for rebuilding Ukraine.",
     "why_yes": "Supporters argue strong sanctions, tariffs, and renewed military and economic aid are essential to deter Russian aggression and support Ukraine's sovereignty and recovery.",
     "why_no": "Opponents object to open-ended commitments to Ukraine and argue sweeping statutory sanctions and tariffs tie the President's hands in peace negotiations.",
-    "trump_signal": "Although this dataset record lists Yea as proVote, voting Yea was driven by Democrats (206-1) and a small group of Republicans (19-193), largely opposing the Republican majority's approach to Ukraine aid.",
+    "trump_signal": "Voting Nay aligns with the House Republican majority (193–19 Nay) in opposing the Democratic-backed Ukraine aid package (206–1 Yea).",
     "tags": [
       "Foreign Policy",
       "Ukraine",
@@ -1827,7 +1827,7 @@
     "summary": "H.Res. 518 is a House rule establishing floor debate procedures for considering H.R. 2913, the Ukraine Support Act. Brought up via a discharge petition, adopting the rule unlocked a final House vote on the Ukraine aid and Russia sanctions package.",
     "why_yes": "Supporters backed the rule so the full House could debate and vote on sanctions against Russia and renewed support for Ukraine.",
     "why_no": "Opponents sought to block consideration of the Ukraine aid package outside normal House leadership scheduling and committee processes.",
-    "trump_signal": "Although this dataset record lists Yea as proVote, voting Yea bypassed Republican leadership: Democrats voted 208-0 Yea while Republicans voted 7-203 Nay.",
+    "trump_signal": "Voting Nay aligns with House Republican leadership against bypassing floor control to bring up Ukraine aid (H.R. 2913); Republicans voted 203–7 Nay while Democrats voted 208–0 Yea.",
     "tags": [
       "House Rules",
       "Ukraine",
@@ -1887,7 +1887,7 @@
     "summary": "The Faster Labor Contracts Act amends the National Labor Relations Act to require bargaining within 10 days of a union's request, set a 90-day negotiation window, and trigger mandatory federal mediation if talks stall. If no deal is reached, a three-person arbitration panel imposes a binding two-year initial contract.",
     "why_yes": "Supporters argue strict timelines and binding arbitration stop employers from stalling first-contract talks for over a year after workers vote to unionize.",
     "why_no": "Opponents argue government-mandated arbitration strips both employers and workers of voluntary bargaining rights and lets unelected arbitrators dictate business terms.",
-    "trump_signal": "Although this dataset record lists Yea as proVote, voting Yea was driven by Democrats (209-0) and a minority of Republicans (20-192), against opposition from most Republicans and major business groups.",
+    "trump_signal": "Voting Nay aligns with the House Republican majority (192–20 Nay) and major business groups opposing mandatory labor-contract arbitration, while Democrats voted 209–0 Yea.",
     "tags": [
       "Labor Policy",
       "Unions",
@@ -1899,7 +1899,7 @@
     "summary": "H.Res. 1140 is a House rule setting floor debate procedures for considering H.R. 5408, the Faster Labor Contracts Act. Adopting the rule enabled the House to move directly to debate and a final vote on the first-contract arbitration bill.",
     "why_yes": "Supporters backed the rule to bring the bipartisan-sponsored union bargaining bill to the House floor for a vote.",
     "why_no": "Opponents voted against advancing a measure strongly opposed by business groups and most Republicans outside standard leadership scheduling.",
-    "trump_signal": "Although this dataset record lists Yea as proVote, voting Yea was backed unanimously by Democrats (209-0) with limited Republican crossover (11-200).",
+    "trump_signal": "Voting Nay aligns with House Republican leadership (200–11 Nay) against advancing the rule for the Democratic-backed Faster Labor Contracts Act (209–0 Yea).",
     "tags": [
       "House Rules",
       "Labor Policy",
@@ -2031,7 +2031,7 @@
     "summary": "This Senate vote was on a motion to discharge S.J.Res. 172 from committee, a War Powers joint resolution directing the removal of U.S. Armed Forces from hostilities within or against Iran that have not been authorized by Congress. Discharging the resolution would bring it to the Senate floor for debate and a vote.",
     "why_yes": "Supporters argue the Constitution requires congressional authorization before committing U.S. military forces to sustained hostilities against Iran and that Congress must reassert its war powers.",
     "why_no": "Opponents argue that pulling U.S. forces out mid-conflict would tie the President's hands as Commander in Chief, weaken deterrence against Iran, and embolden regional adversaries.",
-    "trump_signal": "Despite the dataset's default 'Yea' marker, voting Nay aligns with President Trump's military authority and opposition to congressional War Powers restrictions, matching the 46-4 Republican majority vote against discharge while Democrats voted 42-1 in favor.",
+    "trump_signal": "Voting Nay aligns with President Trump's military authority and opposition to congressional War Powers restrictions, matching the 46–4 Republican majority vote against discharge while Democrats voted 42–1 Yea.",
     "tags": [
       "Foreign Policy",
       "War Powers",
@@ -2043,7 +2043,7 @@
     "summary": "This Senate vote was on a motion to proceed to S.J.Res. 190, a Congressional Review Act disapproval resolution aimed at overturning a Justice Department rule revising appellate procedures for the Board of Immigration Appeals. The targeted rule shortens appeal filing deadlines from 30 days to 10 days and expands the board's authority to summarily dismiss appeals.",
     "why_yes": "Supporters argue the rule undermines due process and makes it unfairly difficult for asylum seekers and immigrants to pursue legitimate appeals.",
     "why_no": "Opponents defend the rule as a necessary administrative reform to clear severe immigration court backlogs, deter frivolous appeals, and speed up case resolution.",
-    "trump_signal": "Despite the dataset's default 'Yea' marker, voting Nay aligns with the Trump administration's effort to preserve its stricter immigration appeals rule, with Republicans voting 47-2 against proceeding while Democrats voted 43-0 in favor.",
+    "trump_signal": "Voting Nay aligns with the Trump administration's effort to preserve its stricter immigration appeals rule, with Republicans voting 47–2 Nay while Democrats voted 43–0 Yea.",
     "tags": [
       "Immigration",
       "Regulatory Review",
@@ -2067,7 +2067,7 @@
     "summary": "This Senate vote was on a motion to discharge S.Res. 616, a privileged resolution under section 502B(c) of the Foreign Assistance Act of 1961 requesting a State Department report on Honduras's human rights practices. Such requests are used by Congress to trigger oversight reviews of whether U.S. security assistance should continue to a foreign government.",
     "why_yes": "Supporters say Congress needs an official, updated assessment of human rights conditions in Honduras to conduct meaningful oversight of U.S. foreign aid.",
     "why_no": "Opponents argue the discharge motion adds unnecessary friction to bilateral relations with Honduras and duplicates existing diplomatic reporting.",
-    "trump_signal": "Despite the dataset's default 'Yea' marker, voting Nay aligns with the Trump administration's resistance to congressional human-rights reporting mandates on foreign partners, matching the 49-2 Republican majority vote against discharge while Democrats voted 40-0 in favor.",
+    "trump_signal": "Voting Nay aligns with the Trump administration's resistance to congressional human-rights reporting mandates on foreign partners, matching the 49–2 Republican majority vote against discharge while Democrats voted 40–0 Yea.",
     "tags": [
       "Foreign Policy",
       "Human Rights",
@@ -2115,7 +2115,7 @@
     "summary": "H.Con.Res. 86 is a concurrent resolution introduced under section 5(c) of the War Powers Resolution directing the President to remove U.S. Armed Forces from hostilities with Iran. Unlike a joint resolution, a concurrent resolution does not require the President's signature, though it serves as a formal congressional directive and rebuke of unauthorized military action.",
     "why_yes": "Supporters argue Congress must enforce the War Powers Resolution and prevent escalation into a broader conflict with Iran without explicit legislative approval.",
     "why_no": "Opponents argue that mandating a withdrawal undermines the President's constitutional authority as Commander in Chief and weakens U.S. leverage and deterrence against Iran.",
-    "trump_signal": "Despite the dataset's default 'Yea' marker, voting Nay aligns with President Trump's opposition to congressional limits on his military actions toward Iran, reflecting the 46-4 Republican majority vote against while Democrats voted 44-1 in favor.",
+    "trump_signal": "Voting Nay aligns with President Trump's opposition to congressional limits on military actions toward Iran, reflecting the 46–4 Republican majority vote Nay while Democrats voted 44–1 Yea.",
     "tags": [
       "Foreign Policy",
       "War Powers",
@@ -2283,7 +2283,7 @@
     "summary": "This July 16, 2026 House roll call was a party-line vote on H.R. 9237, the Take Care of America's Veterans Act, an omnibus veterans package incorporating Major Richard Star Act concurrent-receipt provisions along with VA healthcare, caregiver, suicide prevention, and benefit reforms. (An amended bipartisan version of the bill later passed the House 372-51 in December 2026.)",
     "why_yes": "Supporters voting Yea backed the Democratic position on this vote to advance stronger veterans' benefit protections or proposed changes to the package.",
     "why_no": "Opponents voting Nay sided with the House Republican majority's procedural opposition to the motion or amendment vote on the floor that day.",
-    "trump_signal": "Despite the dataset's default 'Yea' marker, voting Nay aligned with the House Republican majority on this July 16 floor vote, with Republicans voting 209-3 against while all 206 voting Democrats supported it.",
+    "trump_signal": "Voting Nay aligns with the House Republican majority on this July 16 floor vote (209–3 Nay), while all 206 voting Democrats voted Yea.",
     "tags": [
       "Veterans",
       "Healthcare",
@@ -2295,7 +2295,7 @@
     "summary": "This Senate vote was on a motion to proceed to S.J.Res. 198, a Congressional Review Act disapproval resolution targeting a Centers for Medicare & Medicaid Services (CMS) rule establishing the Wasteful and Inappropriate Services Reduction (WISeR) Model. The six-state pilot uses prior authorization—assisted by third-party contractors and AI tools—for select Traditional Medicare services deemed vulnerable to waste or improper billing.",
     "why_yes": "Supporters argue introducing private-style prior authorization and AI-driven reviews into Traditional Medicare delays patient care and burdens physicians.",
     "why_no": "Opponents defend the pilot model as a targeted tool to curb billions of dollars in Medicare fraud, waste, and inappropriate procedures without cutting core benefits.",
-    "trump_signal": "Despite the dataset's default 'Yea' marker, voting Nay aligns with the Trump administration's defense of its CMS anti-waste pilot, with Republicans voting 48-0 against proceeding while Democrats voted 44-0 in favor.",
+    "trump_signal": "Voting Nay aligns with the Trump administration's defense of its CMS anti-waste pilot, with Republicans voting 48–0 Nay while Democrats voted 44–0 Yea.",
     "tags": [
       "Healthcare",
       "Medicare",
@@ -2475,7 +2475,7 @@
     "summary": "This House concurrent resolution invokes Section 5(c) of the War Powers Resolution to direct the President to remove U.S. Armed Forces from hostilities with Iran. It seeks to reassert congressional authority over decisions involving military conflict with Iran.",
     "why_yes": "Supporters argue the Constitution reserves the power to declare war for Congress and that U.S. military involvement against Iran must end without explicit congressional authorization.",
     "why_no": "Opponents argue the resolution unduly restricts the President's constitutional authority as Commander in Chief to deter threats and respond to attacks involving Iran.",
-    "trump_signal": "Voting Nay—not Yea—aligns with the Trump administration and House Republicans (206 Nay, 4 Yea), whereas Democrats unanimously voted Yea (209–0) to limit presidential military action.",
+    "trump_signal": "Voting Nay aligns with the Trump administration and House Republicans (206–4 Nay), whereas Democrats unanimously voted Yea (209–0) to limit presidential military action.",
     "tags": [
       "War Powers",
       "Iran",
@@ -2499,7 +2499,7 @@
     "summary": "This Senate motion to discharge seeks to pull S.J.Res. 180 out of committee for a floor vote. The underlying joint resolution would direct the removal of U.S. Armed Forces from unauthorized hostilities within or against the Islamic Republic of Iran.",
     "why_yes": "Supporters argue the full Senate should vote on enforcing the War Powers Resolution and ending unauthorized military hostilities with Iran.",
     "why_no": "Opponents contend the motion would undermine U.S. deterrence and improperly curtail the President's authority to conduct defensive or strategic military operations against Iran.",
-    "trump_signal": "Voting Nay—not Yea—aligns with the Trump administration and Senate Republicans (46 Nay, 1 Yea), while nearly all Democrats (44–1) voted Yea to force a floor debate.",
+    "trump_signal": "Voting Nay aligns with the Trump administration and Senate Republicans (46–1 Nay), while nearly all Democrats (44–1 Yea) voted to force a floor debate.",
     "tags": [
       "War Powers",
       "Iran",
@@ -2547,7 +2547,7 @@
     "summary": "This Senate motion to discharge attempts to bring S.J.Res. 181 directly to the floor from committee. The underlying joint resolution would direct the removal of U.S. Armed Forces from unauthorized hostilities within or against the Islamic Republic of Iran.",
     "why_yes": "Supporters say Congress must fulfill its constitutional war-powers role and require a formal vote before continuing military hostilities with Iran.",
     "why_no": "Opponents argue restricting ongoing operations weakens deterrence against Iran and ties the Commander in Chief's hands during a sensitive security crisis.",
-    "trump_signal": "Voting Nay—not Yea—aligns with the Trump administration and Senate Republicans (47 Nay, 3 Yea), whereas nearly all Democrats (44–1) voted Yea to discharge the resolution.",
+    "trump_signal": "Voting Nay aligns with the Trump administration and Senate Republicans (47–3 Nay), whereas nearly all Democrats (44–1 Yea) voted to discharge the resolution.",
     "tags": [
       "War Powers",
       "Iran",
@@ -2559,7 +2559,7 @@
     "summary": "This Senate motion to proceed seeks to take up S.J.Res. 199, a Congressional Review Act disapproval resolution targeting a Department of Health and Human Services rule titled \"Restoring Flexibility in the Child Care and Development Fund (CCDF).\" If enacted, the resolution would nullify that agency rule and bar a substantially similar one without congressional authorization.",
     "why_yes": "Supporters argue overturning the HHS rule protects child-care standards, federal oversight, and stability for working families who rely on CCDF subsidies.",
     "why_no": "Opponents defend the rule as giving states greater flexibility to manage child-care funds efficiently and reduce federal regulatory burdens.",
-    "trump_signal": "Voting Nay—not Yea—aligns with the Trump administration's HHS rule; the vote was strictly party-line, with all 50 voting Republicans opposing the disapproval resolution and all 45 voting Democrats supporting it.",
+    "trump_signal": "Voting Nay aligns with the Trump administration's HHS rule; all 50 voting Republicans opposed the disapproval resolution and all 45 voting Democrats supported it.",
     "tags": [
       "Child Care",
       "Regulations",
@@ -2607,7 +2607,7 @@
     "summary": "This Senate motion to proceed seeks to consider S.J.Res. 187, a Congressional Review Act resolution disapproving an EPA rule that modified the start date for PFAS chemical reporting and recordkeeping under TSCA Section 8(a)(7). Passing the resolution would strike down the EPA's delay rule.",
     "why_yes": "Supporters argue Congress should keep the original PFAS reporting timeline in place so regulators and the public receive timely data on 'forever chemicals.'",
     "why_no": "Opponents contend the EPA's adjusted timeline provides necessary compliance clarity and avoids imposing unworkable reporting deadlines on businesses.",
-    "trump_signal": "Voting Nay—not Yea—aligns with the Trump administration's EPA rule; nearly all Republicans voted Nay (48 Nay, 1 Yea) while Democrats unanimously voted Yea (45–0).",
+    "trump_signal": "Voting Nay aligns with the Trump administration's EPA rule; nearly all Republicans voted Nay (48–1) while Democrats unanimously voted Yea (45–0).",
     "tags": [
       "Environment",
       "EPA",
@@ -2619,7 +2619,7 @@
     "summary": "This vote is on Senator Rand Paul's amendment (S.Amdt. 6715) to strike a legislative provision imposing duties on countries that purchase Russian-origin crude oil or natural gas or facilitate sanctions evasion. Removing the language would eliminate those secondary-tariff authorities from the underlying bill.",
     "why_yes": "Supporters of the amendment argue broad secondary tariffs risk driving up global energy costs, harming U.S. consumers, and straining relations with trading partners.",
     "why_no": "Opponents argue retaining the duties increases economic pressure on Russia and deters third countries from helping Moscow evade energy sanctions.",
-    "trump_signal": "Voting Nay—not Yea—matched the overwhelming Senate Republican majority (46 Nay, 2 Yea) favoring leverage against buyers of Russian energy, while Democrats split (29 Yea, 15 Nay).",
+    "trump_signal": "Voting Nay matches the overwhelming Senate Republican majority (46–2 Nay) favoring tariff leverage against buyers of Russian energy, while Democrats split (29 Yea, 15 Nay).",
     "tags": [
       "Russia",
       "Sanctions",
@@ -2811,7 +2811,7 @@
     "summary": "This House concurrent resolution invokes Section 5(c) of the War Powers Resolution to direct the President to remove U.S. Armed Forces from hostilities with Iran. It represents another House effort to force a withdrawal absent explicit congressional war authorization.",
     "why_yes": "Supporters argue only Congress can authorize sustained military hostilities and that U.S. forces must be withdrawn unless lawmakers formally approve further action.",
     "why_no": "Opponents argue the measure weakens deterrence against Iran and encroaches on the President's constitutional authority as Commander in Chief.",
-    "trump_signal": "Voting Nay—not Yea—aligns with the Trump administration and House Republicans (202 Nay, 7 Yea), while Democrats unanimously voted Yea (210–0) to curb military action.",
+    "trump_signal": "Voting Nay aligns with the Trump administration and House Republicans (202–7 Nay), while Democrats unanimously voted Yea (210–0) to curb military action.",
     "tags": [
       "War Powers",
       "Iran",
@@ -3363,7 +3363,7 @@
     "summary": "This motion seeks to discharge S.Res. 932 from committee so the Senate can consider a privileged resolution requesting State Department information on Venezuela's human rights practices under section 502B(c) of the Foreign Assistance Act of 1961. If adopted, it would bypass the Senate Foreign Relations Committee and compel formal reporting on whether U.S. security assistance or foreign policy toward Venezuela aligns with statutory human rights standards.",
     "why_yes": "Supporters argue that discharging the resolution ensures timely congressional oversight and transparency into human rights conditions in Venezuela under an established statutory reporting mechanism.",
     "why_no": "Opponents argue that forcing a floor vote bypasses regular committee review and could interfere with sensitive administration diplomacy and security policy toward Venezuela.",
-    "trump_signal": "Although the tracked pro-administration vote is recorded as Yea, Senate Republicans overwhelmingly voted Nay (49-1) while Democrats overwhelmingly voted Yea (43-1), signaling party-line opposition to compelling a statutory human rights report from the Trump administration on Venezuela.",
+    "trump_signal": "Voting Nay aligns with the Trump administration and Senate Republicans (49–1 Nay) in opposing compelling a statutory human-rights report on Venezuela, while Democrats voted 43–1 Yea.",
     "tags": [
       "Foreign Policy",
       "Venezuela",
