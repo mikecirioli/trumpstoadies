@@ -3868,5 +3868,153 @@
       "Congressional Vote"
     ],
     "enriched": "2026-12-18T22:36:07.053Z"
+  },
+  "2026-12-18-pn-1429-7-confirmation-eric-james-hamil": {
+    "summary": "This legislation is a confirmation vote for Eric James Hamilton to become a United States District Judge for the District of Nebraska.",
+    "why_yes": "Voting Yea supports the nomination and appointment of a judge to serve in the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Eric James Hamilton as a judge in the District of Nebraska.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial nominations",
+      "Trump agenda",
+      "conservative judges"
+    ],
+    "enriched": "2026-12-23T13:08:00.978Z"
+  },
+  "2026-12-18-pn-1429-1-confirmation-philip-lawrence-": {
+    "summary": "This legislation is a confirmation vote for Philip Lawrence Aubart to become a United States District Judge for the Middle District of North Carolina.",
+    "why_yes": "Voting Yea supports the nomination and appointment of a judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Philip Lawrence Aubart as a judge in the Middle District of North Carolina.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial_nomination",
+      "courts",
+      "Trump_agenda"
+    ],
+    "enriched": "2026-12-23T13:08:06.653Z"
+  },
+  "2026-12-18-pn-1272-6-confirmation-bradford-j-kell": {
+    "summary": "This legislation is a confirmation vote for Bradford J. Kelley to become a United States District Judge for the Eastern District of Louisiana.",
+    "why_yes": "Voting Yea supports the nomination and appointment of a judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Bradford J. Kelley as a judge in the Eastern District of Louisiana.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial nominations",
+      "courts",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-23T13:08:12.296Z"
+  },
+  "2026-12-19-pn-1505-3-confirmation-james-p-sulliva": {
+    "summary": "This legislation is a confirmation vote for James P. Sullivan to become a United States District Judge for the Western District of Texas.",
+    "why_yes": "Voting Yea supports the confirmation of a new judge to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of James P. Sullivan as a judge in the Western District of Texas.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial_nominations",
+      "courts",
+      "Trump_agenda"
+    ],
+    "enriched": "2026-12-23T13:08:17.909Z"
+  },
+  "2026-12-19-pn-1429-8-confirmation-brian-s-meyers": {
+    "summary": "This legislation is a confirmation vote for Brian S. Meyers to become a United States District Judge for the Eastern District of North Carolina.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, potentially bringing a new perspective to the federal court system.",
+    "why_no": "Voting Nay opposes the confirmation of Brian S. Meyers as a judge, potentially delaying or preventing his appointment to the Eastern District of North Carolina.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to the federal court system.",
+    "tags": [
+      "judicial nomination",
+      "eastern district of north carolina",
+      "trump agenda"
+    ],
+    "enriched": "2026-12-23T13:08:24.282Z"
+  },
+  "2026-12-20-pn-1425-confirmation-christopher-mufa": {
+    "summary": "This legislation is a confirmation vote for Christopher Mufarrige to serve as a Federal Trade Commissioner for a term of seven years starting from September 26, 2026.",
+    "why_yes": "Voting Yea supports the appointment of a new commissioner to the Federal Trade Commission, which enforces antitrust and consumer protection laws.",
+    "why_no": "Voting Nay opposes the confirmation of Christopher Mufarrige as a Federal Trade Commissioner, potentially delaying the appointment of a new commissioner.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda as the nominee, Christopher Mufarrige, was nominated by the current administration.",
+    "tags": [
+      "nomination",
+      "Federal Trade Commission",
+      "Trump Administration"
+    ],
+    "enriched": "2026-12-23T13:08:31.275Z"
+  },
+  "2026-12-20-pn-1427-confirmation-gary-lawkowski-": {
+    "summary": "This legislation is a confirmation vote for Gary Lawkowski to be the General Counsel of the Office of the Director of National Intelligence.",
+    "why_yes": "Voting Yea supports the appointment of a new General Counsel for the Office of the Director of National Intelligence.",
+    "why_no": "Voting Nay opposes the confirmation of Gary Lawkowski as the General Counsel of the Office of the Director of National Intelligence.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda as it supports the appointment of a key official in the intelligence community.",
+    "tags": [
+      "nomination",
+      "intelligence",
+      "confirmation",
+      "Trump"
+    ],
+    "enriched": "2026-12-23T13:08:37.262Z"
+  },
+  "2026-12-20-pn-1479-9-confirmation-peter-a-feldman": {
+    "summary": "This legislation is a vote on the nomination of Peter A. Feldman to serve as a Commissioner of the Consumer Product Safety Commission for a term of seven years, starting from October 27, 2026.",
+    "why_yes": "Voting Yea supports the nomination of Peter A. Feldman, potentially bringing in new leadership and expertise to the Consumer Product Safety Commission.",
+    "why_no": "Voting Nay opposes the nomination of Peter A. Feldman, potentially blocking his appointment to the Consumer Product Safety Commission.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda as it supports the appointment of a nominee to a federal commission.",
+    "tags": [
+      "nomination",
+      "consumer products",
+      "safety commission",
+      "Trump agenda"
+    ],
+    "enriched": "2026-12-23T13:08:44.622Z"
+  },
+  "2026-12-20-pn-1022-24-confirmation-nathaniel-morris": {
+    "summary": "This legislation is a confirmation vote for Nathaniel Morris to be the Ambassador to the Republic of Colombia.",
+    "why_yes": "Voting Yea supports the nomination of a potential ambassador, furthering diplomatic relations between the U.S. and Colombia.",
+    "why_no": "Voting Nay opposes the nomination of Nathaniel Morris as Ambassador to Colombia, potentially disrupting diplomatic relations.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda by supporting his administration's nominee for ambassadorial positions.",
+    "tags": [
+      "nominations",
+      "diplomacy",
+      "Trump_agenda"
+    ],
+    "enriched": "2026-12-23T13:08:50.556Z"
+  },
+  "2026-12-20-pn-1429-2-confirmation-gregory-todd-but": {
+    "summary": "This legislation is a vote on the confirmation of Gregory Todd Butler as a United States Circuit Judge for the Fifth Circuit.",
+    "why_yes": "Voting Yea supports the confirmation of a judicial nominee, potentially aligning with the administration's judicial appointments strategy.",
+    "why_no": "Voting Nay opposes the confirmation of a judicial nominee, potentially reflecting concerns about the nominee's qualifications or judicial philosophy.",
+    "trump_signal": "Voting Yea aligns with Trump's agenda of appointing conservative judges to federal courts.",
+    "tags": [
+      "judicial nomination",
+      "fifth circuit",
+      "trump agenda"
+    ],
+    "enriched": "2026-12-23T13:08:56.801Z"
+  },
+  "2026-12-21-s-2440-to-direct-the-secretary-of-agr": {
+    "summary": "This legislation directs the Secretary of Agriculture to transfer certain National Forest System land in Franklin County, Mississippi for other purposes.",
+    "why_yes": "Supporters may argue that this bill could lead to economic development or other beneficial uses for the land.",
+    "why_no": "Opponents may argue that selling or transferring public land could negatively impact the environment, wildlife, or recreational opportunities.",
+    "trump_signal": "Voting Yea could align with Trump's agenda of promoting economic development and reducing government control over land.",
+    "tags": [
+      "Land Transfer",
+      "National Forest",
+      "Economic Development",
+      "Mississippi"
+    ],
+    "enriched": "2026-12-23T13:09:02.689Z"
+  },
+  "2026-12-21-s-6088-export-controls-modernization-": {
+    "summary": "This legislation, S.6088, aims to modernize export controls to enhance national security, promote economic growth, and strengthen U.S. competitiveness in the global market.",
+    "why_yes": "Voting Yea supports strengthening export controls to prevent sensitive technology from falling into the wrong hands, aligning with national security interests.",
+    "why_no": "Voting Nay could be seen as opposing efforts to modernize export controls, potentially weakening U.S. competitiveness and national security.",
+    "trump_signal": "Voting Yea supports Trump's agenda of promoting American competitiveness and strengthening national security.",
+    "tags": [
+      "Export Controls",
+      "National Security",
+      "Economic Growth",
+      "Competitiveness"
+    ],
+    "enriched": "2026-12-23T13:09:09.578Z"
   }
 }

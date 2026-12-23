@@ -1,5 +1,33 @@
 # CONTINUE.md - Trump's Toadies Project
 
+## December 23, 2026 Floor Vote Ingestion & Rankings Update
+
+### 1. New Votes Ingested (Dec 18 – Dec 21, 2026)
+* **Senate (10 substantive votes ingested, Rolls 321–338)**:
+  * **Judicial Confirmations**:
+    * Roll 321 (2026-12-18): PN 1429-7 — Eric James Hamilton (U.S. District Judge, D. Neb.; R: 49-0, D: 0-44).
+    * Roll 323 (2026-12-18): PN 1429-1 — Philip Lawrence Aubart (U.S. District Judge, M.D.N.C.; R: 50-0, D: 0-38).
+    * Roll 325 (2026-12-18): PN 1272-6 — Bradford J. Kelley (U.S. District Judge, E.D. La.; R: 49-0, D: 0-43).
+    * Roll 329 (2026-12-19): PN 1505-3 — James P. Sullivan (U.S. District Judge, W.D. Tex.; R: 51-0, D: 0-44).
+    * Roll 330 (2026-12-19): PN 1429-8 — Brian S. Meyers (U.S. District Judge, E.D.N.C.; R: 51-0, D: 0-45).
+    * Roll 338 (2026-12-20): PN 1429-2 — Gregory Todd Butler (U.S. Circuit Judge, 5th Cir.; R: 51-0, D: 0-45).
+  * **Executive & Diplomatic Nominations**:
+    * Roll 334 (2026-12-20): PN 1425 — Christopher Mufarrige (FTC Commissioner; R: 47-4, D: 0-45).
+    * Roll 335 (2026-12-20): PN 1427 — Gary Lawkowski (General Counsel, ODNI; R: 51-0, D: 0-45).
+    * Roll 336 (2026-12-20): PN 1479-9 — Peter A. Feldman (CPSC Commissioner; R: 51-0, D: 0-45).
+    * Roll 337 (2026-12-20): PN 1022-24 — Nathaniel Morris (Ambassador to Colombia; R: 44-7, D: 0-45).
+* **House of Representatives (2 substantive votes ingested, Rolls 381–382)**:
+  * Roll 381 (2026-12-21): S. 2440 — Directing the Secretary of Agriculture to convey certain National Forest System land in Franklin County, MS (R: 159-9, D: 0-164).
+  * Roll 382 (2026-12-21): S. 6088 — Export Controls Modernization Act (bipartisan neutral; R: 166-0, D: 165-0).
+
+### 2. Data Totals & Deployments
+* **Match Rate**: 0 unmatched members across all 12 newly ingested votes.
+* **Enrichment**: All 12 new events enriched via Ollama (`mistral:7b-instruct`, 12 succeeded, 0 failed). Total entries in `events_meta.json`: 317.
+* **Actions & Rankings**: 93,850 total voting actions across 309 substantive tracked events (108 Senate, 201 House) spanning 541 lawmakers (103 Senate, 438 House).
+* **Build & Deploy**: 891 static pages built cleanly, mirrored to Optiplex (`/export/homeassistant/trumpstoadies/dist/`), pushed to `origin/main` for GitHub Pages deployment.
+
+---
+
 ## December 18, 2026 Late-December Vote Ingestion, SEO & Sitemaps
 
 ### 1. SEO & Search Engine Submission
