@@ -20,7 +20,7 @@
 * **ALL CAPS Social Archive (`public/data/all-caps/`):**
   * **14,782** current-term posts (`2025-01-20` → `2026-12-23`) across **24** monthly shards (**8.9 MB** total, lazy-loaded client-side)
   * **21/day** average, **634** posting bursts (5+ posts, ≤15m gaps), peak day **2026-11-03 (190 posts)**, busiest burst **148 posts in 98.8 min** (`2025-12-01`)
-  * **40** AGY parody roasts in `public/data/all-caps/roasts.json` (15 latest + 25 burst highlights)
+  * **208** AGY parody roasts in `public/data/all-caps/roasts.json` (newest ~165 posts + all 43 eligible top burst highlights)
 
 ## What Was Done This Session (Dec 18–23, 2026)
 1. **`e0302da` — Ingested 12 new votes (0 unmatched):**
@@ -53,5 +53,10 @@
   6. Update `CONTINUE.md`, commit, `git push origin main`, and verify GitHub Actions + `curl -sI https://trumpstoadies.com`.
 * **ALL CAPS Sync Command Sequence:**
   1. `node ingest_posts.js --incremental` (uses Factba.se API; use `--by-day --since YYYY-MM-DD --until YYYY-MM-DD` to bypass the 10k pagination cap for backfills)
-  2. `node enrich_posts.js --limit 20` (or `--bursts --limit 25`, runs personal AGY with Bedrock stripped)
+  2. `node enrich_posts.js --limit 20` (or `--bursts --limit 60`, runs personal AGY with Bedrock stripped)
   3. `npm run build` && deploy dist/ to Optiplex + push to `origin/main`.
+* **ALL CAPS Roast Backfill Deferred Options (Dec 23, 2026):**
+  * Current term has **8,797** eligible substantive text posts (≥30 chars, excluding reposts and bare `RT: https://...` links).
+  * First wave is **done** (**208** roasts stored via personal AGY); remaining ~8,595 eligible posts are deferred:
+    * **Option 2 (AGY bulk):** Resume `node enrich_posts.js --limit 500 --batch-size 15` in chunks (saves after every batch; ~5–6 hrs total at single-threaded pace, uses AGY quota).
+    * **Option 3 (Local Ollama):** Add Ollama fallback support to `enrich_posts.js` (mirroring `enrich_pending.js`) for free, zero-quota bulk backfill.
