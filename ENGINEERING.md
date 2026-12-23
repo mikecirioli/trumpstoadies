@@ -224,6 +224,35 @@ Every 15 min (enrich_pending.js cron):
 ```
 These show up in the ingest log as `NEEDS MANUAL REVIEW`. They fall back to the raw description in the UI. To retry them, delete the entry from `events_meta.json` on optiplex and the next enrichment run will pick them up.
 
+### Automated ALL CAPS Feed Updater (Optiplex Cron)
+
+Runs on **`optiplex`** as user **`mcirioli`** via `crontab` every 8 hours (`15 */8 * * *` → `00:15`, `08:15`, `16:15` UTC).
+
+- **Checkout:** `/home/mcirioli/trumpstoadies-sync` (separate from the served mirror at `/export/homeassistant/trumpstoadies/dist/`)
+- **Script:** `update_all_caps.sh`
+- **Log:** `/home/mcirioli/trumpstoadies-sync/state/all-caps-update.log`
+- **Lock:** `state/.all_caps_update.lock` (`flock`)
+- **Crontab entry:**
+  ```cron
+  15 */8 * * * BATCH_SIZE=10 MIRROR_DIST=/export/homeassistant/trumpstoadies/dist /home/mcirioli/trumpstoadies-sync/update_all_caps.sh >> /home/mcirioli/trumpstoadies-sync/state/all-caps-update.log 2>&1
+  ```
+
+**Flow:**
+1. Initializes `state/.social_state.json` from local shards if missing (`node ingest_posts.js --recompute`).
+2. Runs `git pull --rebase origin main` when the working tree is clean.
+3. Snapshots existing post IDs, runs `node ingest_posts.js --incremental`, and queues **only newly ingested post IDs** into `state/.pending_roast_ids.json` (never touches the historical backlog).
+4. Runs `node enrich_posts.js --ids-file state/.pending_roast_ids.json --batch-size 10`, which batches through **all** queued eligible new posts via personal AGY. If any ID fails, remaining IDs stay queued and the script exits non-zero without committing/pushing.
+5. Commits & pushes `public/data/all-caps/` to `origin/main` — which triggers GitHub Actions (`.github/workflows/deploy.yml`) to build and deploy **`https://trumpstoadies.com`** on GitHub Pages.
+6. Builds locally (`npm run build`) and mirrors `dist/` to `/export/homeassistant/trumpstoadies/dist/`.
+
+**Dependencies & auth requirements on `optiplex` (`mcirioli`):**
+- **AGY CLI:** `/home/mcirioli/.local/bin/agy` (`1.6.3`), signed in as `mikecirioli@gmail.com` (`auth_method: consumer`).
+- **Headless token storage:** `update_all_caps.sh` exports `AGY_CLI_FORCE_FILE_TOKEN_STORAGE=1` so `agy` reads `~/.gemini/antigravity-cli/antigravity-oauth-token-unified` in cron sessions where `org.freedesktop.secrets` is unavailable.
+- **Bedrock isolation:** `update_all_caps.sh` and `enrich_posts.js` strip `CLAUDE_CODE_USE_BEDROCK`, `AWS_*`, and `ANTHROPIC_*` env vars.
+- **GitHub SSH auth:** `mcirioli`'s SSH key pushes to `git@github.com:mikecirioli/trumpstoadies.git` (`known_hosts` updated to GitHub's current RSA/ED25519 keys).
+- **Node.js:** `v20.20.2` (note: `sitemap@10.0.0` warns it wants `>=22.22.1`; GitHub Pages CI uses Node 22).
+- **State files (gitignored):** `state/.social_state.json`, `state/.pending_roast_ids.json`, `state/.all_caps_update.lock`, `state/all-caps-update.log`.
+
 ---
 
 ## Adding a New Vote Manually

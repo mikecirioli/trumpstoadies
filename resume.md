@@ -55,6 +55,10 @@
   1. `node ingest_posts.js --incremental` (uses Factba.se API; use `--by-day --since YYYY-MM-DD --until YYYY-MM-DD` to bypass the 10k pagination cap for backfills)
   2. `node enrich_posts.js --limit 20` (or `--bursts --limit 60`, runs personal AGY with Bedrock stripped)
   3. `npm run build` && deploy dist/ to Optiplex + push to `origin/main`.
+* **Automated ALL CAPS Updater (Optiplex Cron, added Dec 23, 2026):**
+  * Runs on **`optiplex`** as **`mcirioli`** every 8 hours (`15 */8 * * *` → `00:15`, `08:15`, `16:15` UTC) from `/home/mcirioli/trumpstoadies-sync/update_all_caps.sh`, logging to `state/all-caps-update.log`.
+  * Uses `node enrich_posts.js --ids-file state/.pending_roast_ids.json --batch-size 10` to roast **all** newly ingested eligible posts (never touches backlog), pushes `public/data/all-caps/` to `origin/main` (triggers GitHub Pages deploy), and mirrors `dist/` to `/export/homeassistant/trumpstoadies/dist/`.
+  * **Dependencies:** personal `agy` (`/home/mcirioli/.local/bin/agy`, `mikecirioli@gmail.com`) with `AGY_CLI_FORCE_FILE_TOKEN_STORAGE=1`, GitHub SSH push access for `mcirioli`, and Node (`v20.20.2` on optiplex). See `ENGINEERING.md` for full details.
 * **ALL CAPS Roast Backfill Deferred Options (Dec 23, 2026):**
   * Current term has **8,797** eligible substantive text posts (≥30 chars, excluding reposts and bare `RT: https://...` links).
   * First wave is **done** (**208** roasts stored via personal AGY); remaining ~8,595 eligible posts are deferred:
