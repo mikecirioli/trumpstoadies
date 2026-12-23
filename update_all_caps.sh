@@ -14,6 +14,9 @@ cd "$REPO_DIR"
 
 export PATH="${HOME}/.local/bin:/usr/local/bin:/usr/bin:/bin"
 
+# Ensure agy uses file-based token storage in headless cron sessions (matches SSH login storage)
+export SSH_CONNECTION="${SSH_CONNECTION:-127.0.0.1 0 127.0.0.1 22}"
+
 # Guarantee personal AGY only (never corporate AWS/Bedrock)
 unset CLAUDE_CODE_USE_BEDROCK AWS_REGION AWS_DEFAULT_REGION AWS_PROFILE \
       AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY ANTHROPIC_API_KEY ANTHROPIC_BASE_URL
