@@ -11,6 +11,7 @@
  *   node enrich_posts.js --bursts         # Prioritize posts from the biggest bursts
  *   node enrich_posts.js --batch-size 5   # Posts per AGY call (default: 5)
  *   node enrich_posts.js --id 117836...   # Roast a specific post ID
+ *   node enrich_posts.js --ids-file path  # Roast ALL eligible posts listed in a JSON array file (ignores --limit; rewrites file with any failed IDs)
  */
 
 import { readFileSync, writeFileSync, existsSync } from 'fs';
@@ -47,13 +48,14 @@ const ROAST_SCHEMA = JSON.stringify({
 });
 
 function parseArgs(argv) {
-    const args = { limit: 20, batchSize: 5, burstsOnly: false, targetId: null };
+    const args = { limit: 20, batchSize: 5, burstsOnly: false, targetId: null, idsFile: null };
     for (let i = 0; i < argv.length; i++) {
         const a = argv[i];
         if (a === '--limit' && argv[i + 1]) args.limit = parseInt(argv[++i], 10);
         else if (a === '--batch-size' && argv[i + 1]) args.batchSize = Math.max(1, parseInt(argv[++i], 10));
         else if (a === '--bursts') args.burstsOnly = true;
         else if (a === '--id' && argv[i + 1]) args.targetId = argv[++i];
+        else if (a === '--ids-file' && argv[i + 1]) args.idsFile = argv[++i];
     }
     return args;
 }
@@ -124,6 +126,23 @@ function loadCandidatePosts(args, roasts) {
 
     const isBareRT = (text) => /^RT:\s*https?:\/\/\S+\s*$/i.test((text || '').trim());
 
+    if (args.idsFile) {
+        if (!existsSync(args.idsFile)) return [];
+        const rawIds = JSON.parse(readFileSync(args.idsFile, 'utf8'));
+        const wanted = new Set(Array.isArray(rawIds) ? rawIds.map(String) : []);
+        if (wanted.size === 0) return [];
+        for (const m of manifest.months) {
+            const rows = JSON.parse(readFileSync(join(OUT_DIR, m.file), 'utf8'));
+            for (const r of rows) {
+                if (!wanted.has(String(r.id))) continue;
+                if (r.repost || roasts[r.id]) continue;
+                if (!r.text || r.text.length < 30 || isBareRT(r.text)) continue;
+                candidates.push(r);
+            }
+        }
+        return candidates;
+    }
+
     if (args.burstsOnly && velocity?.bursts?.length) {
         const sampleIds = new Set(velocity.bursts.map((b) => b.sampleId));
         for (const m of manifest.months) {
@@ -160,12 +179,16 @@ async function main() {
     const roasts = existsSync(ROASTS_PATH) ? JSON.parse(readFileSync(ROASTS_PATH, 'utf8')) : {};
     const candidates = loadCandidatePosts(args, roasts);
     if (candidates.length === 0) {
+        if (args.idsFile && existsSync(args.idsFile)) {
+            writeFileSync(args.idsFile, '[]\n');
+        }
         console.log('No un-roasted candidate posts found.');
         return;
     }
 
     console.log(`Roasting ${candidates.length} posts in batches of ${args.batchSize} via personal AGY...`);
     let saved = 0;
+    const completedIds = new Set();
 
     for (let i = 0; i < candidates.length; i += args.batchSize) {
         const batch = candidates.slice(i, i + args.batchSize);
@@ -179,18 +202,31 @@ async function main() {
             const now = new Date().toISOString();
             for (const item of items) {
                 if (!item.id || !item.roast) continue;
-                roasts[String(item.id)] = {
+                const id = String(item.id);
+                roasts[id] = {
                     roast: item.roast.trim(),
                     translation: (item.translation || '').trim(),
                     vibe: (item.vibe || 'Post').trim(),
                     generatedAt: now,
                 };
+                completedIds.add(id);
                 saved++;
             }
             writeFileSync(ROASTS_PATH, JSON.stringify(roasts, null, 2));
             console.log(`    ✓ saved ${items.length} roasts (total stored: ${Object.keys(roasts).length})`);
         } catch (err) {
             console.error(`    ✗ batch ${batchNum} failed: ${err.message}`);
+        }
+    }
+
+    if (args.idsFile) {
+        const remainingIds = candidates
+            .map((c) => String(c.id))
+            .filter((id) => !completedIds.has(id) && !roasts[id]);
+        writeFileSync(args.idsFile, JSON.stringify(remainingIds, null, 2) + '\n');
+        if (remainingIds.length > 0) {
+            console.error(`\nIncomplete: ${remainingIds.length} post(s) still un-roasted (saved back to ${args.idsFile}).`);
+            process.exit(1);
         }
     }
 

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Trump's Toadies ALL CAPS updater every 8 hours
+
+[Timer]
+OnCalendar=*-*-* 00,08,16:15:00
+RandomizedDelaySec=10m
+Persistent=true
+Unit=all-caps-update.service
+
+[Install]
+WantedBy=timers.target
