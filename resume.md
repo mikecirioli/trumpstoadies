@@ -1,7 +1,7 @@
 # resume.md — Trump's Toadies Session Handoff
 
-**Last Updated:** December 23, 2026 (`main` @ `288c96e`)
-**Status:** Clean working tree, pushed to `origin/main`, mirrored to Optiplex, live on GitHub Pages.
+**Last Updated:** December 23, 2026 (`main` @ `a19e284` + this handoff)
+**Status:** Clean working tree, pushed to `origin/main`, mirrored to Optiplex, live on GitHub Pages. Automated ALL CAPS cron job live on `optiplex` (`mcirioli`).
 
 ## Live URLs & State
 * **Primary:** https://trumpstoadies.com (GitHub Pages, HTTP/2 200 verified)
@@ -38,6 +38,11 @@
    * Cleaned all 23 `trump_signal` strings and recalculated `src/data/rankings.json`.
    * Top 3 Senate: Alan Armstrong (R-OK) `100% (6/6)`, Jon Husted (R-OH) `100% (91/91)`, Lindsey Graham (R-SC) `100% (38/38)`.
    * Top 3 House: Tony Gonzales (R-TX) `100% (80/80)`, Dan Crenshaw (R-TX) `99.4% (179/180)`, Neal P. Dunn (R-FL) `99.2% (132/133)`.
+5. **`d415af4` → `a19e284` — Automated ALL CAPS cron updater on `optiplex` (`mcirioli`):**
+   * Added `--ids-file` support to `enrich_posts.js` (ignores `--limit`, batches through **all** newly ingested eligible posts, leaves failed IDs queued and exits non-zero so partial batches are never pushed).
+   * Added `update_all_caps.sh` with `flock`, `AGY_CLI_FORCE_FILE_TOKEN_STORAGE=1`, AWS/Bedrock env stripping, auto-commit/push to `origin/main` (triggers GitHub Pages deploy), and local `dist/` mirror sync to `/export/homeassistant/trumpstoadies/dist/`.
+   * Cloned repo to `/home/mcirioli/trumpstoadies-sync`, updated `github.com` `known_hosts`, initialized `state/.social_state.json`, verified `agy` `1.6.3` auth as `mikecirioli@gmail.com` (`consumer`), and installed cron entry (`15 */8 * * *` → `00:15`, `08:15`, `16:15` UTC).
+   * Documented full service dependencies in `ENGINEERING.md`.
 
 ## Important Notes for Next Session
 * **Corporate Bedrock Warning:** `CLAUDE_CODE_USE_BEDROCK` and `AWS_REGION` are set in the shell env. **Do not** run `/usr/bin/claude` directly for this personal project — use **AGY** (`enrich_pending.js` already strips Bedrock env vars).
@@ -56,9 +61,13 @@
   2. `node enrich_posts.js --limit 20` (or `--bursts --limit 60`, runs personal AGY with Bedrock stripped)
   3. `npm run build` && deploy dist/ to Optiplex + push to `origin/main`.
 * **Automated ALL CAPS Updater (Optiplex Cron, added Dec 23, 2026):**
-  * Runs on **`optiplex`** as **`mcirioli`** every 8 hours (`15 */8 * * *` → `00:15`, `08:15`, `16:15` UTC) from `/home/mcirioli/trumpstoadies-sync/update_all_caps.sh`, logging to `state/all-caps-update.log`.
+  * Runs on **`optiplex`** as **`mcirioli`** every 8 hours (`15 */8 * * *` → `00:15`, `08:15`, `16:15` UTC) from `/home/mcirioli/trumpstoadies-sync/update_all_caps.sh`.
+  * **Log file:** `/home/mcirioli/trumpstoadies-sync/state/all-caps-update.log`
   * Uses `node enrich_posts.js --ids-file state/.pending_roast_ids.json --batch-size 10` to roast **all** newly ingested eligible posts (never touches backlog), pushes `public/data/all-caps/` to `origin/main` (triggers GitHub Pages deploy), and mirrors `dist/` to `/export/homeassistant/trumpstoadies/dist/`.
-  * **Dependencies:** personal `agy` (`/home/mcirioli/.local/bin/agy`, `mikecirioli@gmail.com`) with `AGY_CLI_FORCE_FILE_TOKEN_STORAGE=1`, GitHub SSH push access for `mcirioli`, and Node (`v20.20.2` on optiplex). See `ENGINEERING.md` for full details.
+  * **Dependencies:** personal `agy` (`/home/mcirioli/.local/bin/agy`, `mikecirioli@gmail.com`) with `AGY_CLI_FORCE_FILE_TOKEN_STORAGE=1`, GitHub SSH push access for `mcirioli`, and Node (`v20.20.2` on optiplex — `sitemap@10.0.0` warns it wants `>=22.22.1`). See `ENGINEERING.md` for full details.
+  * **Watch items over next few days:** verify first live cron run (build on Node 20, push, GitHub Pages deploy), and check whether 0-new-post runs trigger empty timestamp-only commits in `manifest.json`/`velocity.json` (add `NEW_COUNT > 0` guard if needed).
+* **Deferred — Daily Votes Cron (Optiplex):**
+  * Hold for now (especially with **120th Congress rollover in Jan 2027**). If added later, schedule 1x/day isolated from ALL CAPS (e.g. `30 4 * * *` UTC), copy `state/.vote_state.json` to `optiplex`, share a `flock` lock file, and stop without pushing on unmatched members or failed enrichments.
 * **ALL CAPS Roast Backfill Deferred Options (Dec 23, 2026):**
   * Current term has **8,797** eligible substantive text posts (≥30 chars, excluding reposts and bare `RT: https://...` links).
   * First wave is **done** (**208** roasts stored via personal AGY); remaining ~8,595 eligible posts are deferred:
