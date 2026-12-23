@@ -1,0 +1,203 @@
+#!/usr/bin/env node
+/**
+ * enrich_posts.js — Generates sharp parody roast + "plain English translation" cards
+ * for Trump's social media posts using personal AGY CLI (never corporate AWS Bedrock).
+ *
+ * Writes to public/data/all-caps/roasts.json (keyed by post ID) so ingest runs never overwrite roasts.
+ *
+ * Usage:
+ *   node enrich_posts.js                  # Roast latest 20 un-roasted original text posts
+ *   node enrich_posts.js --limit 30       # Roast up to N posts
+ *   node enrich_posts.js --bursts         # Prioritize posts from the biggest bursts
+ *   node enrich_posts.js --batch-size 5   # Posts per AGY call (default: 5)
+ *   node enrich_posts.js --id 117836...   # Roast a specific post ID
+ */
+
+import { readFileSync, writeFileSync, existsSync } from 'fs';
+import { execFileSync } from 'child_process';
+import { dirname, join } from 'path';
+import { fileURLToPath } from 'url';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const OUT_DIR = join(__dirname, 'public/data/all-caps');
+const MANIFEST_PATH = join(OUT_DIR, 'manifest.json');
+const VELOCITY_PATH = join(OUT_DIR, 'velocity.json');
+const ROASTS_PATH = join(OUT_DIR, 'roasts.json');
+
+const AGY_BIN = process.env.AGY_BIN ?? 'agy';
+
+const ROAST_SCHEMA = JSON.stringify({
+    type: 'object',
+    properties: {
+        items: {
+            type: 'array',
+            items: {
+                type: 'object',
+                properties: {
+                    id:          { type: 'string' },
+                    roast:       { type: 'string' },
+                    translation: { type: 'string' },
+                    vibe:        { type: 'string' },
+                },
+                required: ['id', 'roast', 'translation', 'vibe'],
+            },
+        },
+    },
+    required: ['items'],
+});
+
+function parseArgs(argv) {
+    const args = { limit: 20, batchSize: 5, burstsOnly: false, targetId: null };
+    for (let i = 0; i < argv.length; i++) {
+        const a = argv[i];
+        if (a === '--limit' && argv[i + 1]) args.limit = parseInt(argv[++i], 10);
+        else if (a === '--batch-size' && argv[i + 1]) args.batchSize = Math.max(1, parseInt(argv[++i], 10));
+        else if (a === '--bursts') args.burstsOnly = true;
+        else if (a === '--id' && argv[i + 1]) args.targetId = argv[++i];
+    }
+    return args;
+}
+
+function callAgy(prompt) {
+    // Strip any corporate AWS/Bedrock env vars to guarantee personal AGY only
+    const env = { ...process.env };
+    delete env.CLAUDE_CODE_USE_BEDROCK;
+    delete env.AWS_REGION;
+    delete env.AWS_DEFAULT_REGION;
+    delete env.AWS_PROFILE;
+    delete env.AWS_ACCESS_KEY_ID;
+    delete env.AWS_SECRET_ACCESS_KEY;
+    delete env.ANTHROPIC_API_KEY;
+    delete env.ANTHROPIC_BASE_URL;
+
+    return execFileSync(
+        AGY_BIN,
+        ['--print', prompt, '--output-format', 'json', '--json-schema', ROAST_SCHEMA, '--print-timeout', '120s', '--no-server'],
+        { encoding: 'utf8', timeout: 135000, env, maxBuffer: 4 * 1024 * 1024 }
+    );
+}
+
+function parseJSON(raw) {
+    const cleaned = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```\s*$/, '').trim();
+    const match = cleaned.match(/\{[\s\S]*\}/);
+    if (!match) throw new Error('No JSON found in AGY response');
+    const obj = JSON.parse(match[0]);
+    if (obj && !obj.items && typeof obj.result === 'string') return parseJSON(obj.result);
+    if (obj && !obj.items && obj.structured_output && typeof obj.structured_output === 'object') return obj.structured_output;
+    if (obj && !obj.items && obj.response && typeof obj.response === 'string') return parseJSON(obj.response);
+    return obj;
+}
+
+function buildPrompt(posts) {
+    const payload = posts.map((p) => ({
+        id: p.id,
+        date: p.date,
+        platform: p.platform,
+        allCapsPct: p.allCapsPct,
+        text: p.text.slice(0, 900),
+    }));
+    return `You are a sharp political satirist writing for a deadpan parody tracker called "ALL CAPS: Translated".
+For each social media post below by Donald Trump, write:
+- "roast": 1-2 punchy, witty sentences of comedic roast commentary (smart Late Night / Onion tone — playful, observant, NOT hateful or slurs, NOT violent).
+- "translation": 1 short sentence translating what he is actually saying into calm, plain English.
+- "vibe": a 1-2 word mood tag (e.g. "Full Meltdown", "Humble Brag", "Late-Night Grievance", "Old Man Yells", "Promo Mode", "Victory Lap", "Random Shoutout", "Conspiracy Hour").
+
+Keep every entry grounded in the exact text of that post. Return ONLY valid JSON matching the schema with an "items" array containing the exact "id" for each post.
+
+Posts:
+${JSON.stringify(payload, null, 2)}`;
+}
+
+function loadCandidatePosts(args, roasts) {
+    const manifest = JSON.parse(readFileSync(MANIFEST_PATH, 'utf8'));
+    const velocity = existsSync(VELOCITY_PATH) ? JSON.parse(readFileSync(VELOCITY_PATH, 'utf8')) : null;
+    const candidates = [];
+
+    if (args.targetId) {
+        for (const m of manifest.months) {
+            const rows = JSON.parse(readFileSync(join(OUT_DIR, m.file), 'utf8'));
+            const hit = rows.find((r) => r.id === args.targetId);
+            if (hit) return [hit];
+        }
+        return [];
+    }
+
+    const isBareRT = (text) => /^RT:\s*https?:\/\/\S+\s*$/i.test((text || '').trim());
+
+    if (args.burstsOnly && velocity?.bursts?.length) {
+        const sampleIds = new Set(velocity.bursts.map((b) => b.sampleId));
+        for (const m of manifest.months) {
+            const rows = JSON.parse(readFileSync(join(OUT_DIR, m.file), 'utf8'));
+            for (const r of rows) {
+                if (sampleIds.has(r.id) && !roasts[r.id] && r.text && r.text.length >= 25 && !isBareRT(r.text)) {
+                    candidates.push(r);
+                }
+            }
+        }
+        return candidates.slice(0, args.limit);
+    }
+
+    // Default: newest un-roasted original posts with substantive text
+    for (const m of manifest.months) {
+        const rows = JSON.parse(readFileSync(join(OUT_DIR, m.file), 'utf8'));
+        for (const r of rows) {
+            if (r.repost || roasts[r.id]) continue;
+            if (!r.text || r.text.length < 30 || isBareRT(r.text)) continue;
+            candidates.push(r);
+            if (candidates.length >= args.limit) return candidates;
+        }
+    }
+    return candidates;
+}
+
+async function main() {
+    const args = parseArgs(process.argv.slice(2));
+    if (!existsSync(MANIFEST_PATH)) {
+        console.error('Missing manifest.json — run `node ingest_posts.js` first.');
+        process.exit(1);
+    }
+
+    const roasts = existsSync(ROASTS_PATH) ? JSON.parse(readFileSync(ROASTS_PATH, 'utf8')) : {};
+    const candidates = loadCandidatePosts(args, roasts);
+    if (candidates.length === 0) {
+        console.log('No un-roasted candidate posts found.');
+        return;
+    }
+
+    console.log(`Roasting ${candidates.length} posts in batches of ${args.batchSize} via personal AGY...`);
+    let saved = 0;
+
+    for (let i = 0; i < candidates.length; i += args.batchSize) {
+        const batch = candidates.slice(i, i + args.batchSize);
+        const batchNum = Math.floor(i / args.batchSize) + 1;
+        const totalBatches = Math.ceil(candidates.length / args.batchSize);
+        console.log(`  Batch ${batchNum}/${totalBatches} (${batch.length} posts)...`);
+        try {
+            const raw = callAgy(buildPrompt(batch));
+            const parsed = parseJSON(raw);
+            const items = parsed?.items || [];
+            const now = new Date().toISOString();
+            for (const item of items) {
+                if (!item.id || !item.roast) continue;
+                roasts[String(item.id)] = {
+                    roast: item.roast.trim(),
+                    translation: (item.translation || '').trim(),
+                    vibe: (item.vibe || 'Post').trim(),
+                    generatedAt: now,
+                };
+                saved++;
+            }
+            writeFileSync(ROASTS_PATH, JSON.stringify(roasts, null, 2));
+            console.log(`    ✓ saved ${items.length} roasts (total stored: ${Object.keys(roasts).length})`);
+        } catch (err) {
+            console.error(`    ✗ batch ${batchNum} failed: ${err.message}`);
+        }
+    }
+
+    console.log(`\nDone. Added ${saved} new roasts → ${ROASTS_PATH}`);
+}
+
+main().catch((err) => {
+    console.error('Fatal:', err);
+    process.exit(1);
+});

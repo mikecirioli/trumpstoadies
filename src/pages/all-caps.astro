@@ -1,0 +1,1240 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<Layout
+    title="ALL CAPS: Trump's Social Posts, Parody Roasts & Posting Velocity"
+    description="Side-by-side tracker of Donald Trump's social media posts with deadpan parody roasts, plain-English translations, burst detection, and posting velocity analytics."
+>
+    <div id="allCapsRoot" data-base={base}>
+        <!-- Header Section -->
+        <section class="ac-header">
+            <div class="ac-badge">Truth Social &amp; X Archive &bull; Sourced from Roll Call Factba.se</div>
+            <h2>Translated from ALL CAPS</h2>
+            <p class="ac-subtitle">
+                Side-by-side archive of Donald Trump's social media posts paired with parody roasts, plain-English translations, and live posting-velocity tracking — including every late-night flurry and multi-post burst.
+            </p>
+            <p class="ac-scope" id="scopeNote">Loading archive metadata…</p>
+
+            <!-- KPI Cards -->
+            <div class="ac-kpi-grid" id="kpiGrid">
+                <div class="ac-kpi">
+                    <span class="ac-kpi-num" id="kpiTotal">—</span>
+                    <span class="ac-kpi-label">Posts Tracked</span>
+                    <span class="ac-kpi-sub" id="kpiTotalSub">Current term</span>
+                </div>
+                <div class="ac-kpi">
+                    <span class="ac-kpi-num" id="kpiAvgDay">—</span>
+                    <span class="ac-kpi-label">Posts / Day</span>
+                    <span class="ac-kpi-sub" id="kpiAvgDaySub">—</span>
+                </div>
+                <div class="ac-kpi ac-kpi-accent">
+                    <span class="ac-kpi-num" id="kpiBurst">—</span>
+                    <span class="ac-kpi-label">Biggest Burst</span>
+                    <span class="ac-kpi-sub" id="kpiBurstSub">—</span>
+                </div>
+                <div class="ac-kpi">
+                    <span class="ac-kpi-num" id="kpiPeakHour">—</span>
+                    <span class="ac-kpi-label">Peak Hour (ET)</span>
+                    <span class="ac-kpi-sub" id="kpiPeakHourSub">—</span>
+                </div>
+                <div class="ac-kpi">
+                    <span class="ac-kpi-num" id="kpiBurstsTotal">—</span>
+                    <span class="ac-kpi-label">Posting Bursts</span>
+                    <span class="ac-kpi-sub" id="kpiBurstsSub">5+ posts, &le;15m gaps</span>
+                </div>
+                <div class="ac-kpi">
+                    <span class="ac-kpi-num" id="kpiRoasts">—</span>
+                    <span class="ac-kpi-label">Roasts Ready</span>
+                    <span class="ac-kpi-sub" id="kpiRoastsSub">More added daily</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Velocity Charts -->
+        <section class="ac-charts-grid">
+            <div class="ac-panel">
+                <div class="ac-panel-head">
+                    <h3>Daily Posting Volume</h3>
+                    <span class="ac-panel-meta" id="dailyMeta">—</span>
+                </div>
+                <div class="ac-chart-wrap" id="dailyChartWrap">
+                    <div class="ac-loading-inline">Loading chart…</div>
+                </div>
+            </div>
+            <div class="ac-panel">
+                <div class="ac-panel-head">
+                    <h3>Posts by Hour (ET)</h3>
+                    <span class="ac-panel-meta">Late night (12–5 AM) highlighted</span>
+                </div>
+                <div class="ac-chart-wrap" id="hourChartWrap">
+                    <div class="ac-loading-inline">Loading chart…</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Bursts Leaderboard -->
+        <section class="ac-panel ac-bursts-panel">
+            <div class="ac-panel-head">
+                <h3>Biggest Posting Bursts</h3>
+                <span class="ac-panel-meta">Click any burst to inspect every post in that flurry</span>
+            </div>
+            <div class="ac-burst-grid" id="topBurstsGrid">
+                <div class="ac-loading-inline">Loading bursts…</div>
+            </div>
+        </section>
+
+        <!-- Filter & Search Toolbar -->
+        <section class="ac-toolbar">
+            <div class="ac-search-row">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search posts, roasts, or translations…"
+                    aria-label="Search posts and roasts"
+                />
+                <button type="button" id="searchAllBtn" class="ac-btn-secondary" title="Load remaining monthly shards to search the full stored term">
+                    Load all months
+                </button>
+            </div>
+
+            <div class="ac-controls-row">
+                <div class="ac-pill-group" id="timeFilterGroup">
+                    <button type="button" class="ac-pill active" data-range="term">This Term</button>
+                    <button type="button" class="ac-pill" data-range="30d">30d</button>
+                    <button type="button" class="ac-pill" data-range="7d">7d</button>
+                    <button type="button" class="ac-pill" data-range="24h">24h</button>
+                </div>
+
+                <select id="monthSelect" aria-label="Filter by month" class="ac-select">
+                    <option value="">All loaded months</option>
+                </select>
+
+                <div class="ac-toggle-group">
+                    <label class="ac-check"><input type="checkbox" id="toggleOriginals" /> Originals only</label>
+                    <label class="ac-check"><input type="checkbox" id="toggleBursts" /> Bursts only</label>
+                    <label class="ac-check"><input type="checkbox" id="toggleRoasted" /> Roasted only</label>
+                </div>
+            </div>
+
+            <div class="ac-status-row">
+                <span id="resultsStatus">Initializing feed…</span>
+                <span id="activeBurstChip" class="ac-active-burst" style="display:none;">
+                    Burst filter active <button type="button" id="clearBurstBtn">&times; Clear</button>
+                </span>
+            </div>
+        </section>
+
+        <!-- Side-by-Side Feed -->
+        <section class="ac-feed-header" aria-hidden="true">
+            <div>Original Post</div>
+            <div>Parody Roast &amp; Plain English</div>
+        </section>
+
+        <section class="ac-feed" id="postsFeed"></section>
+
+        <div class="ac-load-more-wrap">
+            <div id="scrollSentinel" class="ac-sentinel"></div>
+            <button type="button" id="loadMoreBtn" class="ac-btn-primary" style="display:none;">
+                Load more posts
+            </button>
+            <div id="feedFooterNote" class="ac-feed-note"></div>
+        </div>
+    </div>
+</Layout>
+
+<script>
+    const root = document.getElementById('allCapsRoot');
+    const BASE = root?.dataset.base || '';
+    const DATA_URL = `${BASE}/data/all-caps`;
+    const PAGE_SIZE = 25;
+
+    interface Post {
+        id: string;
+        date: string;
+        ts: number;
+        platform: string;
+        text: string;
+        url: string;
+        repost: boolean;
+        quote: boolean;
+        deleted: boolean;
+        media: number;
+        likes: number;
+        reposts: number;
+        words: number;
+        allCapsPct: number;
+        burstId?: string;
+    }
+
+    interface Roast {
+        roast: string;
+        translation: string;
+        vibe: string;
+        generatedAt?: string;
+    }
+
+    interface Burst {
+        id: string;
+        startDate: string;
+        endDate: string;
+        startTs: number;
+        endTs: number;
+        count: number;
+        originals: number;
+        durationMin: number;
+        avgGapSec: number;
+        postsPerMin: number;
+        monthKey: string;
+        sampleId: string;
+        sampleText: string;
+    }
+
+    interface MonthEntry {
+        key: string;
+        file: string;
+        count: number;
+        originals: number;
+        bursts: number;
+        sizeBytes: number;
+    }
+
+    interface Manifest {
+        generated: string;
+        totalPosts: number;
+        totalOriginals: number;
+        totalReposts: number;
+        oldestDate: string;
+        newestDate: string;
+        allTimeMeta?: { total: number; twitter: number; truthSocial: number; deleted: number };
+        months: MonthEntry[];
+    }
+
+    let manifest: Manifest | null = null;
+    let velocity: any = null;
+    let roasts: Record<string, Roast> = {};
+    const burstById = new Map<string, Burst>();
+    const loadedMonths = new Set<string>();
+    let allLoadedPosts: Post[] = [];
+    const seenIds = new Set<string>();
+    let renderedCount = 0;
+    let filteredPosts: Post[] = [];
+    let activeRange = 'term';
+    let activeMonth = '';
+    let activeBurstId = '';
+    let isLoadingMonth = false;
+    let nextMonthIdx = 0;
+
+    // ── Formatting Helpers ───────────────────────────────────────────────────
+    const esc = (s: string) =>
+        String(s ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+
+    function fmtET(iso: string, opts?: Intl.DateTimeFormatOptions) {
+        return new Date(iso).toLocaleString('en-US', {
+            timeZone: 'America/New_York',
+            month: 'short',
+            day: 'numeric',
+            year: 'numeric',
+            hour: 'numeric',
+            minute: '2-digit',
+            ...opts,
+        });
+    }
+
+    function fmtHourLabel(h: number) {
+        if (h === 0) return '12 AM';
+        if (h === 12) return '12 PM';
+        return h < 12 ? `${h} AM` : `${h - 12} PM`;
+    }
+
+    function fmtNum(n: number | undefined | null) {
+        return (n ?? 0).toLocaleString('en-US');
+    }
+
+    function fmtShortMonth(key: string) {
+        const [y, m] = key.split('-').map(Number);
+        return new Date(Date.UTC(y, m - 1, 15)).toLocaleString('en-US', {
+            month: 'long',
+            year: 'numeric',
+            timeZone: 'UTC',
+        });
+    }
+
+    // ── Render KPIs & Charts ─────────────────────────────────────────────────
+    function renderSummary() {
+        if (!manifest || !velocity) return;
+        const s = velocity.summary;
+
+        const scopeEl = document.getElementById('scopeNote');
+        if (scopeEl) {
+            const allTimeStr = manifest.allTimeMeta?.total
+                ? ` (${fmtNum(manifest.allTimeMeta.total)} all-time posts tracked by Factba.se since 2009)`
+                : '';
+            scopeEl.textContent = `Showing current term (${s.oldestDate?.slice(0, 10) || '—'} → ${s.newestDate?.slice(0, 10) || '—'})${allTimeStr}. Updated ${fmtET(manifest.generated)} ET.`;
+        }
+
+        const set = (id: string, val: string) => {
+            const el = document.getElementById(id);
+            if (el) el.textContent = val;
+        };
+
+        set('kpiTotal', fmtNum(s.totalPosts));
+        set('kpiTotalSub', `${fmtNum(s.originals)} orig • ${fmtNum(s.reposts)} reposts`);
+
+        set('kpiAvgDay', String(s.avgPerDay));
+        set('kpiAvgDaySub', s.peakDay ? `Peak: ${s.peakDay.count} on ${s.peakDay.date}` : `${s.daysTracked} days`);
+
+        if (s.busiestBurst) {
+            set('kpiBurst', `${s.busiestBurst.count} / ${s.busiestBurst.durationMin}m`);
+            set('kpiBurstSub', fmtET(s.busiestBurst.startDate, { year: undefined }));
+        }
+
+        set('kpiPeakHour', fmtHourLabel(s.peakHourET?.hour ?? 0));
+        set('kpiPeakHourSub', `${fmtNum(s.peakHourET?.count)} posts in that hour`);
+
+        set('kpiBurstsTotal', fmtNum(s.burstCount));
+        set('kpiBurstsSub', `${fmtNum(s.postsInBursts)} posts inside bursts`);
+
+        set('kpiRoasts', fmtNum(Object.keys(roasts).length));
+        set('kpiRoastsSub', `Avg ${s.avgAllCapsPct}% ALL CAPS (orig)`);
+
+        renderDailyChart(velocity.daily || []);
+        renderHourChart(velocity.byHourET || []);
+        renderTopBursts((velocity.bursts || []).slice(0, 8));
+    }
+
+    function renderDailyChart(daily: Array<{ date: string; total: number; orig: number; re: number }>) {
+        const wrap = document.getElementById('dailyChartWrap');
+        const meta = document.getElementById('dailyMeta');
+        if (!wrap || !daily.length) return;
+
+        // If lots of days, keep all bars skinny with clean SVG scaling
+        const maxVal = Math.max(1, ...daily.map((d) => d.total));
+        const W = 520;
+        const H = 150;
+        const padB = 22;
+        const padT = 8;
+        const innerH = H - padB - padT;
+        const bw = W / daily.length;
+
+        const bars = daily
+            .map((d, i) => {
+                const bh = Math.max(1, (d.total / maxVal) * innerH);
+                const x = (i * bw).toFixed(2);
+                const y = (padT + innerH - bh).toFixed(2);
+                const w = Math.max(0.8, bw - (daily.length > 180 ? 0 : 0.6)).toFixed(2);
+                const fill = d.total >= maxVal * 0.75 ? '#c0392b' : '#2c3e50';
+                return `<rect x="${x}" y="${y}" width="${w}" height="${bh.toFixed(2)}" fill="${fill}"><title>${d.date}: ${d.total} posts (${d.orig} orig, ${d.re} reposts)</title></rect>`;
+            })
+            .join('');
+
+        const firstLabel = daily[0].date;
+        const lastLabel = daily[daily.length - 1].date;
+        wrap.innerHTML = `
+            <svg viewBox="0 0 ${W} ${H}" class="ac-svg" role="img" aria-label="Daily posting volume chart">
+                <line x1="0" y1="${padT + innerH}" x2="${W}" y2="${padT + innerH}" stroke="#ddd" stroke-width="1" />
+                ${bars}
+                <text x="0" y="${H - 5}" font-size="10" fill="#666">${esc(firstLabel)}</text>
+                <text x="${W}" y="${H - 5}" font-size="10" fill="#666" text-anchor="end">${esc(lastLabel)}</text>
+                <text x="${W}" y="11" font-size="10" fill="#c0392b" text-anchor="end">peak: ${maxVal}/day</text>
+            </svg>`;
+        if (meta) meta.textContent = `${daily.length} active days`;
+    }
+
+    function renderHourChart(byHourET: number[]) {
+        const wrap = document.getElementById('hourChartWrap');
+        if (!wrap || !byHourET.length) return;
+        const maxVal = Math.max(1, ...byHourET);
+        const W = 520;
+        const H = 150;
+        const padB = 22;
+        const padT = 14;
+        const innerH = H - padB - padT;
+        const slot = W / 24;
+
+        const bars = byHourET
+            .map((cnt, h) => {
+                const bh = Math.max(1, (cnt / maxVal) * innerH);
+                const x = (h * slot + 2).toFixed(2);
+                const y = (padT + innerH - bh).toFixed(2);
+                const w = (slot - 4).toFixed(2);
+                const lateNight = h >= 0 && h <= 5;
+                const fill = lateNight ? '#c0392b' : '#34495e';
+                const label =
+                    h === 0 ? '12a' : h === 6 ? '6a' : h === 12 ? '12p' : h === 18 ? '6p' : h === 23 ? '11p' : '';
+                return `
+                    <rect x="${x}" y="${y}" width="${w}" height="${bh.toFixed(2)}" rx="2" fill="${fill}">
+                        <title>${fmtHourLabel(h)} ET: ${fmtNum(cnt)} posts</title>
+                    </rect>
+                    ${label ? `<text x="${(h * slot + slot / 2).toFixed(1)}" y="${H - 5}" font-size="10" fill="#666" text-anchor="middle">${label}</text>` : ''}
+                `;
+            })
+            .join('');
+
+        wrap.innerHTML = `
+            <svg viewBox="0 0 ${W} ${H}" class="ac-svg" role="img" aria-label="Posting volume by hour ET">
+                <line x1="0" y1="${padT + innerH}" x2="${W}" y2="${padT + innerH}" stroke="#ddd" stroke-width="1" />
+                ${bars}
+                <text x="${W}" y="11" font-size="10" fill="#666" text-anchor="end">max: ${fmtNum(maxVal)}</text>
+            </svg>`;
+    }
+
+    function renderTopBursts(bursts: Burst[]) {
+        const grid = document.getElementById('topBurstsGrid');
+        if (!grid) return;
+        if (!bursts.length) {
+            grid.innerHTML = '<div class="ac-loading-inline">No bursts detected yet.</div>';
+            return;
+        }
+        grid.innerHTML = bursts
+            .map(
+                (b) => `
+            <button type="button" class="ac-burst-card" data-burst-id="${esc(b.id)}" data-month="${esc(b.monthKey)}">
+                <div class="ac-burst-top">
+                    <span class="ac-burst-count">🔥 ${b.count} posts</span>
+                    <span class="ac-burst-dur">${b.durationMin} min</span>
+                </div>
+                <div class="ac-burst-date">${esc(fmtET(b.startDate))}</div>
+                <div class="ac-burst-rate">${b.postsPerMin}/min &bull; avg ${b.avgGapSec}s gap &bull; ${b.originals} orig</div>
+            </button>`
+            )
+            .join('');
+
+        grid.querySelectorAll('.ac-burst-card').forEach((btn) => {
+            btn.addEventListener('click', async () => {
+                const bid = (btn as HTMLElement).dataset.burstId || '';
+                const mkey = (btn as HTMLElement).dataset.month || '';
+                activeBurstId = bid;
+                activeMonth = '';
+                const sel = document.getElementById('monthSelect') as HTMLSelectElement | null;
+                if (sel) sel.value = '';
+                if (mkey && !loadedMonths.has(mkey)) {
+                    await loadMonth(mkey);
+                }
+                // Also ensure adjacent month loaded in case burst spans midnight month end
+                const burst = burstById.get(bid);
+                if (burst) {
+                    const endMonth = burst.endDate.slice(0, 7);
+                    if (endMonth !== mkey && !loadedMonths.has(endMonth)) {
+                        await loadMonth(endMonth);
+                    }
+                }
+                applyFilters();
+                document.getElementById('postsFeed')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    }
+
+    // ── Lazy Month Loading ───────────────────────────────────────────────────
+    async function loadMonth(key: string) {
+        if (!manifest || loadedMonths.has(key)) return false;
+        const entry = manifest.months.find((m) => m.key === key);
+        if (!entry) return false;
+        isLoadingMonth = true;
+        updateStatus();
+        try {
+            const res = await fetch(`${DATA_URL}/${entry.file}`);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const rows: Post[] = await res.json();
+            for (const p of rows) {
+                if (!seenIds.has(p.id)) {
+                    seenIds.add(p.id);
+                    allLoadedPosts.push(p);
+                }
+            }
+            allLoadedPosts.sort((a, b) => b.ts - a.ts);
+            loadedMonths.add(key);
+            return true;
+        } catch (err) {
+            console.error('Failed loading month', key, err);
+            return false;
+        } finally {
+            isLoadingMonth = false;
+            updateLoadAllButton();
+        }
+    }
+
+    async function loadNextMonth() {
+        if (!manifest || isLoadingMonth) return false;
+        while (nextMonthIdx < manifest.months.length) {
+            const m = manifest.months[nextMonthIdx++];
+            if (!loadedMonths.has(m.key)) {
+                return await loadMonth(m.key);
+            }
+        }
+        return false;
+    }
+
+    async function loadAllMonths() {
+        if (!manifest) return;
+        const btn = document.getElementById('searchAllBtn') as HTMLButtonElement | null;
+        if (btn) {
+            btn.disabled = true;
+            btn.textContent = 'Loading…';
+        }
+        while (await loadNextMonth()) {
+            // sequential polite fetch
+        }
+        applyFilters();
+    }
+
+    function updateLoadAllButton() {
+        const btn = document.getElementById('searchAllBtn') as HTMLButtonElement | null;
+        if (!btn || !manifest) return;
+        const remaining = manifest.months.length - loadedMonths.size;
+        if (remaining <= 0) {
+            btn.textContent = `All ${manifest.months.length} months loaded`;
+            btn.disabled = true;
+        } else {
+            btn.textContent = `Load remaining ${remaining} mo`;
+            btn.disabled = false;
+        }
+    }
+
+    // ── Filtering & Rendering ────────────────────────────────────────────────
+    function applyFilters() {
+        const q = ((document.getElementById('searchInput') as HTMLInputElement)?.value || '').trim().toLowerCase();
+        const origOnly = Boolean((document.getElementById('toggleOriginals') as HTMLInputElement)?.checked);
+        const burstOnly = Boolean((document.getElementById('toggleBursts') as HTMLInputElement)?.checked);
+        const roastedOnly = Boolean((document.getElementById('toggleRoasted') as HTMLInputElement)?.checked);
+
+        const nowTs = manifest?.newestDate
+            ? Math.floor(new Date(manifest.newestDate).getTime() / 1000)
+            : Math.floor(Date.now() / 1000);
+        const minTs =
+            activeRange === '24h'
+                ? nowTs - 86400
+                : activeRange === '7d'
+                  ? nowTs - 7 * 86400
+                  : activeRange === '30d'
+                    ? nowTs - 30 * 86400
+                    : 0;
+
+        filteredPosts = allLoadedPosts.filter((p) => {
+            if (activeBurstId && p.burstId !== activeBurstId) return false;
+            if (activeMonth && !p.date.startsWith(activeMonth)) return false;
+            if (!activeBurstId && !activeMonth && minTs && p.ts < minTs) return false;
+            if (origOnly && p.repost) return false;
+            if (burstOnly && !p.burstId) return false;
+            const r = roasts[p.id];
+            if (roastedOnly && !r) return false;
+            if (q) {
+                const hay = `${p.text} ${r?.roast || ''} ${r?.translation || ''} ${r?.vibe || ''}`.toLowerCase();
+                if (!hay.includes(q)) return false;
+            }
+            return true;
+        });
+
+        renderedCount = 0;
+        const feed = document.getElementById('postsFeed');
+        if (feed) feed.innerHTML = '';
+
+        const chip = document.getElementById('activeBurstChip');
+        if (chip) chip.style.display = activeBurstId ? 'inline-flex' : 'none';
+
+        appendNextPage();
+        updateStatus();
+    }
+
+    function renderPostCard(p: Post): string {
+        const r = roasts[p.id];
+        const burst = p.burstId ? burstById.get(p.burstId) : null;
+        const isTwitter = /twitter|^x$/i.test(p.platform);
+        const platformClass = isTwitter ? 'plat-x' : 'plat-truth';
+        const platformLabel = isTwitter ? 'X / Twitter' : 'Truth Social';
+        const displayText = p.text
+            ? esc(p.text)
+            : p.media > 0
+              ? '<em>[Media-only post — video or image]</em>'
+              : '<em>[No text captured]</em>';
+
+        const rightCol = r
+            ? `
+            <div class="ac-roast-col has-roast">
+                <div class="ac-roast-meta">
+                    <span class="ac-vibe">${esc(r.vibe || 'Commentary')}</span>
+                    <span class="ac-roast-label">Parody Roast</span>
+                </div>
+                <p class="ac-roast-text">${esc(r.roast)}</p>
+                ${
+                    r.translation
+                        ? `<div class="ac-translation"><strong>Plain English:</strong> ${esc(r.translation)}</div>`
+                        : ''
+                }
+            </div>`
+            : `
+            <div class="ac-roast-col pending-roast">
+                <div class="ac-roast-placeholder">
+                    ${p.repost ? 'Repost / amplification — skipped for roast.' : 'No roast generated for this post yet.'}
+                </div>
+            </div>`;
+
+        return `
+        <article class="ac-card ${p.deleted ? 'is-deleted' : ''}">
+            <div class="ac-orig-col">
+                <div class="ac-card-meta">
+                    <span class="ac-plat ${platformClass}">${platformLabel}</span>
+                    <span class="ac-time">${esc(fmtET(p.date))} ET</span>
+                    ${p.repost ? '<span class="ac-tag tag-repost">Repost</span>' : ''}
+                    ${p.quote ? '<span class="ac-tag tag-quote">Quote</span>' : ''}
+                    ${p.deleted ? '<span class="ac-tag tag-deleted">Deleted</span>' : ''}
+                    ${!p.repost && p.allCapsPct >= 25 ? `<span class="ac-tag tag-caps">${p.allCapsPct}% CAPS</span>` : ''}
+                </div>
+                ${
+                    burst
+                        ? `<button type="button" class="ac-inline-burst" data-burst-id="${esc(burst.id)}">🔥 Part of burst: ${burst.count} posts in ${burst.durationMin}m</button>`
+                        : ''
+                }
+                <div class="ac-post-text">${displayText}</div>
+                <div class="ac-card-foot">
+                    <span>♥ ${fmtNum(p.likes)} &bull; ↻ ${fmtNum(p.reposts)}${p.media ? ` &bull; 📎 ${p.media}` : ''}</span>
+                    ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Original &rarr;</a>` : ''}
+                </div>
+            </div>
+            ${rightCol}
+        </article>`;
+    }
+
+    function appendNextPage() {
+        const feed = document.getElementById('postsFeed');
+        if (!feed) return;
+        const slice = filteredPosts.slice(renderedCount, renderedCount + PAGE_SIZE);
+        if (slice.length === 0 && renderedCount === 0) {
+            feed.innerHTML = `<div class="ac-empty">No matching posts in the currently loaded months.${
+                manifest && loadedMonths.size < manifest.months.length
+                    ? ' Click <strong>Load remaining months</strong> above to search deeper.'
+                    : ''
+            }</div>`;
+        } else if (slice.length > 0) {
+            const frag = document.createElement('div');
+            frag.innerHTML = slice.map(renderPostCard).join('');
+            while (frag.firstElementChild) {
+                const el = frag.firstElementChild;
+                el.querySelectorAll('.ac-inline-burst').forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                        activeBurstId = (btn as HTMLElement).dataset.burstId || '';
+                        applyFilters();
+                        document.getElementById('postsFeed')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    });
+                });
+                feed.appendChild(el);
+            }
+            renderedCount += slice.length;
+        }
+        updateLoadMoreUI();
+    }
+
+    function updateStatus() {
+        const el = document.getElementById('resultsStatus');
+        if (!el || !manifest) return;
+        const loadingStr = isLoadingMonth ? ' • loading month…' : '';
+        el.textContent = `Showing ${fmtNum(renderedCount)} of ${fmtNum(filteredPosts.length)} matching (${fmtNum(allLoadedPosts.length)} loaded / ${fmtNum(manifest.totalPosts)} stored, ${loadedMonths.size}/${manifest.months.length} months)${loadingStr}`;
+    }
+
+    function updateLoadMoreUI() {
+        const btn = document.getElementById('loadMoreBtn');
+        const note = document.getElementById('feedFooterNote');
+        if (!btn || !note || !manifest) return;
+        const hasMoreLocal = renderedCount < filteredPosts.length;
+        const hasMoreMonths = loadedMonths.size < manifest.months.length && !activeBurstId && !activeMonth;
+
+        if (hasMoreLocal || hasMoreMonths) {
+            btn.style.display = 'inline-block';
+            btn.textContent = hasMoreLocal
+                ? `Load more (${fmtNum(filteredPosts.length - renderedCount)} remaining loaded)`
+                : `Load older month (${manifest.months[nextMonthIdx]?.key || ''})`;
+            note.textContent = 'Posts lazy-load as you scroll.';
+        } else {
+            btn.style.display = 'none';
+            note.textContent = filteredPosts.length ? 'End of loaded results.' : '';
+        }
+        updateStatus();
+    }
+
+    async function handleLoadMore() {
+        if (renderedCount < filteredPosts.length) {
+            appendNextPage();
+            return;
+        }
+        if (manifest && loadedMonths.size < manifest.months.length && !activeBurstId && !activeMonth) {
+            const loaded = await loadNextMonth();
+            if (loaded) applyFilters();
+        }
+    }
+
+    // ── Init ─────────────────────────────────────────────────────────────────
+    async function init() {
+        try {
+            const [mRes, vRes, rRes] = await Promise.all([
+                fetch(`${DATA_URL}/manifest.json`),
+                fetch(`${DATA_URL}/velocity.json`),
+                fetch(`${DATA_URL}/roasts.json`).catch(() => null),
+            ]);
+            if (!mRes.ok || !vRes.ok) throw new Error('Data not generated yet. Run ingest_posts.js.');
+            manifest = await mRes.json();
+            velocity = await vRes.json();
+            if (rRes && rRes.ok) roasts = await rRes.json();
+
+            for (const b of velocity.bursts || []) burstById.set(b.id, b);
+
+            // Populate month dropdown
+            const monthSel = document.getElementById('monthSelect') as HTMLSelectElement | null;
+            if (monthSel && manifest) {
+                for (const m of manifest.months) {
+                    const opt = document.createElement('option');
+                    opt.value = m.key;
+                    opt.textContent = `${fmtShortMonth(m.key)} (${fmtNum(m.count)})`;
+                    monthSel.appendChild(opt);
+                }
+            }
+
+            renderSummary();
+            // Lazy-load ONLY the newest monthly shard on first paint
+            await loadNextMonth();
+            applyFilters();
+            updateLoadAllButton();
+
+            // IntersectionObserver for smooth infinite scroll
+            const sentinel = document.getElementById('scrollSentinel');
+            if (sentinel && 'IntersectionObserver' in window) {
+                const io = new IntersectionObserver(
+                    async (entries) => {
+                        if (entries[0]?.isIntersecting && !isLoadingMonth) {
+                            await handleLoadMore();
+                        }
+                    },
+                    { rootMargin: '400px' }
+                );
+                io.observe(sentinel);
+            }
+        } catch (err: any) {
+            const feed = document.getElementById('postsFeed');
+            if (feed) {
+                feed.innerHTML = `<div class="ac-empty">Unable to load ALL CAPS data: ${esc(err?.message || err)}</div>`;
+            }
+        }
+    }
+
+    // Event bindings
+    let searchTimer: any = null;
+    document.getElementById('searchInput')?.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(applyFilters, 180);
+    });
+    document.getElementById('searchAllBtn')?.addEventListener('click', loadAllMonths);
+    document.getElementById('toggleOriginals')?.addEventListener('change', applyFilters);
+    document.getElementById('toggleBursts')?.addEventListener('change', applyFilters);
+    document.getElementById('toggleRoasted')?.addEventListener('change', applyFilters);
+    document.getElementById('loadMoreBtn')?.addEventListener('click', handleLoadMore);
+    document.getElementById('clearBurstBtn')?.addEventListener('click', () => {
+        activeBurstId = '';
+        applyFilters();
+    });
+    document.getElementById('monthSelect')?.addEventListener('change', async (e) => {
+        const val = (e.target as HTMLSelectElement).value;
+        activeMonth = val;
+        activeBurstId = '';
+        if (val && !loadedMonths.has(val)) {
+            await loadMonth(val);
+        }
+        applyFilters();
+    });
+    document.querySelectorAll('#timeFilterGroup .ac-pill').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+            document.querySelectorAll('#timeFilterGroup .ac-pill').forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            activeRange = (btn as HTMLElement).dataset.range || 'term';
+            activeMonth = '';
+            activeBurstId = '';
+            const sel = document.getElementById('monthSelect') as HTMLSelectElement | null;
+            if (sel) sel.value = '';
+            // If user clicks 30d and we only loaded < 2 months, grab one more month seamlessly
+            if (activeRange === '30d' && manifest && loadedMonths.size < 2 && manifest.months.length >= 2) {
+                await loadNextMonth();
+            }
+            applyFilters();
+        });
+    });
+
+    init();
+</script>
+
+<style is:global>
+    .ac-header {
+        margin-bottom: 1.5rem;
+    }
+    .ac-badge {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--color-accent);
+        background: #fdf2f2;
+        border: 1px solid #f5c6c2;
+        padding: 0.25rem 0.65rem;
+        border-radius: 999px;
+        margin-bottom: 0.6rem;
+    }
+    .ac-header h2 {
+        font-size: 2rem;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        margin-bottom: 0.4rem;
+    }
+    .ac-subtitle {
+        color: #333;
+        max-width: 760px;
+        margin-bottom: 0.35rem;
+    }
+    .ac-scope {
+        font-size: 0.85rem;
+        color: var(--color-muted);
+        margin-bottom: 1.25rem;
+    }
+    .ac-kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 0.75rem;
+    }
+    .ac-kpi {
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        padding: 0.85rem 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+    .ac-kpi-accent {
+        border-color: #e6b0aa;
+        background: #fff9f9;
+    }
+    .ac-kpi-num {
+        font-size: 1.45rem;
+        font-weight: 900;
+        line-height: 1.2;
+        color: #111;
+    }
+    .ac-kpi-accent .ac-kpi-num {
+        color: var(--color-accent);
+    }
+    .ac-kpi-label {
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #444;
+        margin-top: 0.2rem;
+    }
+    .ac-kpi-sub {
+        font-size: 0.75rem;
+        color: var(--color-muted);
+        margin-top: 0.15rem;
+    }
+
+    .ac-charts-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+    .ac-panel {
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        padding: 1rem;
+    }
+    .ac-panel-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 0.65rem;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+    .ac-panel-head h3 {
+        font-size: 1rem;
+        font-weight: 800;
+    }
+    .ac-panel-meta {
+        font-size: 0.75rem;
+        color: var(--color-muted);
+    }
+    .ac-svg {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    .ac-loading-inline {
+        color: var(--color-muted);
+        font-size: 0.85rem;
+        padding: 0.75rem 0;
+    }
+
+    .ac-bursts-panel {
+        margin-bottom: 1.25rem;
+    }
+    .ac-burst-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+        gap: 0.6rem;
+    }
+    .ac-burst-card {
+        text-align: left;
+        background: #fafafa;
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+        padding: 0.65rem 0.75rem;
+        cursor: pointer;
+        font-family: inherit;
+        transition: border-color 0.15s, background 0.15s;
+    }
+    .ac-burst-card:hover {
+        border-color: var(--color-accent);
+        background: #fff5f5;
+    }
+    .ac-burst-top {
+        display: flex;
+        justify-content: space-between;
+        font-weight: 800;
+        font-size: 0.9rem;
+    }
+    .ac-burst-count {
+        color: var(--color-accent);
+    }
+    .ac-burst-dur {
+        color: #444;
+    }
+    .ac-burst-date {
+        font-size: 0.78rem;
+        color: #222;
+        margin-top: 0.2rem;
+    }
+    .ac-burst-rate {
+        font-size: 0.72rem;
+        color: var(--color-muted);
+        margin-top: 0.1rem;
+    }
+
+    .ac-toolbar {
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        padding: 0.9rem 1rem;
+        margin-bottom: 1rem;
+    }
+    .ac-search-row {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 0.7rem;
+    }
+    .ac-search-row input {
+        flex: 1;
+        padding: 0.55rem 0.8rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        font-family: inherit;
+    }
+    .ac-controls-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .ac-pill-group {
+        display: flex;
+        gap: 0.35rem;
+        flex-wrap: wrap;
+    }
+    .ac-pill {
+        border: 1px solid #ccc;
+        background: #fff;
+        color: #333;
+        padding: 0.3rem 0.7rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+    .ac-pill.active {
+        background: #111;
+        color: #fff;
+        border-color: #111;
+    }
+    .ac-select {
+        padding: 0.32rem 0.55rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 0.82rem;
+        background: #fff;
+    }
+    .ac-toggle-group {
+        display: flex;
+        gap: 0.85rem;
+        flex-wrap: wrap;
+        font-size: 0.82rem;
+    }
+    .ac-check {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        cursor: pointer;
+        user-select: none;
+    }
+    .ac-status-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 0.65rem;
+        font-size: 0.78rem;
+        color: var(--color-muted);
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    .ac-active-burst {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        background: #fdf2f2;
+        color: var(--color-accent);
+        border: 1px solid #f5c6c2;
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        font-weight: 700;
+    }
+    .ac-active-burst button {
+        border: none;
+        background: transparent;
+        color: var(--color-accent);
+        font-weight: 800;
+        cursor: pointer;
+    }
+
+    .ac-feed-header {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 1rem;
+        padding: 0 0.75rem 0.4rem;
+        font-size: 0.72rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--color-muted);
+    }
+    .ac-feed {
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+    }
+    .ac-card {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    .ac-card.is-deleted {
+        border-color: #e6b0aa;
+    }
+    .ac-orig-col {
+        padding: 0.95rem 1.05rem;
+        border-right: 1px solid #eee;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .ac-card-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        align-items: center;
+        font-size: 0.75rem;
+    }
+    .ac-plat {
+        font-weight: 800;
+        padding: 0.12rem 0.45rem;
+        border-radius: 4px;
+        font-size: 0.7rem;
+        text-transform: uppercase;
+    }
+    .plat-truth {
+        background: #ede9fe;
+        color: #4c1d95;
+    }
+    .plat-x {
+        background: #111;
+        color: #fff;
+    }
+    .ac-time {
+        color: var(--color-muted);
+        font-weight: 600;
+    }
+    .ac-tag {
+        padding: 0.1rem 0.4rem;
+        border-radius: 4px;
+        font-size: 0.68rem;
+        font-weight: 700;
+    }
+    .tag-repost { background: #e8f4fd; color: #1d4ed8; }
+    .tag-quote { background: #fef3c7; color: #92400e; }
+    .tag-deleted { background: #fee2e2; color: #991b1b; }
+    .tag-caps { background: #111; color: #fff; }
+    .ac-inline-burst {
+        align-self: flex-start;
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--color-accent);
+        background: #fff5f5;
+        border: 1px solid #f5c6c2;
+        border-radius: 4px;
+        padding: 0.15rem 0.45rem;
+        cursor: pointer;
+    }
+    .ac-inline-burst:hover {
+        background: #fee2e2;
+    }
+    .ac-post-text {
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 0.94rem;
+        line-height: 1.5;
+        color: #111;
+    }
+    .ac-card-foot {
+        margin-top: auto;
+        padding-top: 0.35rem;
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.75rem;
+        color: var(--color-muted);
+    }
+
+    .ac-roast-col {
+        padding: 0.95rem 1.05rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+        background: #fafafa;
+    }
+    .ac-roast-col.has-roast {
+        background: #fffaf5;
+    }
+    .ac-roast-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    .ac-vibe {
+        font-size: 0.7rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        background: var(--color-accent);
+        color: #fff;
+        padding: 0.14rem 0.5rem;
+        border-radius: 999px;
+    }
+    .ac-roast-label {
+        font-size: 0.7rem;
+        color: var(--color-muted);
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+    .ac-roast-text {
+        font-size: 0.93rem;
+        line-height: 1.48;
+        color: #1a1a1a;
+        font-weight: 500;
+    }
+    .ac-translation {
+        margin-top: auto;
+        padding-top: 0.5rem;
+        border-top: 1px dashed #e5d5c5;
+        font-size: 0.82rem;
+        color: #444;
+    }
+    .ac-roast-placeholder {
+        font-size: 0.82rem;
+        color: #999;
+        font-style: italic;
+        margin: auto 0;
+    }
+
+    .ac-empty {
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        padding: 2rem;
+        text-align: center;
+        color: var(--color-muted);
+    }
+    .ac-load-more-wrap {
+        text-align: center;
+        margin-top: 1.5rem;
+    }
+    .ac-sentinel {
+        height: 1px;
+    }
+    .ac-btn-primary {
+        background: #111;
+        color: #fff;
+        border: none;
+        padding: 0.65rem 1.4rem;
+        border-radius: 6px;
+        font-weight: 700;
+        cursor: pointer;
+        font-size: 0.9rem;
+    }
+    .ac-btn-primary:hover {
+        background: var(--color-accent);
+    }
+    .ac-btn-secondary {
+        background: #fff;
+        color: #111;
+        border: 1px solid #ccc;
+        padding: 0.45rem 0.85rem;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.82rem;
+        cursor: pointer;
+        white-space: nowrap;
+    }
+    .ac-btn-secondary:disabled {
+        opacity: 0.6;
+        cursor: default;
+    }
+    .ac-feed-note {
+        margin-top: 0.5rem;
+        font-size: 0.78rem;
+        color: var(--color-muted);
+    }
+
+    @media (max-width: 780px) {
+        .ac-charts-grid {
+            grid-template-columns: 1fr;
+        }
+        .ac-feed-header {
+            display: none;
+        }
+        .ac-card {
+            grid-template-columns: 1fr;
+        }
+        .ac-orig-col {
+            border-right: none;
+            border-bottom: 1px solid #eee;
+        }
+        .ac-search-row {
+            flex-direction: column;
+        }
+    }
+</style>

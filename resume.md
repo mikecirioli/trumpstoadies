@@ -15,8 +15,12 @@
   * **313** tracked substantive events (**111** Senate, **202** House)
   * **94,475** voting actions across **541** ranked lawmakers (**103** Senate, **438** House)
   * **313** entries in `src/data/events_meta.json` (0 missing, 0 failed, 0 orphaned)
-  * **895** static pages built by Astro
+  * **896** static pages built by Astro
   * **0** remaining `proVote=Yea` alignment anomalies
+* **ALL CAPS Social Archive (`public/data/all-caps/`):**
+  * **14,782** current-term posts (`2025-01-20` → `2026-12-23`) across **24** monthly shards (**8.9 MB** total, lazy-loaded client-side)
+  * **21/day** average, **634** posting bursts (5+ posts, ≤15m gaps), peak day **2026-11-03 (190 posts)**, busiest burst **148 posts in 98.8 min** (`2025-12-01`)
+  * **40** AGY parody roasts in `public/data/all-caps/roasts.json` (15 latest + 25 burst highlights)
 
 ## What Was Done This Session (Dec 18–23, 2026)
 1. **`e0302da` — Ingested 12 new votes (0 unmatched):**
@@ -47,3 +51,7 @@
   4. `npm run rankings && npm run build`
   5. `rsync -av --delete dist/ root@optiplex:/export/homeassistant/trumpstoadies/dist/`
   6. Update `CONTINUE.md`, commit, `git push origin main`, and verify GitHub Actions + `curl -sI https://trumpstoadies.com`.
+* **ALL CAPS Sync Command Sequence:**
+  1. `node ingest_posts.js --incremental` (uses Factba.se API; use `--by-day --since YYYY-MM-DD --until YYYY-MM-DD` to bypass the 10k pagination cap for backfills)
+  2. `node enrich_posts.js --limit 20` (or `--bursts --limit 25`, runs personal AGY with Bedrock stripped)
+  3. `npm run build` && deploy dist/ to Optiplex + push to `origin/main`.

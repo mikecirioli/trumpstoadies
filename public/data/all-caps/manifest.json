@@ -1,0 +1,209 @@
+{
+  "generated": "2026-12-23T15:02:49.239Z",
+  "source": "https://rollcall.com/factbase/trump/topic/social/",
+  "totalPosts": 14782,
+  "totalOriginals": 14137,
+  "totalReposts": 645,
+  "oldestDate": "2025-01-19T19:17:47-05:00",
+  "newestDate": "2026-12-23T09:24:40-05:00",
+  "allTimeMeta": {
+    "total": 98777,
+    "twitter": 58859,
+    "truthSocial": 39918,
+    "deleted": 3000
+  },
+  "months": [
+    {
+      "key": "2026-12",
+      "file": "posts-2026-12.json",
+      "count": 271,
+      "originals": 254,
+      "bursts": 115,
+      "sizeBytes": 162521
+    },
+    {
+      "key": "2026-11",
+      "file": "posts-2026-11.json",
+      "count": 686,
+      "originals": 660,
+      "bursts": 472,
+      "sizeBytes": 658018
+    },
+    {
+      "key": "2026-10",
+      "file": "posts-2026-10.json",
+      "count": 1031,
+      "originals": 997,
+      "bursts": 639,
+      "sizeBytes": 816658
+    },
+    {
+      "key": "2026-09",
+      "file": "posts-2026-09.json",
+      "count": 613,
+      "originals": 586,
+      "bursts": 339,
+      "sizeBytes": 356158
+    },
+    {
+      "key": "2026-08",
+      "file": "posts-2026-08.json",
+      "count": 1024,
+      "originals": 965,
+      "bursts": 665,
+      "sizeBytes": 647324
+    },
+    {
+      "key": "2026-07",
+      "file": "posts-2026-07.json",
+      "count": 750,
+      "originals": 713,
+      "bursts": 492,
+      "sizeBytes": 390166
+    },
+    {
+      "key": "2026-06",
+      "file": "posts-2026-06.json",
+      "count": 681,
+      "originals": 645,
+      "bursts": 285,
+      "sizeBytes": 468032
+    },
+    {
+      "key": "2026-05",
+      "file": "posts-2026-05.json",
+      "count": 861,
+      "originals": 809,
+      "bursts": 530,
+      "sizeBytes": 533062
+    },
+    {
+      "key": "2026-04",
+      "file": "posts-2026-04.json",
+      "count": 565,
+      "originals": 541,
+      "bursts": 215,
+      "sizeBytes": 386168
+    },
+    {
+      "key": "2026-03",
+      "file": "posts-2026-03.json",
+      "count": 546,
+      "originals": 522,
+      "bursts": 254,
+      "sizeBytes": 328042
+    },
+    {
+      "key": "2026-02",
+      "file": "posts-2026-02.json",
+      "count": 610,
+      "originals": 582,
+      "bursts": 359,
+      "sizeBytes": 425329
+    },
+    {
+      "key": "2026-01",
+      "file": "posts-2026-01.json",
+      "count": 795,
+      "originals": 768,
+      "bursts": 484,
+      "sizeBytes": 445338
+    },
+    {
+      "key": "2025-12",
+      "file": "posts-2025-12.json",
+      "count": 625,
+      "originals": 602,
+      "bursts": 423,
+      "sizeBytes": 311962
+    },
+    {
+      "key": "2025-11",
+      "file": "posts-2025-11.json",
+      "count": 629,
+      "originals": 587,
+      "bursts": 364,
+      "sizeBytes": 422007
+    },
+    {
+      "key": "2025-10",
+      "file": "posts-2025-10.json",
+      "count": 485,
+      "originals": 457,
+      "bursts": 208,
+      "sizeBytes": 288538
+    },
+    {
+      "key": "2025-09",
+      "file": "posts-2025-09.json",
+      "count": 430,
+      "originals": 408,
+      "bursts": 160,
+      "sizeBytes": 240310
+    },
+    {
+      "key": "2025-08",
+      "file": "posts-2025-08.json",
+      "count": 572,
+      "originals": 567,
+      "bursts": 197,
+      "sizeBytes": 310244
+    },
+    {
+      "key": "2025-07",
+      "file": "posts-2025-07.json",
+      "count": 650,
+      "originals": 633,
+      "bursts": 287,
+      "sizeBytes": 340797
+    },
+    {
+      "key": "2025-06",
+      "file": "posts-2025-06.json",
+      "count": 520,
+      "originals": 511,
+      "bursts": 157,
+      "sizeBytes": 275512
+    },
+    {
+      "key": "2025-05",
+      "file": "posts-2025-05.json",
+      "count": 546,
+      "originals": 523,
+      "bursts": 169,
+      "sizeBytes": 296333
+    },
+    {
+      "key": "2025-04",
+      "file": "posts-2025-04.json",
+      "count": 466,
+      "originals": 455,
+      "bursts": 118,
+      "sizeBytes": 256730
+    },
+    {
+      "key": "2025-03",
+      "file": "posts-2025-03.json",
+      "count": 684,
+      "originals": 672,
+      "bursts": 375,
+      "sizeBytes": 359525
+    },
+    {
+      "key": "2025-02",
+      "file": "posts-2025-02.json",
+      "count": 553,
+      "originals": 515,
+      "bursts": 260,
+      "sizeBytes": 279510
+    },
+    {
+      "key": "2025-01",
+      "file": "posts-2025-01.json",
+      "count": 189,
+      "originals": 165,
+      "bursts": 54,
+      "sizeBytes": 86619
+    }
+  ]
+}
