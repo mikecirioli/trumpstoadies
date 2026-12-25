@@ -12,6 +12,7 @@
  *   node enrich_posts.js --batch-size 5   # Posts per AGY call (default: 5)
  *   node enrich_posts.js --id 117836...   # Roast a specific post ID
  *   node enrich_posts.js --ids-file path  # Roast ALL eligible posts listed in a JSON array file (ignores --limit; rewrites file with any failed IDs)
+ *   node enrich_posts.js --force          # Re-roast posts even if they already exist in roasts.json (with --id or --ids-file)
  */
 
 import { readFileSync, writeFileSync, existsSync } from 'fs';
@@ -48,7 +49,7 @@ const ROAST_SCHEMA = JSON.stringify({
 });
 
 function parseArgs(argv) {
-    const args = { limit: 20, batchSize: 5, burstsOnly: false, targetId: null, idsFile: null };
+    const args = { limit: 20, batchSize: 5, burstsOnly: false, targetId: null, idsFile: null, force: false };
     for (let i = 0; i < argv.length; i++) {
         const a = argv[i];
         if (a === '--limit' && argv[i + 1]) args.limit = parseInt(argv[++i], 10);
@@ -56,6 +57,7 @@ function parseArgs(argv) {
         else if (a === '--bursts') args.burstsOnly = true;
         else if (a === '--id' && argv[i + 1]) args.targetId = argv[++i];
         else if (a === '--ids-file' && argv[i + 1]) args.idsFile = argv[++i];
+        else if (a === '--force') args.force = true;
     }
     return args;
 }
@@ -91,20 +93,27 @@ function parseJSON(raw) {
 }
 
 function buildPrompt(posts) {
-    const payload = posts.map((p) => ({
-        id: p.id,
-        date: p.date,
-        platform: p.platform,
-        allCapsPct: p.allCapsPct,
-        text: p.text.slice(0, 900),
-    }));
+    const payload = posts.map((p) => {
+        const text = p.text || '';
+        const entry = {
+            id: p.id,
+            date: p.date,
+            platform: p.platform,
+            allCapsPct: p.allCapsPct,
+            text,
+        };
+        if (text.length >= 3990) {
+            entry.archiveTruncated = true;
+        }
+        return entry;
+    });
     return `You are a sharp political satirist writing for a deadpan parody tracker called "ALL CAPS: Translated".
 For each social media post below by Donald Trump, write:
 - "roast": 1-2 punchy, witty sentences of comedic roast commentary (smart Late Night / Onion tone — playful, observant, NOT hateful or slurs, NOT violent).
 - "translation": 1 short sentence translating what he is actually saying into calm, plain English.
 - "vibe": a 1-2 word mood tag (e.g. "Full Meltdown", "Humble Brag", "Late-Night Grievance", "Old Man Yells", "Promo Mode", "Victory Lap", "Random Shoutout", "Conspiracy Hour").
 
-Keep every entry grounded in the exact text of that post. Return ONLY valid JSON matching the schema with an "items" array containing the exact "id" for each post.
+Keep every entry grounded in the exact text of that post. If a post has "archiveTruncated": true, the upstream archive API clipped the end of the text—do NOT joke about the post cutting off mid-word or hitting a character limit. Return ONLY valid JSON matching the schema with an "items" array containing the exact "id" for each post.
 
 Posts:
 ${JSON.stringify(payload, null, 2)}`;
@@ -135,7 +144,7 @@ function loadCandidatePosts(args, roasts) {
             const rows = JSON.parse(readFileSync(join(OUT_DIR, m.file), 'utf8'));
             for (const r of rows) {
                 if (!wanted.has(String(r.id))) continue;
-                if (r.repost || roasts[r.id]) continue;
+                if (r.repost || (!args.force && roasts[r.id])) continue;
                 if (!r.text || r.text.length < 30 || isBareRT(r.text)) continue;
                 candidates.push(r);
             }
@@ -222,7 +231,7 @@ async function main() {
     if (args.idsFile) {
         const remainingIds = candidates
             .map((c) => String(c.id))
-            .filter((id) => !completedIds.has(id) && !roasts[id]);
+            .filter((id) => !completedIds.has(id) && (args.force || !roasts[id]));
         writeFileSync(args.idsFile, JSON.stringify(remainingIds, null, 2) + '\n');
         if (remainingIds.length > 0) {
             console.error(`\nIncomplete: ${remainingIds.length} post(s) still un-roasted (saved back to ${args.idsFile}).`);
