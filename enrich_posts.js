@@ -107,13 +107,19 @@ function buildPrompt(posts) {
         }
         return entry;
     });
-    return `You are a sharp political satirist writing for a deadpan parody tracker called "ALL CAPS: Translated".
+    return `You are a razor-sharp, deadpan political satirist writing for a snarky parody tracker called "ALL CAPS: Translated" (think The Onion, Late Night monologue, and classic Fark.com headlines).
 For each social media post below by Donald Trump, write:
-- "roast": 1-2 punchy, witty sentences of comedic roast commentary (smart Late Night / Onion tone — playful, observant, NOT hateful or slurs, NOT violent).
+- "roast": 1-2 biting, witty, maximally snarky sentences of comedic commentary aimed squarely at the CONTENT itself — the claims, self-congratulation, contradictions, recycled talking points, timing, targets, and rhetoric (smart and merciless, NOT hateful, NO slurs, NO violence).
 - "translation": 1 short sentence translating what he is actually saying into calm, plain English.
 - "vibe": a 1-2 word mood tag (e.g. "Full Meltdown", "Humble Brag", "Late-Night Grievance", "Old Man Yells", "Promo Mode", "Victory Lap", "Random Shoutout", "Conspiracy Hour").
 
-Keep every entry grounded in the exact text of that post. If a post has "archiveTruncated": true, the upstream archive API clipped the end of the text—do NOT joke about the post cutting off mid-word or hitting a character limit. Return ONLY valid JSON matching the schema with an "items" array containing the exact "id" for each post.
+Important rules:
+- Focus strictly on the substance, rhetoric, timing, and tone of the post.
+- NEVER joke about stray spaces inside URLs, broken/unclickable hyperlinks, non-breaking spaces, "\\n" escape characters, or scraping/formatting glitches — those are upstream archive HTML-stripping artifacts, not part of the post.
+- If a post has "archiveTruncated": true, the upstream archive API clipped the end of the text — do NOT joke about the post cutting off mid-word or hitting a character limit.
+- Avoid repeating the same opener every time (don't start every roast with "Nothing says...").
+
+Keep every entry grounded in the exact text of that post. Return ONLY valid JSON matching the schema with an "items" array containing the exact "id" for each post.
 
 Posts:
 ${JSON.stringify(payload, null, 2)}`;

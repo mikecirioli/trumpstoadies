@@ -87,11 +87,29 @@ function getETParts(isoStr) {
     };
 }
 
+function cleanUrlSpaces(text, urls) {
+    if (!text) return text;
+    if (Array.isArray(urls) && urls.length > 0) {
+        for (const u of urls) {
+            if (!u || typeof u !== 'string') continue;
+            // Escape regex chars, then allow optional whitespace between any two characters
+            // so Factba.se's </span><span> HTML-strip spaces inside URLs collapse back to clean URLs.
+            const tokens = u.match(/[.*+?^${}()|[\]\\]|./g).map((c) =>
+                /[.*+?^${}()|[\]\\]/.test(c) ? '\\' + c : c
+            );
+            const pattern = new RegExp(tokens.join('\\s*'), 'g');
+            text = text.replace(pattern, u);
+        }
+    }
+    return text;
+}
+
 function normalizePost(raw) {
     const social = raw.social || {};
     const date = raw.date;
     const ts = Math.floor(new Date(date).getTime() / 1000);
-    const text = (raw.text || social.post_text || '').trim();
+    const rawText = (raw.text || social.post_text || '').trim();
+    const text = cleanUrlSpaces(rawText, social.urls);
     const repost = Boolean(social.repost_flag);
     const quote = Boolean(social.quote_flag);
     const deleted = Boolean(raw.deleted_flag);
