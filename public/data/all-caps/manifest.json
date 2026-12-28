@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-27T16:15:08.690Z",
+  "generated": "2026-12-28T00:15:07.333Z",
   "source": "https://rollcall.com/factbase/trump/topic/social/",
-  "totalPosts": 14800,
-  "totalOriginals": 14153,
+  "totalPosts": 14806,
+  "totalOriginals": 14159,
   "totalReposts": 647,
   "oldestDate": "2025-01-19T19:17:47-05:00",
-  "newestDate": "2026-12-26T21:12:12-05:00",
+  "newestDate": "2026-12-27T16:26:13-05:00",
   "allTimeMeta": {
-    "total": 98795,
+    "total": 98801,
     "twitter": 58859,
-    "truthSocial": 39936,
+    "truthSocial": 39942,
     "deleted": 3000
   },
   "months": [
     {
       "key": "2026-12",
       "file": "posts-2026-12.json",
-      "count": 289,
-      "originals": 270,
+      "count": 295,
+      "originals": 276,
       "bursts": 115,
-      "sizeBytes": 174664
+      "sizeBytes": 180975
     },
     {
       "key": "2026-11",
